@@ -20,4 +20,6 @@
 ```
 
 ## ملاحظات
-- 
+- سجل التقدم وطريقة العمل: [PROGRESS.md](PROGRESS.md)
+- تحليل فيديوهات المحاضرات: [01-Lectures](01-Lectures/README.md)
+- ملخصات السلايدات: [05-Notes](05-Notes/README.md)

@@ -1,0 +1,31 @@
+# إدارة البرمجيات — Software Project Management
+
+| البند | التفاصيل |
+|---|---|
+| الفصل | Fall 2026 |
+| المحاضر | — |
+| المرجع | سلايدات *Introduction to Software Project Management* — Adolfo Villafiorita (©2014) |
+| موعد المحاضرة | — |
+| توزيع العلامات | — |
+
+## هيكل المجلد
+
+```
+03-Software-Management/
+├── 01-Lectures/   ← المحاضرات
+├── 02-Assignments/   ← الواجبات
+├── 03-Labs/   ← المختبرات
+├── 04-Exams/   ← الامتحانات
+├── 05-Notes/   ← الملخصات
+├── 06-Resources/   ← المراجع
+```
+
+## خطة المقرر
+
+| الفصل | الموضوع |
+|---|---|
+| 1 | Introduction + Software Development Projects and Stakeholders |
+| 2 | (Traditional) Software Development Activities |
+
+## ملاحظات
+-

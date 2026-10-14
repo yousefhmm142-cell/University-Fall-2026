@@ -18,3 +18,10 @@
 | 3 | C03.04 — Estimating (33 شريحة) | (نفس الملف المضغوط) | [Notes-Ch03](../05-Notes/Notes-Ch03.md) |
 | 3 | C03.04a — Function Points (25 شريحة) | (نفس الملف المضغوط) | [Notes-Ch03](../05-Notes/Notes-Ch03.md) |
 | 3 | C03.04c — Object Points (8 شرائح) | (نفس الملف المضغوط) | [Notes-Ch03](../05-Notes/Notes-Ch03.md) |
+| 3 | C03.04b — COCOMO (29 شريحة) | ملف ZIP ثانٍ أرسله يوسف في المحادثة، ولم يُرفع للمستودع | [Notes-Ch03-Part2](../05-Notes/Notes-Ch03-Part2.md) |
+| 3 | C03.05 — Project Scheduling (37 شريحة) | (نفس الملف المضغوط الثاني) | [Notes-Ch03-Part2](../05-Notes/Notes-Ch03-Part2.md) |
+| 3 | C03.06 — Optimizing the Plan (25 شريحة) | (نفس الملف المضغوط الثاني) | [Notes-Ch03-Part2](../05-Notes/Notes-Ch03-Part2.md) |
+| 3 | C03.07 — Costing and Budgeting (24 شريحة) | (نفس الملف المضغوط الثاني) | [Notes-Ch03-Part2](../05-Notes/Notes-Ch03-Part2.md) |
+| 3 | C03.08-09 — Execution, Monitoring, and Control (39 شريحة) | (نفس الملف المضغوط الثاني) | [Notes-Ch03-Part2](../05-Notes/Notes-Ch03-Part2.md) |
+| 3 | C03.09 — Agile Monitoring and Control (13 شريحة) | (نفس الملف المضغوط الثاني) | [Notes-Ch03-Part2](../05-Notes/Notes-Ch03-Part2.md) |
+| 3 | C03.10 — Project Closing (13 شريحة) | (نفس الملف المضغوط الثاني) | [Notes-Ch03-Part2](../05-Notes/Notes-Ch03-Part2.md) |

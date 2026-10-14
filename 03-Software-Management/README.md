@@ -27,6 +27,7 @@
 | 1 | Introduction + Software Development Projects and Stakeholders |
 | 2 | (Traditional) Software Development Activities |
 | 3 | Feasibility & Authorization · Project Goals · WBS · Estimating (PERT, Function Points, Object Points) |
+| 3 (ج2) | COCOMO · Scheduling (CPM) · Optimizing (Crashing, Fast Tracking, CCM) · Budgeting · Monitoring (EVA) · Agile · Closing |
 
 ## ملاحظات
 -

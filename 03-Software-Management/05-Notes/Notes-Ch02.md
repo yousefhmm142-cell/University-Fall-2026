@@ -386,15 +386,6 @@
 
 ---
 
-## ملاحظات على نص السلايدات
-- [C02.00b س 6]: "software **in** going to be run" صوابها **is**، و"what the user**s** sees" صوابها **user sees**.
-- [C02.00 س 21]: "communication **protocolo**" صوابها **protocol**.
-- [C02.00 س 14]: "the same requirement**s** is described twice" صوابها **requirement**.
-- [C02.00b س 10]: "verifies that **the the** implementation" تكرار مطبعي.
-- عنوان C02.00 في الشريحة الأولى "Processes" واسم ملفه "Activities"، والعكس تقريباً في C02.00b. المحتوى هو نفس الوحدة.
-
----
-
 ## 🎯 خلاصة للامتحان
 
 1. **المراحل الست** بالترتيب، و**تكلفة التغيير تزداد** مع التقدم.

@@ -25,3 +25,6 @@
 | 3 | C03.08-09 — Execution, Monitoring, and Control (39 شريحة) | (نفس الملف المضغوط الثاني) | [Notes-Ch03-Part2](../05-Notes/Notes-Ch03-Part2.md) |
 | 3 | C03.09 — Agile Monitoring and Control (13 شريحة) | (نفس الملف المضغوط الثاني) | [Notes-Ch03-Part2](../05-Notes/Notes-Ch03-Part2.md) |
 | 3 | C03.10 — Project Closing (13 شريحة) | (نفس الملف المضغوط الثاني) | [Notes-Ch03-Part2](../05-Notes/Notes-Ch03-Part2.md) |
+| 4 | C04.01 — Managing Changes (Change Control & Configuration Management) (23 شريحة) | ملف PDF أرسله يوسف في المحادثة، ولم يُرفع للمستودع | [Notes-Ch04](../05-Notes/Notes-Ch04.md) |
+| 4 | C04.02 — Risk Management (44 شريحة) | ملف PDF أرسله يوسف في المحادثة، ولم يُرفع للمستودع | [Notes-Ch04](../05-Notes/Notes-Ch04.md) |
+| 4 | C04.03 — Quality Management (23 شريحة) | ملف PDF أرسله يوسف في المحادثة، ولم يُرفع للمستودع | [Notes-Ch04](../05-Notes/Notes-Ch04.md) |

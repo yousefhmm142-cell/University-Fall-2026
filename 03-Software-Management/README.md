@@ -25,6 +25,7 @@
 | الفصل | الموضوع |
 |---|---|
 | 1 | Introduction + Software Development Projects and Stakeholders |
+| 2 | (Traditional) Software Development Activities |
 
 ## ملاحظات
 -

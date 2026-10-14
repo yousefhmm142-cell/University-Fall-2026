@@ -32,7 +32,7 @@
 | [Introduction-to-OOP.pdf](01-Lectures/Introduction-to-OOP.pdf) | أساسيات OOP، الأعمدة الأربعة، العلاقات بين الكائنات | 1–3 |
 | [Design-Patterns.pdf](01-Lectures/Design-Patterns.pdf) ([.ppt](01-Lectures/Design-Patterns.ppt)) | مقدمة Design Patterns + Strategy, Observer, Singleton, Decorator, Proxy, Façade, Adapter | 4 (سلايد 1–11)، والباقي لاحقاً |
 
-**سلايدات ناقصة:** المحاضرات 1–3 تشرح من سلايدات Class Diagram / UML Relationships، والمحاضرة 4 من سلايدات Coupling و Cohesion. هذه غير موجودة هنا بعد.
+**سلايدات غير منشورة:** المحاضرات 1–3 تشرح من سلايدات Class Diagram / UML Relationships، والمحاضرة 4 من سلايدات Coupling و Cohesion. هذه تظهر في الفيديو فقط ولم تُرفع على المودل (حتى 14 أكتوبر)، لذلك **التفريغ هو المصدر الوحيد لمحتواها**.
 
 ## طريقة الدراسة مع Claude
 

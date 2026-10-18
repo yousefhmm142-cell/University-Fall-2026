@@ -5,7 +5,10 @@
 | الفصل | Fall 2026 |
 | المحاضر | د. خالد المغاري (Dr. Khaled Almghari) |
 | المتطلبات السابقة | Advanced Programming, Linear Algebra, Statistics |
-| توزيع العلامات | Quizzes 4 × 5% = 20% · Midterm 20% · Final 60% |
+| توزيع العلامات (حسب كلام الدكتور في المحاضرة 1) | **نشاط 30% · نصفي 20% · نهائي 50%** |
+| توزيع العلامات (حسب السيلابس) | Quizzes 4 × 5% = 20% · Midterm 20% · Final 60% |
+| لقاءات Zoom | كل أسبوعين تقريباً، نقاش **عليه علامات** |
+| العملي | Python |
 | الغياب | أكثر من 25% من المحاضرات ← حرمان من المادة |
 
 ## خطة المادة (حسب السيلابس)
@@ -22,7 +25,7 @@
 
 | # | التاريخ | الموضوع | الملفات |
 |---|---|---|---|
-| 1 | 14/15-10-2026 | Introduction: Definition, Lifecycle, Evolution, Roles | [السلايدات](01-Lectures/Lect01-2026-10-14/) · [الملخص](05-Notes/Lect01-Introduction.md) · [تسجيل الفيديو (Drive)](https://drive.google.com/file/d/1fltMmwMm4cLua3qLQ2mOJklq6IrQ9Md_/view) |
+| 1 | 14/15-10-2026 | Introduction: Definition, Lifecycle, Evolution, Roles | [السلايدات](01-Lectures/Lect01-2026-10-14/) · [الملخص](05-Notes/Lect01-Introduction.md) · [تفريغ كلام الدكتور](01-Lectures/Lect01-2026-10-14/transcript-auto.txt) · [تسجيل الفيديو (Drive)](https://drive.google.com/file/d/1fltMmwMm4cLua3qLQ2mOJklq6IrQ9Md_/view) |
 
 ## المراجع
 - [السيلابس](06-Resources/Intro_to_DS-Syllabus.docx)

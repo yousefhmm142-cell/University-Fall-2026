@@ -1,6 +1,6 @@
 # Database Security and Authorization (Chapter 23)
 
-> **المصدر:** ملف Database Security (73 سلايد، Elmasri & Navathe). يبدو أنه يقابل "Access Control and Security Policy" في صفحة المقرر.
+> **المصدر:** ملف Database Security (73 سلايد، Elmasri & Navathe).
 
 ## 1) التهديدات والإجراءات المضادة
 - **التهديدات:** فقدان Integrity، أو Availability، أو Confidentiality.

@@ -1,4 +1,4 @@
-# المحاضرة 1: Introduction to Information Security
+# المحاضرة 1: Chapter 1 (Part 1): Introduction to Information Security
 
 - **الفيديو:** [Lecture 1 - Information Security 2025-2026](https://www.youtube.com/watch?v=XZVM5NgDSVY) (31:50)
 - **السلايدات المقابلة:** Chapter 1، من السلايد 1 حتى CIA (السلايدات 1–17 تقريباً)

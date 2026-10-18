@@ -27,8 +27,9 @@
 | Chapter 2 | ✅ استُلم وحُلّل | [05-Notes/Chapter-02-Need-for-Security.md](05-Notes/Chapter-02-Need-for-Security.md) |
 | Cryptography | ⏳ لم يُستلم | — |
 | Practical Example of DES | ✅ استُلم ودُقّق حسابياً | [05-Notes/DES-Practical-Example.md](05-Notes/DES-Practical-Example.md) |
-| Access Control and Security Policy | ✅ على الأرجح ملف Database Security | [05-Notes/Database-Security.md](05-Notes/Database-Security.md) |
+| Access Control and Security Policy | ⏳ لم يُستلم (ملف مستقل عن Database Security) | — |
 | Key Exchange Protocol | ✅ استُلم وحُلّل | [05-Notes/Key-Exchange.md](05-Notes/Key-Exchange.md) |
+| Database Security | ✅ استُلم وحُلّل | [05-Notes/Database-Security.md](05-Notes/Database-Security.md) |
 
 **الكتب:**
 - Introduction to Cybersecurity
@@ -36,10 +37,16 @@
 - Stallings, *Cryptography and Network Security* (2022)
 
 ## فيديوهات المحاضرات
-| # | الفيديو | الحالة |
-|---|---|---|
-| 1 | [Lecture 1](https://www.youtube.com/watch?v=XZVM5NgDSVY) (31:50) | ✅ [تفريغ](01-Lectures/Lecture-01/transcript.md) و [تحليل](01-Lectures/Lecture-01/notes.md). يغطي Chapter 1 حتى CIA |
-| 2 | [Information Security Lecture 2](https://www.youtube.com/watch?v=NAZGIa6CLCA) (30:54) | ⏳ يوتيوب لا يوفر له ترجمة تلقائية بعد. ننتظر توليدها، أو يرفع الطالب ملف الصوت |
+| # | الموضوع | الفيديو | الحالة |
+|---|---|---|---|
+| 1 | Chapter 1, Part 1 | [Lecture 1](https://youtu.be/XZVM5NgDSVY) (31:50) | ✅ [تفريغ](01-Lectures/Lecture-01/transcript.md) و [تحليل](01-Lectures/Lecture-01/notes.md). يغطي حتى CIA |
+| 2 | Chapter 1, Part 2 | [Lecture 2](https://youtu.be/NAZGIa6CLCA) (30:54) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+| 3 | Chapter 1, Part 3 | [Lecture 3](https://youtu.be/DvuTj3r3IQw) (23:45) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+| 4 | Chapter 2, Part 1 | [Lecture 4](https://youtu.be/MDI82oEeRlA) (32:11) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+| 5 | Chapter 2, Part 2 | [Lecture 5](https://youtu.be/nYBYgVOxTWo) (49:49) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+| 6 | Chapter 2, Part 3 | [Lecture 6](https://youtu.be/FKhWCbGSsC8) (41:20) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+
+> تحققنا بتاريخ 2026-10-18: المحاضرة 1 فقط لها ترجمة تلقائية (ar-orig). المحاضرات 2–6 بلا ترجمة، والمحاضرة 2 مرفوعة منذ 5 أيام على الأقل، فالترجمة غالباً لن تُولَّد. **الحل:** يرفع الطالب ملفات الصوت (mp3) وتُفرَّغ بـ faster-whisper (large-v3-turbo).
 
 ## نقاط مفتوحة
 - [ ] سؤال للدكتور: في DES، هل يعتمد K[0] = PC-2(C0D0) كما في السلايد، أم K1 بعد الإزاحة كما في المعيار؟

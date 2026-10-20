@@ -1,0 +1,181 @@
+[00:00] Ok, uninformed search finds solution to the problem but with large problem.
+[00:07] Space is this method are not feasible due to the problem of combinational explosion.
+[00:15] A search which uses information about the current situation to reverse 3 is called heuristic search.
+[00:25] The first method, the first algorithm for heuristic search is called best fair search, best fair search.
+[00:36] From one element Q consisting of the root node until the Q is empty or the goal has been reached
+[00:44] determine if the first element in the Q is the goal node.
+[00:48] If the first element is the goal node do nothing.
+[00:52] If the first element is not the goal node, remove the first element from the queue and
+[01:00] add the first element shoulder in front of the queue and sort the entire queue by estimated
+[01:09] remaining cost.
+[01:11] This is called the heuristic function, that's a star of i, we'll see in a minute.
+[01:17] If a goal has been found in our success, otherwise it will announce failure.
+[01:25] Here it is the heuristic function for y equal h star of i, h star is given here, is given
+[01:33] for us to be able to solve the problem.
+[01:39] If you are asked to solve such a problem, you are given, you will be given this table.
+[01:47] stable, what does it mean at Shobai? It says from this state to goal, from this
+[01:54] state to goal like this one, from zero zero, the cost is eight, meaning we are
+[02:01] estimating to make eight moves to reach the goal. It might not be accurately
+[02:07] correct but it's you know an estimation. From the state four and three, we need
+[02:13] 8 steps to reach the goal. From 4 and 0 we have 5 steps to reach goal. From 0 and 3,
+[02:23] we need 5 steps to reach the goal. From 1 and 3, we need 4 steps also like I say here.
+[02:31] From 0 and 1, we need 2 steps to reach the goal. From 0 and 2, we need 1 steps to reach
+[02:38] the goal from two and anything we already reached the goal need zero steps that's what it means
+[02:45] so h star of y estimating from the current state to the goal how many steps we need to do
+[02:54] let's start with x and y zero and zero zero and zero meaning the cost how much we need eight
+[03:00] steps here 80 steps to reach the goal we can explore from this here it is from
+[03:09] zero and zero fill the first container come four and zero and fill the second
+[03:19] container it becomes zero and three now let's find what's the from this
+[03:26] going to state how many steps I need from the table here 4 and 0 8 5 steps f equal 5
+[03:32] from 0 and 3 it is also need 5 steps so best first say look for the best we
+[03:44] have 5 and 5 say if we have here 5 and 6 we'll take the 5 or if we have here
+[03:50] three and here two we take the two we take the best move first so both are the same we
+[03:58] take the left four and zero from here what we are going to do four and zero says fill
+[04:07] second container four and three empty first container it becomes zero zero here it is
+[04:14] poor water from first to the second becomes one and three so here four and
+[04:22] three from the table eight one and three from the table four zero zero the
+[04:29] table eight so we have eight four eight five the least one the least one for
+[04:37] these is four so we take the four and explore it here from this point one
+[04:46] 3 says fill the first container for the 3 empty the first container here it is
+[04:57] poor water from second to the first come four and zero empty the second
+[05:11] container becomes one and zero here all possible you know moves four and three
+[05:18] from the table we said 8 for 0 is 5, here it is, 0 and 3 is 5, 1 and 0, 1 and 0 is 3,
+[05:34] so we have 5, 8, 3, 5, 5, 8, 8, we take the least one is f equal to 3, so 1 and 0 we
+[05:44] explore this one now okay from this the state one and zero we can use r1 fill
+[05:52] the first container we can use fill the second container one and three we can
+[06:01] empty the first container zero zero and we can pour all water from x to y
+[06:07] from 0 and 1 from the table here 4 and 0 we set 5 1 and 3 4 0 0 f equal 8 here is
+[06:21] the first one 0 1 is 2 f2 so the least one for all these leaf nodes is 2 we
+[06:31] explore 0 and 1 ok fill the first container fill the second container empty
+[06:43] the second container and pour all water from the second to the first yeah so
+[06:52] 4 and 1 here is 1 0 3 5 0 0 8 1 and 0 is 3 the least value of these leaf nodes
+[07:01] is 1f e1 1 we'll explore this okay from four and one we will fill the second
+[07:16] container four and three empty the first container zero and one empty second
+[07:23] container in the first year and empty second here then fill from second to
+[07:34] the first it's so the main four and one the second one is poor water from the
+[07:41] first to the second the second becomes a three and the first one comes two so
+[07:47] this is the gold here we reached the gold clearly x2 and y is three f here
+[07:56] is zero so we stop we reached the gold and look at how many steps we have
+[08:02] than 1, 2, 3, 4, 5, 6. So here when we estimated 8 from the initial point is, you know, estimation
+[08:14] not very, very accurate, but it's close, you know. That's what is heuristic. Heuristic
+[08:21] is, you know, give an estimation. There is, you know, a small percentage of error.
+[08:30] This is called best sphere set.
+[08:34] Another algorithm is called branch and bound, branch and bound.
+[08:40] From a queue of partial pathes, the initial queue consists of 0 length, 0 step path from
+[08:47] the root node to the nowhere.
+[08:50] Until the queue is empty or the goal has been reached, determine if the first path
+[08:56] in the queue reaches the goal node.
+[08:59] If the first path reaches a goal node, do nothing.
+[09:03] If the first path does not reach the goal node,
+[09:07] remove the first path from the queue,
+[09:09] remove the new path is from the removed path
+[09:13] is by extending one step,
+[09:15] from new path is from the removed path
+[09:19] by extending one step,
+[09:21] add a new path to the queue,
+[09:23] sort the queue by some of cost accumulated so far,
+[09:27] with least path is in the front.
+[09:29] If two or more bathes reaches a common node, delete all bath except one that reaches a
+[09:36] common node with minimum cost.
+[09:39] If the gold has been found and now success other way and now it's faded, for the heuristic
+[09:45] function use fn equal depth of the three ie depth ish step cost one.
+[09:53] Let's see how it is.
+[09:55] Here it is.
+[09:56] so the heuristic function is the depth of the tree each level cost one from zero zero
+[10:05] from zero zero we didn't you know that we are level we are now at level zero f equal zero
+[10:11] if we explore this from zero zero fill the first container four and zero fill the second
+[10:19] container zero three now this is level one f equal one f equal one of course both the same
+[10:28] so we take the left one, here from 4 and 0 we fill the second container, empty the first container
+[10:39] and boil water from 4 to 1, it becomes 1 and 3, this is f equal to f equal to f equal to
+[10:48] but we're still here f equal 1 so we have to explore also this one, from 0 and 3
+[10:56] fill the first container, empty the second container and empty the second container
+[11:06] and pour water from y to x comes 3 and 0 this is f equal to and here all two
+[11:14] all of them two so we start with the lift four and three four and three look
+[11:24] this is a new one but 0 and 0 we have used it here so we cross it out 4 and 3
+[11:33] we're gonna be used here we'll cross this one out 0 0 here we will cross this
+[11:40] one out 3 and 0 we did not use it yet so now we'll explore for and here is
+[11:48] four and three empty first container empty second container and see this one
+[11:57] zero and three we have taken it before and four and zero we have taken it also
+[12:02] before here it is so this one we said we have been taken now one and three
+[12:09] we explore it empty first container we should say we have one fill first
+[12:19] container also here it is and empty second container here it is and fill
+[12:31] first container here it is so we have this you know possible moves zero and
+[12:37] three we've taken it before four and zero we have taken it before here it
+[12:41] where it is located. Four and three, we have taken it here. One and zero, it's in you. This
+[12:49] one is taken, this is one taken, we take three and zero. We didn't take it before. Fill empty
+[13:00] the first container, this is not, here is empty the first container, here is in the first
+[13:07] container then fill the second container comes three and three then fill the first container
+[13:14] four and zero and pour all water from X to Y becomes zero and three this one we've seen
+[13:22] it before by here it is four and zero we've taken it before here it is three and three
+[13:29] is a new zero zero taken before so we push it out so we are going to explore now
+[13:36] here this one this is three and this is three here the same so we take the
+[13:44] so one and zero explore it fill the first container
+[13:51] fill the second container empty first container pour all the water from x to y here it comes
+[13:57] like this this is old this is old see meaning we close it and this is we have used it before
+[14:04] we take it out. This is a new one. From here three and three, we explore it.
+[14:11] Filled first container, it's our, we've taken before. Empty first container we've taken before.
+[14:19] Empty second container we've taken before. Pour water from
+[14:25] second to the first, comes four and two, it's a new one.
+[14:29] and pour water from the first to the second, the remaining three and three was taken into four.
+[14:37] So we have two new ones, F4 and F4 here, we explore this one first. Okay, from
+[14:47] fill the first container, four and one, fill the second container zero and three,
+[14:56] empty second container and zero zero for all water from the second to the first
+[15:01] from one and zero look this is a new zero three we have taken it
+[15:07] zero zero i've taken it one and zero i've taken it now the next one we explore is four and two
+[15:13] because of theory equal four we explore four and two
+[15:21] fill the second container four and three
+[15:23] empty first container 0 and 2, empty second container 4 and 0, pour water from y to x
+[15:34] remain 4 and 2, pour water from 4 to 2 from 3 and 3, we've seen all these except 0 and
+[15:41] 2 and here 4 and 1, f5 and 5 we take the left one.
+[15:48] before we stop we have to explore this one because this is level 5 and this level 6 now
+[16:00] we explore it and then when we come this one in the next step we will find the solution
+[16:06] and we stop the last heuristic algorithm is A star search
+[16:18] From a Q of partial path is let the initial Q consist of zero link, zero step path from
+[16:27] the root node to anywhere until the Q is empty or the goal has been reached determine if
+[16:34] the path first path in the Q reaches the goal node.
+[16:39] If the first path reaches the goal node do nothing, if the path the first path does
+[16:44] much, reach the gold node, remove first path, remove a new method from the removed method
+[16:50] by extending one step, add a new method to the queue, sort the queue by some of cost accumulated
+[16:57] so far and estimate the cost remaining with least cost method in front. If two or more
+[17:06] method reaches common node delete all method except the one that reaches the common node
+[17:13] with minimal cost if the gold has been found and now success otherwise announced
+[17:18] let's see it's very easy let's see how it works ordering of successors most
+[17:27] promising successors are expanded first
+[17:31] evaluation function H is used which mean which measure the cost of going from
+[17:39] one node to gold node approximation which is used remember H star refused
+[17:45] it before so the heuristic function f of i equal g of i plus h of i to be able to
+[17:55] find the solution for the water container problem you must use the
+[17:59] following table which estimate the course from the state to the goal the
+[18:03] table of 0 to 4. For this problem as we've seen here it is the heuristic
+[18:09] function, g of i would say what is it, number of moves, the depth of the tree. h of i
+[18:18] equals remaining from the current state to the goal state. Here it is h of star, we
+[18:25] have seen it before in best first search and the heuristic function is here. It uses
+[18:33] depth plus remaining estimated distance. From zero zero we are at depth zero plus
+[18:43] eight remaining steps zero plus eight equal eight. Okay from zero zero we
+[18:52] filled the first container we can do fill the second container. Look at this
+[18:59] this is level one so we have f equal one plus four and zero five is six and level
+[19:07] one plus zero and three here is five that's all six both of them are six by
+[19:12] you know accident so we use the lift one we take the lift one to explore it
+[19:21] from zero zero we fill the second container here we we don't take empty the
+[19:31] first container because we've seen it before so with poor water from x to y it
+[19:37] comes one and three this is a new you see we these are in new here is f equal
+[19:48] this is the second level 2 plus 4 and 3 8 is 10 and also the second level plus 1
+[19:55] and 3 here is 4 2 and 4 is 6 so we have 6 here 6 here and 10 we take the
+[20:05] least one is 6 but take the left one so we you know have the same solution
+[20:12] We'll explore 1 and 3. From 1 and 3, fill first container, empty, not empty, pour all water from second to the first, come 4 and 0, empty first container, here it is, and empty second container, 1 and 0.
+[20:36] this is level three so f equal three plus eight here four and three so it's eleven
+[20:44] f equal three plus four and zero five here it is so it's eight f equal three plus also five here
+[20:52] it's eight f equal three plus one and zero three six so we have six six and ten look at this one
+[21:03] we cross it out, this one crossed out because we've used it before so six and six take the
+[21:10] lift one here fill the first container four and zero and fill the second container it's used
+[21:22] we gotta cross it out four water from the first to the second come zero and one this is a new
+[21:28] f equal here fourth level four plus five four and zero five so it's nine f equal four plus
+[21:41] zero and one two six so also we have six and six and here ten also but this is we
+[21:50] cross it out now let's fuse it no problem so the least one is six and six
+[21:58] take the left one here we explore it fill the first container and fill the
+[22:08] second container we've seen this one before but this is a new the fifth
+[22:15] level F equal five plus four and one is one meaning one remaining step so
+[22:22] So at 6 and 6 we take the left one, we explore 4 and 1, fill the second container, we've seen
+[22:32] it, and pour water from the first to the second, it becomes 2 and 3, and this is the
+[22:42] 6th level f equals 6 plus 4 and 3 8 is 14 and here f equals 6 plus 0 here it is
+[22:52] it's 6 6 and 6 the left one is the goal we stop this is a star search

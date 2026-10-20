@@ -1,0 +1,159 @@
+[00:00] Okay. We can solve the problem or any problem by two main categories of search.
+[00:10] The main category is called uninformed or blind search.
+[00:23] Blind search or uninformed, the same thing.
+[00:27] uninformed or blind search. Under this category of searching we have two
+[00:34] methodologies. The first methodology is called diphthersearch and the second
+[00:40] methodology is called breadth-first-search. Let's see the first methodology in
+[00:46] the blind search which is diphthersearch. We start like this from a one
+[00:53] element q consisting of root node until the q is empty or the goal has been reached. Determine
+[01:01] if the first element in the q is the goal node. If the first element is goal node, do nothing.
+[01:09] If the first element is not the goal node, remove the first element from the q and add
+[01:15] first element children if any to the front of the cube if the goal has been
+[01:22] found and now success otherwise announced failure such structure is stack
+[01:30] we use the idea of a stack from data structure leave them lost in first out
+[01:40] Let's see how we are going to solve the water container.
+[01:52] We will start x0 and y0, the Q it has the root 0 and 0, nothing else.
+[02:01] From this point what we can do, we have 8 rules.
+[02:05] The first rule applies, fill the first container.
+[02:11] the second rule apply fill the second container and nothing more this here from
+[02:19] R1 fill the first container become 4 and 0 and from second rule fill the second
+[02:27] container it becomes 0 and 3 so what do we remove 0 and 0 from open queue to
+[02:36] the closed Q and we add it's a children we add 4 and 0 0 and 3 to the Q to the
+[02:43] opening Q okay now the first opening Q the first element in it 4 and 0 so we
+[02:52] gotta work on 4 and 0 here it is 4 and 0 what we can do with it it's a children
+[03:00] the first rule cannot be obliged full we apply the second rule which is says
+[03:06] fill the second container it becomes four comma three a third rule apply empty
+[03:13] the first container it becomes zero and zero rule number six which is says
+[03:20] pour water from the first to the second until full so this is needy three there
+[03:26] is the remaining is one here one and three so we remove four and zero from
+[03:32] here 4 and 0 from the open queue put it in the closed and put the children 4 and 3
+[03:41] 0 0 1 3 to the open set however 0 and 0 we visited 4 it's in the closed set we
+[03:50] don't add it so we just add 4 comma 3 1 comma 3 and the remaining was 0 and 3
+[03:57] here because zero and zero already visited we just put in the open the note we did not visit before
+[04:06] as mentioned here notes already when the closed set is not added to the open list to avoid recycling
+[04:16] so the first in the open clue is four and three so we gotta take this one and explore it
+[04:22] it. From 4 and 3, we can use R1 or R2, but we can use R3, empty first container, here
+[04:32] is empty, 0 and 3, and we can use empty the second container, 4 and 0. One may ask about
+[04:46] rule number five, pour water from the three to the four. They are both full. It's not
+[04:55] useful. Or pour water from four to three, they are full. It's not useful. So we just
+[05:02] use them and we cannot add them to the over list because they are already used for
+[05:11] 3 it's in the closed list so the first element in the list now is 0 and 3 you
+[05:18] see we are going depth, depth first we taken one layer like this depth so now
+[05:26] we're gonna explore 0 and 3 here it is we can apply roll 1 fill the first
+[05:35] container four and three the second one is full we use the fourth rule empty the
+[05:44] second container three and three and zero this is there's a mistake here empty so
+[05:56] this is zero and zero this is supposed to be zero and zero and also we can
+[06:04] apply for all water from the from y to x so it's become 3 and 0 but this is
+[06:15] remember this is 0 0 ok so we remove 3 and 0 here remove 0 and 3 from the open
+[06:26] set put it in the closed set here and we put the children 4 and 3 it's in the
+[06:30] closed set, 0, 0 in the closed set and 3, 0 is not so we put in the front of the
+[06:38] queue 3 and 0 and the remaining from here is 1 and 3. Okay so for 3 we've seen it
+[06:49] before we said in the closed set it was 3 and 0 here is in the front. We
+[06:55] explore it the first this is the first rule fill the first container come four
+[07:07] and zero rule two fill the second fill the second container come three and three
+[07:16] third rule empty the first container come zero zero and rule six pour pour
+[07:25] water from first to the second until full so the three goes to here and becomes
+[07:33] this one zero so in the open you will remove will remove three and zero put it
+[07:40] in the closet here and we take the children four zero visited before three
+[07:48] three is not visited we added here zero zero visited zero three visited
+[07:52] here in the already in the closed set so the only one added 3 and 3 put in the front of
+[07:58] the open set. Now we'll explore 3 and 3 because 4 and 0 is already visited. Okay so we start
+[08:11] from 3 and 3 we can use R1 tell the first container or comma 3 and use the third
+[08:23] rule empty the first container 0,3 we use the fourth rule empty the second container
+[08:30] that becomes 3,0 and we can use also rule number five poor water from y to x becomes 4,2 as you
+[08:41] see here next step of course we use this one to close it and this one this one we have the
+[08:48] The new one is 4.2, while what we are going to do with it is we use 4.2, we can use fill,
+[08:57] the second container comes 4.3, empty the first container comes 0.2, and we can use
+[09:07] pour water from 4 to the 2 it comes 3 and 3, but it's here, you know, so we take
+[09:12] We need also another step where it's zero and two, zero and two we can use a pool or
+[09:22] water from the second to the first container and become the goal four comma zero and we
+[09:29] stop there is no much space here you know it's very small so that's why I did not
+[09:34] complete these two steps there is more to step yet here to reach the goal two
+[09:40] We add it at the end of the queue. In depth first we add it in the front of the queue. Here is the opposite. We add it at the end of the queue.
+[09:52] If the goal has been found, announce success otherwise announce failure.
+[09:58] nodes are examined level by level, open nodes are ordered in ascending order at depth,
+[10:09] nodes at the lowest level of the depth are at the front of the queue, so we use here
+[10:16] the structure FIFO first and first out, the depth first we use FIFO last and first
+[10:26] okay let's see how it goes we start from zero and zero open set is zero zero
+[10:34] close set nothing so what we can do we can use row R1 here fill the first
+[10:41] container four and zero we can use we go this way huh where you fill the second
+[10:50] container from zero comma three that we finished the first level this is
+[10:55] the second level now so we're going to go to start with this one then explore the next one
+[11:01] so exploring four and zero we can use R2 fill the second container for three we can use the third
+[11:10] rule empty the first container zero and zero we can use bore water from first to the second
+[11:22] it becomes one and three. you see here here is the open set and close set. now next we go to
+[11:30] this one like this level by level horizontally. zero comma three we explore it we use R1
+[11:38] fill the first one four comma three and we can use empty the second one zero zero we can use
+[11:47] pour water from 3 to the first container pour water or pour all water can work
+[12:00] rule 5 and rule 7 work here pour water or all water from y to x it becomes 3.0
+[12:10] what we're going to do next is we're going to start from this one
+[12:13] explore this one then explore this one but this is we've taken it before explore
+[12:20] this one then explore this one unless we've took it we took it here explore
+[12:27] this one you know we used it before explore this one if we didn't use it
+[12:31] before when they got an X level you work you know like this the same but we
+[12:39] go level by level in depth first we use you know vertical like this now here we
+[12:45] use level this level and then this is level this level then the next level like
+[12:50] that then the next level then the next level it's the tree is a huge by the
+[12:57] way but it will find all answers to the puzzle before before we we go to
+[13:16] the heuristic search, informed search, this is the second group of search. Let's compare
+[13:25] equally between deep-fair search and a bridge-fair search. The deep-fair search uses less memory
+[13:36] because it concentrates in one branch. But the bridge-fair search needs more memory
+[13:44] because it takes all branches in consideration at once. In terms of how quick who is fast,
+[13:59] the speed, it depends on where is the goal state. If the goal state is near the beginning,
+[14:06] I think a breadth first find it before depth, but if it's far away from the root depth first
+[14:16] find it.
+[14:17] Who's guaranteed to find the optimal solution?
+[14:24] The breadth first is guaranteed to find the optimal solution because it take into
+[14:33] consideration or reprenches.
+[14:36] depthfares is not guaranteed to find the optimal solution because it takes only one branch
+[14:42] and may go in one branch and does not go out of that branch like it get an infinite loop
+[14:53] and there is no solution in that branch and keep going that branch and it not reach
+[14:58] So this is a quick comparison between depth fairs and breadth fairs.
+[15:09] Sometimes you ask question, which one do you prefer to solve the problem, like the
+[15:15] problem of chess, shot-arrange chess.
+[15:21] Do you prefer to use depth fairs or breadth fairs?
+[15:25] You are tempted to say a breath phase, a breath phase is okay about the problems of memory.
+[15:32] We cannot use a breath because a chest, it needs a huge memory, so we use depth phase.
+[15:41] Another question sometimes you ask, which one do you prefer for solving the problem
+[15:47] of diagnosing the disease from its conditions, from its symptoms also we
+[16:01] cannot use breath because here's we talk about the huge memory so what we use
+[16:11] the diphthers. Another question we ask, which one do you prefer, diphth or diphth, for producing
+[16:26] some product from its basic elements, and the basic elements is not too many. In this
+[16:36] In this case, we use the breadfairs because it does not take much memory and we want to
+[16:43] create the best product from its basic component.
+[16:49] Okay, let's now go to the second group of search.
+[16:57] It's called heuristic search, heuristic search and form search.
+[17:02] meaning there is some way of helping to go in the searching.
+[17:12] All immediate successor states are sorted using heuristic information.
+[17:17] The sort function is called the heuristic evolution function.
+[17:25] In tree, at the erected graph, we use the root, a node with no predecessor, leaves nodes
+[17:35] with no successor, some standard terminologies, branches links between nodes, no node has
+[17:44] as its successor a node which is also its predecessor, each node has a level called
+[17:52] depth root has the depth of zero. Searchetry shows the best that have currently been explored
+[18:00] in a state space. Open node, we've seen it, node that has not yet been examined for possible
+[18:07] explosion expansion. Closed node, node that has already been examined and expanded. Search
+[18:17] technique the order which the open nodes are to be expanded like a tree like
+[18:24] this one here is the root from the root we can use R1 or R2 if you use R1 it
+[18:31] comes 4 and 0 if we from here we use R2 it comes 4 and 3 if we use R6 comes
+[18:39] like this, from this we can go like that, or we can go back like this, here, 0 and 3
+[18:51] we can fill, first container comes 4 and 3, we empty second containers, becomes, or
+[18:58] not empty, this is pour or water from here to here, comes 3 and 0, or 7, and this
+[19:07] This is a graph, a partial search graph for what could get a problem, a graph.
+[19:13] We create such a thing in our solutions.
+[19:17] Okay.
+[19:20] An informed search finds a solution to the problem, but with a large problem.
+[19:26] Space is this method that are not feasible due to the problem of combinational explosion.
+[19:34] A search which uses information about the current situation to reverse tree is called
+[19:41] heuristic search.
+[19:45] The first method, the first algorithm for heuristic search is called best fair search.
+[19:55] From one element Q consisting of the root node until the Q is empty or the goal has
+[20:02] the reach determined if the first element in the queue is the goal node.
+[20:07] If the first element is the goal node, do nothing.
+[20:11] If the first element is not the goal node,
+[20:14] remove the first element from the queue
+[20:18] and add first element shielding to the queue
+[20:22] and sort the entire queue
+[20:25] by estimated remaining cost.
+[20:29] This is called the heuristic function
+[20:31] let's just start off like we'll see in a minute. If a goal has been found enough success otherwise
+[20:39] I'm now in failure.

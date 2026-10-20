@@ -1,0 +1,399 @@
+[00:02] حسنا today we will start the first lecture in artificial intelligence
+[00:08] I will give you brief introduction about the course then we will start with chapter 1
+[00:16] In chapter 1 we will talk about introduction about artificial intelligence
+[00:21] We will define what is artificial intelligence
+[00:26] And we will talk about tasks and characteristics of artificial intelligence
+[00:32] In chapter 2 we will talk about problem solving and searching
+[00:39] We will take a case study, a puzzle and we will try to solve it
+[00:46] It can be solved by artificial intelligence very easily
+[00:50] But if you want to solve it by regular programming languages like Pascal, Java, C
+[00:59] It's difficult
+[01:03] Then we will talk about Prolog Language
+[01:07] In chapter 3 Prolog Language is a 5th generation language
+[01:13] Let me give you a brief about these 5 generations of languages
+[01:19] The first generation of language is called Basheel Language
+[01:25] The second generation is Simply Language
+[01:28] The third generation is called Procedural Languages
+[01:32] Like Java, C, Pascal, Delphi
+[01:37] It's the third generation
+[01:39] It has two characteristics
+[01:42] The first characteristic is what and how
+[01:48] What do you mean by what and how
+[01:51] What it means you are going to tell the program what you want the program to do
+[02:03] How and you tell it how to do it
+[02:06] For example
+[02:08] If you want to find the average of grades for the students enrolled in artificial intelligence class
+[02:17] We are going to tell the program to make a loop
+[02:23] While for a loop or whatever
+[02:26] And read the student grade
+[02:29] Add them, count them and at the end we divide some over count and get the average
+[02:38] So we tell the program what we want and how to do it
+[02:42] This is the third generation language also
+[02:45] It's called the procedure languages because we divide the program into sub-routines or procedure or we call it methods
+[02:54] In the fourth generation language we tell it what but we don't tell it how
+[03:02] It knows by itself how to do it
+[03:04] For example structure a query language as QL
+[03:08] You tell it select so and so or average or count or whatever
+[03:14] And it do it by itself we don't tell it how to do it
+[03:18] Also in Excel it has a language
+[03:22] We tell it we need the average of these grades
+[03:25] We didn't tell it to some and divide and count
+[03:29] By itself it will find the average
+[03:32] So we tell it what but we do not tell it how to do it
+[03:37] In the fifth generation language we don't tell it what
+[03:41] And we don't tell it how
+[03:43] But it has a new characteristic
+[03:47] A new two characteristic the first one called why
+[03:52] And the second called how
+[03:55] During the diagnosis or during the dialogue
+[04:00] Between for example a doctor and a patient
+[04:05] The patient asked the doctor why you are asking this question
+[04:09] And at the end of the dialogue also the patient asked the doctor
+[04:14] How did you arrive to this conclusion
+[04:17] For example let me give you an example
+[04:19] This is an example of an expel system
+[04:22] Where let's say a person felt sick
+[04:27] He called his friend to take him to the hospital
+[04:31] And the hospital emergency room they start
+[04:35] Ignossing him asking the patient a question
+[04:39] Do you have this do you feel this and that
+[04:42] During the diagnosis the patient asked the doctor
+[04:46] Why you ask me this question this is the first characteristic
+[04:49] And at the end when the doctor tell the patient
+[04:52] Well you have so and so disease
+[04:56] The patient asked the doctor how did you arrive to this conclusion
+[05:00] This is in the fifth generation language
+[05:04] That was in the prologue
+[05:06] In chapter 4
+[05:09] We have game playing
+[05:12] Game playing is connected tightly with artificial intelligence
+[05:18] Because in games you need to know how to solve the game
+[05:24] To ensure you win and not lose
+[05:27] We will see how in game playing
+[05:30] For example chess I would deal with chess game
+[05:33] And other games
+[05:36] And what are the algorithm we use to find the solution
+[05:42] In chapter 5
+[05:45] Talks about knowledge and reasoning
+[05:49] We stored knowledge in computer in a proper way
+[05:53] Using different method like proposition of logic
+[05:56] We've seen it before predicate logic
+[06:00] We'll use also rule based knowledge representation
+[06:06] We'll see also semantic net
+[06:09] We'll see frames scenarios
+[06:12] Etc. How to store the knowledge in the computer
+[06:16] Then after storing the knowledge
+[06:18] We need to be able to reason about it
+[06:21] We need to ask the computer a question
+[06:24] And it should answer
+[06:27] Using the knowledge we have stored
+[06:30] We will see main two reasoning methods
+[06:36] The first one is called forward chaining
+[06:38] Or it's called data driven
+[06:40] And the other one is backward chaining
+[06:43] Or we call it goal driven
+[06:46] This is in chapter 5
+[06:48] In chapter 6
+[06:49] We continue with knowledge intensive problem solving
+[06:53] How to solve problem
+[06:57] In a different way than the one in chapter 5
+[07:02] We will use a method called an origraph
+[07:07] Searching to solve a problem
+[07:12] In chapter 7
+[07:13] It talks about also unset knowledge
+[07:15] Knowledge that we are not sure of
+[07:18] How we going to store it
+[07:20] And how to go to reason about it
+[07:22] In chapter 8
+[07:24] It talks about machine learning
+[07:26] Which is very hot topic these days
+[07:28] Under machine learning
+[07:31] We get deep learning
+[07:33] We will see a brief introduction about machine learning
+[07:38] In chapter 9
+[07:40] It talks about communicating, perceiving
+[07:43] And acting and LP
+[07:45] And in chapter 10
+[07:47] It talks about artificial neural net pool
+[07:50] And it takes very brief introduction about neural net pool
+[07:55] And in chapter 11
+[07:57] We will talk about genetic algorithms
+[08:01] These you know some of the tasks
+[08:04] In artificial intelligence
+[08:06] And we will go now to chapter 1
+[08:09] And start talking about the introduction
+[08:11] The first one says
+[08:14] Artificial intelligence
+[08:17] Is the attempt to build
+[08:19] Computational model of cognitive process
+[08:21] Or to another way
+[08:23] In AI the aim is to make computer
+[08:25] Perform tasks that would be considered
+[08:27] Intelligent if done by human being
+[08:30] Again AI is a collective name
+[08:33] For the problems which we do not yet know
+[08:36] How to solve properly by computer
+[08:39] As soon as convincing success is attained
+[08:42] In any particular domain
+[08:44] That domain is transformed
+[08:46] In the English category of computer science
+[08:48] If you look at these two definitions
+[08:50] There is no relationship between them
+[08:52] Between the first and the second
+[08:55] That's why we have so many definitions
+[08:58] Of artificial intelligence
+[09:00] And no problem you know
+[09:02] But the first one is the most common one
+[09:05] Okay
+[09:09] Why study AI
+[09:13] Apart from the fact that
+[09:15] It is enormous fun
+[09:17] People study AI
+[09:19] Because they want to extend
+[09:21] The range of things computer can do
+[09:24] These people are interested
+[09:26] In technological application
+[09:28] Of AI research
+[09:31] Another point AI is
+[09:33] Of interest to engineers
+[09:35] Computer scientists as well as
+[09:37] Psychologists
+[09:39] Linguists and even to philosophers
+[09:42] All these people are interested in AI
+[09:46] This talk about engineers
+[09:48] Engineers you know for example
+[09:50] They build the robot
+[09:52] The robot need a mechanical engineer
+[09:55] And to build it
+[09:59] Computer scientists program
+[10:02] The robot to make it walk
+[10:04] To make it talk
+[10:06] Perform tasks
+[10:09] As well as psychologists
+[10:12] Psychologists also
+[10:14] Interested in
+[10:16] AI
+[10:19] I remember in the 50s
+[10:22] A PhD student called Eliza
+[10:26] When he did his thesis
+[10:29] Of dissertation
+[10:31] He wrote a program intelligent program
+[10:34] To imitate psychologists
+[10:37] Person
+[10:39] To help patient
+[10:44] Was
+[10:47] Like a psychologist
+[10:49] And asked the patient
+[10:51] To start asking his name
+[10:53] And then how you feel
+[10:55] Why you do that
+[10:57] And etc
+[10:59] It's a dialogue
+[11:01] Between a patient and psychologist
+[11:03] Linguist meaning
+[11:08] Linguist is the language
+[11:11] Scientist
+[11:14] They are interested in how the computer
+[11:16] Can understand written language
+[11:20] How does the computer understand it
+[11:22] How do we store it
+[11:24] How do we classify the sentence
+[11:27] And the structure of the sentence
+[11:30] And the meaning of it
+[11:32] All this of interest to linguist
+[11:35] And philosopher
+[11:38] When you studied
+[11:41] Digital logic
+[11:44] Logic and computer
+[11:48] Computer goes together
+[11:51] That's why philosophers are interested in AI
+[11:55] One might expect AI
+[11:57] To include a definition of intelligence
+[12:00] Human intelligence
+[12:04] If so one may get this appointed
+[12:09] There is no definition of intelligence
+[12:12] But there are characteristics of intelligence
+[12:15] If it is no
+[12:19] It is no easier for an AI researcher
+[12:22] Or practitioner
+[12:24] To give a definition of
+[12:26] Intelligence
+[12:28] Than for a biologist to give a definition of life
+[12:30] It's also
+[12:31] There is no definition for intelligence
+[12:33] No definition for life
+[12:35] So don't be disappointed
+[12:39] Both are concepts
+[12:41] With a complex contextual meaning
+[12:44] In every day
+[12:47] Conversation
+[12:49] But neither yields a precise or scientific definition
+[12:52] You might find
+[12:54] Definition
+[12:56] For intelligence and life
+[12:59] But scientists do not agree on them
+[13:01] There is no agreement
+[13:03] For a specific definition of intelligence
+[13:06] Nor for life
+[13:08] Okay
+[13:12] Touring test
+[13:15] The touring test is an ideal version
+[13:17] Of behavioral test
+[13:19] Behavioral test
+[13:21] For intelligence
+[13:22] First offered by the British mathematician
+[13:26] And one of the founders of AI
+[13:28] Ellen Turing
+[13:30] As you see in the picture here
+[13:34] There is an experimenter here
+[13:37] A person sitting next to a computer
+[13:40] This computer connected via internet
+[13:43] Or telephone lines or whatever
+[13:50] But now we connected through internet
+[13:54] We have
+[13:56] Let's say here in Japan
+[14:00] A person sitting here next to a computer
+[14:03] Controlled by a human this computer
+[14:06] And here is in China
+[14:08] For example a computer by itself
+[14:11] The experimenter
+[14:13] Write a question using his keyboard
+[14:16] And screen press enter
+[14:18] The question is displayed
+[14:21] On the screen of this computer
+[14:23] And this computer
+[14:25] The person here answer the question
+[14:29] And send the answer
+[14:31] And this computer answer the question
+[14:33] And send the answer
+[14:35] Now this test is behavior
+[14:38] Test
+[14:39] Not really intelligent test
+[14:42] So in terms of behavior
+[14:45] Human is known for mistakes he make
+[14:50] When typing
+[14:52] And very slow and typing
+[14:54] The computer is fast
+[14:56] So the computer here
+[14:59] Can make delay when typing his answer
+[15:02] And make mistakes and so on
+[15:04] Like a human
+[15:06] And send this answer
+[15:08] Now if the experimenter here
+[15:11] Cannot distinguish the answer
+[15:14] The answer is coming from controlling human
+[15:17] Or from the computer
+[15:19] We say the computer is intelligent
+[15:22] Again if the experimenter here
+[15:25] Cannot distinguish between
+[15:28] The answer coming from this human
+[15:32] And this computer
+[15:34] We say the computer is intelligent
+[15:36] So this is behavior at least
+[15:39] Here is again the experimenter
+[15:42] Is seated at a terminal connected
+[15:45] To another human being or
+[15:48] The control and a computer
+[15:51] The objective is to decide which is which
+[15:54] By asking suitable question of each
+[15:58] Both will do all they can to fool
+[16:01] The experimenter
+[16:03] For example the computer might
+[16:06] Pretend to be bad at arithmetic
+[16:10] If you are unable to separate
+[16:13] Man from machine
+[16:15] Then according to touring
+[16:18] The computer is intelligent
+[16:21] However we are not meant
+[16:24] To take the touring test too literally
+[16:28] As it is really another way
+[16:31] Of saying that intelligence
+[16:33] Is judged on the basis of behavior
+[16:37] Okay there is here
+[16:42] A comparison between
+[16:44] Mental and physical machine
+[16:47] Two concepts which are not new
+[16:50] Will be defined next
+[16:53] There is physical machine
+[16:56] Computers can be termed as physical machine
+[17:00] They are made of electronic component
+[17:03] That one can touch
+[17:06] And they execute million of instruction
+[17:09] In a second, faultlessly
+[17:12] Computer are only of interest to AIB
+[17:15] Because they offer a physical basis
+[17:18] For mental machine
+[17:21] So the other term is mental machine
+[17:24] What do you mean by mental machine
+[17:27] Is computer software
+[17:30] Which are much more interesting
+[17:33] And complex
+[17:36] While mental machine is interesting
+[17:39] They can also be creative
+[17:42] And imaginative
+[17:45] And emotional
+[17:48] And more or less behave like a human mind
+[17:51] That's why I'm interested to view
+[17:55] People in AI try to build
+[17:58] Computer programs that reason
+[18:01] In the same way as humans
+[18:04] But without going through the same
+[18:07] Electrical and chemical processes in the brain
+[18:14] And that is founded on analogy between
+[18:17] Human and computer
+[18:20] Here is the comparison
+[18:22] Mental machines we said
+[18:25] In term of computer is the software
+[18:28] Computer programs
+[18:30] In humans it's a human mind
+[18:33] Physical machine and computer is computer hardware
+[18:36] In human brain
+[18:39] But it is not concerned with the analogy
+[18:42] Which is rather weak
+[18:45] It is concerned only with the analogy
+[18:48] Between particular computer programs
+[18:51] And human mind
+[18:55] AIB between the two mental machines
+[18:58] Which is much stronger
+[19:03] However the question remains
+[19:06] Can two closely analogous mental machines
+[19:09] Be implemented in terms of two dissimilar
+[19:13] The answer we are going to see in this course
+[19:16] That to a certain extent they can
+[19:19] A quick survey
+[19:24] For artificial intelligence
+[19:27] Let us do a quick survey of what computers can do
+[19:30] By programming them for a number of tasks
+[19:33] Listed here
+[19:36] The task playing chess
+[19:39] Best program has ground master rating
+[19:44] Computer defeated the Russian champion in chess
+[19:48] Providing mathematical theorems
+[19:52] Symbols, exercises in a group theory
+[19:55] Topology geometry machines
+[19:58] Expert system virtually applicable all domain
+[20:01] I gave you an example of expert system
+[20:03] About the patient at the doctor
+[20:05] In the beginning of this chapter
+[20:08] Writing computer programs
+[20:11] Desire is specified by
+[20:14] Example giving typically in both
+[20:17] Output sequence
+[20:20] A few simple programs have been automatically written
+[20:23] Understanding reading languages
+[20:26] It is possible to have a convincing conversation
+[20:29] About very limited area
+[20:32] Between intelligent software
+[20:36] And human
+[20:39] Visual perception
+[20:42] Computer can understand simple sentences
+[20:45] And limited vocabulary
+[20:48] Our advantage domain can see
+[20:51] Can hear, analyze what tears
+[20:54] And it sees
+[21:03] Does this mean that every day task
+[21:06] Require more intelligence
+[21:09] Know what they are unconscious
+[21:12] This is by no means an exhaustive list
+[21:15] But there is some feel of the state of the art
+[21:19] And focus of attention

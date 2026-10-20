@@ -4,7 +4,7 @@
 |---|---|
 | الفصل | Fall 2026 |
 | المحاضر | Prof. Samy Abu-Naser |
-| المرجع | AI Lecture Notes |
+| المرجع | [AI Lecture Notes](06-Resources/AI-book-Lecture-Notes.pdf) |
 | موعد المحاضرة | — |
 | توزيع العلامات | — |
 

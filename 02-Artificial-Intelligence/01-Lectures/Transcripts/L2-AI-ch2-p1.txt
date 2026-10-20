@@ -1,0 +1,206 @@
+[00:01] حسنا today we are going to talk about chapter 2 and artificial intelligence title problem solving and searching
+[00:11] let's start with a puzzle called water container problem
+[00:24] there is a 4 liter container and 3 liter container
+[00:37] neither has a measuring mark
+[00:41] doesn't show it
+[00:42] this says here is 1 liter 2 3 4 no no measuring marks
+[00:46] on it
+[00:47] there is a bomb
+[00:49] here is the bomb
+[00:50] water bomb
+[00:51] that can be used to fill the containers with water
+[00:56] we can use it to fill these containers with water
+[00:59] so what is the problem
+[01:03] the problem is to solve
+[01:05] to get exactly 2 liter of water in the 4 liter container
+[01:11] so we want to put 2 liter in this 4 liter container
+[01:15] this is the goal
+[01:16] this is our goal
+[01:18] to put 2 liter of water in the 4 liter container
+[01:22] okay let's see the solution
+[01:26] how we are going to do that
+[01:28] from initial state to goal state
+[01:32] through appropriate sequence of moves or actions
+[01:36] such as filling and emptying the containers
+[01:40] the 2 containers at any given time is a problem state
+[01:52] we want to know at any given time
+[01:55] how much water in the first one and in the second one
+[01:59] let x
+[02:04] let x be content of the 4 liter container
+[02:08] let's call this one
+[02:10] the big one is x
+[02:12] and we call the second one the 3 liter container y
+[02:15] so it's easier to use x and y
+[02:17] then x,y
+[02:21] problem state represented by an ordered pair
+[02:25] at any time we know x,y
+[02:28] the value of x and the value of y
+[02:30] to know how much water in each
+[02:33] the set of all ordered pairs is
+[02:36] the space of the problem status
+[02:39] states or the state space of the problem
+[02:43] we always talk about the space
+[02:48] how much memory it needs
+[02:51] or how we are going to store these x and y
+[02:57] the state space x and y
+[03:00] x can take water
+[03:03] 0 or 1,2,3,4 liter
+[03:07] 0 meaning empty 4 is full
+[03:10] y the 3 liter container can take
+[03:13] 0 or 1 or 2 liter
+[03:16] 3 liter of water
+[03:19] that structure represent the state space
+[03:22] we can use victor,we can use sets
+[03:25] we can use arrays,list
+[03:27] essentially anything you want to store
+[03:29] the values fix and y
+[03:31] problem statement
+[03:34] initially
+[03:37] the value of x is 0
+[03:40] and y is 0 meaning both
+[03:43] containers are empty
+[03:46] no water in each one
+[03:49] goal state
+[03:51] we said earlier we need
+[03:53] to put 2 liter of water in the first container
+[03:57] and the second one doesn't matter how much in it
+[04:00] our goal is to have
+[04:02] 2, anything
+[04:05] where y any possible number moves
+[04:08] transfer from one state into another
+[04:11] states
+[04:15] operators determine the moves
+[04:18] so what we are allowed to do
+[04:21] on the 2 containers x and y
+[04:24] operator for the problem state
+[04:27] we are allowed fill the 4 liter container
+[04:30] fill it fill the first container
+[04:33] put in it 4 liter water
+[04:36] second operator fill
+[04:39] the 3 liter container
+[04:44] third move empty the 4 liter container
+[04:47] empty the first one
+[04:50] completely empty it
+[04:53] fourth move empty the third
+[04:56] 2nd one empty it
+[04:59] fifth
+[05:02] pure water from 3 liter container
+[05:05] into 4 liter container until 4 liter container
+[05:08] so we take water from
+[05:11] the second from the 3 liter container
+[05:14] and we put it in the first one
+[05:17] the 4 liter container at the digital
+[05:20] and the remaining water in the 3 liter container
+[05:25] sixth
+[05:27] pure water from 4 liter container
+[05:44] and the remaining water in the fourth
+[05:46] and the first one
+[05:48] ساعدة all the water from the three- Pangubian container to the four-
+[05:54] Pangubian container.
+[05:55] meaning take all the water from the second one to the first one.
+[05:59] Meaning the second one is empty.
+[06:00] meaning the second one is empty.
+[06:03] Put all the water in the three little container
+[06:07] into the four little container.
+[06:09] And it, operator move for all water
+[06:15] from four little container into the three little container.
+[06:19] Take all water from the first one,
+[06:22] but in the second one, meaning the first one is empty.
+[06:27] Okay, precondition need to be satisfied
+[06:29] for an operator can be applied. We can't do any move here unless its condition is satisfied.
+[06:40] Example number one can be applied if there is less than four liter water in the container.
+[06:46] The first rule says fill the first the four liter container. If it is full we can put any
+[06:55] or water but if it's let's say two or three or one litter we can fill it to be four litter
+[07:04] container that's what we mean the precondition should be satisfied if there is less than four litter
+[07:14] than four litter and the four litter container then fill the four litter container this is the
+[07:19] the rule. Adding a precondition to the operators, then generation of production rules forwarded
+[07:29] from rule 1, if x, y, x is less than 4, then it becomes 4, y, fill the first container.
+[07:48] that we come for. The forward set of production set, let's see, the remaining production,
+[07:58] this is the first production, we set the x less than 4, then 4,y, fill the first letter
+[08:06] container, fill it meaning come 4. The second rule, if y less than 3, fill it, x
+[08:15] remain as is but the second container it has a three-liter. A third rule if third rule
+[08:24] empty the first container. If x is greater than zero then x becomes zero empty. If empty
+[08:34] the second container if y is greater than zero it has water then empty it. X remain
+[08:40] as is, but y becomes zero. Now the fifth rule says poor water from second to the
+[08:49] first until the first is filled. What's the precondition for that? It says if the
+[08:56] amount of water in both containers x plus y is a greater or equal 4 and y is a
+[09:03] greater than zero then pour water from x into y until it's full so y is four and
+[09:10] the remaining water in the second container the remaining water is y
+[09:16] minus four minus x six rule pour water from the first to the second until the
+[09:26] second is full the precondition the amount of water is a greater equal to
+[09:32] 3 and x is greater than 0 then y has a 3 liter and the remaining water in the
+[09:42] first container x minus 3 minus 1. The rule 7 pour all water from y into x
+[09:51] all water. What's the recondition if x plus y is less or equal for the amount
+[09:59] of water and y is greater than zero then x has in it x plus y all amount of water from
+[10:10] both and y is zero rule 8 bore all the water from x into y if the amount of water is less
+[10:24] or equal to 3 and x greater than zero then x becomes empty and all water in the second
+[10:32] container x plus y. In certain states more than one rule can be applied.
+[10:41] Example, if we have the case the first x is 4 and y is 0. Which of the 8 of these
+[10:52] rules is satisfied. The first rule satisfied is R2. If Y is less than 3, fill the second
+[11:05] container R2. Also, the third rule is satisfied. Empty the first container because if it's
+[11:16] greater than zero it becomes zero our three also r6 is satisfied pour water
+[11:26] from x into y pour water from x into y until it is filled so we take three
+[11:37] letter from the first one but it in Y it's full and one remaining letter in X so R2, R3,
+[11:47] R6 are satisfied. Okay control or search strategy how we are going to work selecting rules keeping
+[11:57] track of those sequence of rules that have already been tried and the state produced by
+[12:06] them. Goal state provides a basis for determination of the problem solving
+[12:14] tasks. So we need to know the goal. The goal for our case is to have two letters in
+[12:19] the first container and X. If we reach this point we stop. Okay something
+[12:28] called batting matching stage, we will have a diagram, an extra slide. Batting matching,
+[12:43] what do I mean by that? Execution of a rule requires a match. Pre-conditions match content
+[12:50] of a rule that goes to work in memory and vice versa from working to the rule for
+[12:59] matching, when match is found the rule is applicable. Several rules may be applicable
+[13:07] as we saw in the previous example. Some terminology conflict resolution, what do
+[13:17] mean by conflict resolution? Selection strategy, stage, meaning selecting one
+[13:25] rule to execute from a group conflict resolution conflict we have more than
+[13:33] one rule can be executed at once the resolution is the solution meaning is
+[13:39] to select one of the three group the strategy of selecting one from these
+[13:44] rules that can be executed at once action stage applying the action part
+[13:51] of the rule, meaning changing the content of the work space, a new pattern, new matches,
+[13:59] then a new set of rules eligible for execution, recognize a control cycle, production system.
+[14:10] Content of work space, you know, look at the content of the work space, then candidate
+[14:17] rule for execution, which rule can be executed, search strategy.
+[14:22] rule surveys the entire workspace. A rule activates itself when its condition matches
+[14:31] the content of the workspace, meaning the rule can be executed if the precondition is satisfied.
+[14:38] Advantage is adding, deleting, revising rule without disturbing the rest of the system.
+[14:45] here is again the eight rules in more clear way the first rule if x is less
+[15:03] than 4 then we said fill x it becomes like this in the working memory if y
+[15:09] the second rule fill y if y less than 3 then fill y it becomes x and 3 for
+[15:19] Third rule, empty the first container, if x greater than zero comes in work in number
+[15:26] zero comma y. Empty the second container of y greater than zero then empty y, x comma
+[15:33] zero. The poor water from second to first from x to y, it is the precondition we said
+[15:41] x plus y is greater than or equal to the amount of water. And y greater than zero
+[15:47] then fill the x from y, it becomes like this 4, y-4-x, the remaining water, pour water
+[15:56] from first to the second from x to y, the amount of water must be at least 3 and x
+[16:05] greater than 0, then we fill y from x, y becomes full, remaining water in x. The
+[16:16] The seventh rule says if pour all the water from Y to X, if the amount of water X plus
+[16:26] Y is less than or equal to 4, and Y greater than 0 then fill X from Y. X has all water
+[16:37] and y is zero. For the last rule, rule eight, fill all water from x to y, the amount of
+[16:49] water must be less or equal to three and x greater than zero, then fill y from x becomes
+[16:56] x empty and all water in y is x plus one. Okay, let's see the production system which
+[17:03] sure to kind of a little bit ago. We have rules, eight rules are one to eight, and we
+[17:14] have facts, given facts, initial facts, and we have something called match, select, execute.
+[17:23] to start here from the fact given facts like we can start with x0 and y0 it goes to the
+[17:37] rule to make a match which rule is satisfied the precondition of it satisfied from the
+[17:44] facts here, okay, we'll get a conflict set, meaning maybe more than one rule is can be
+[17:56] executed at the same time, we select one, then executed the result of the rule executed,
+[18:06] it's stored in or stored in the fact or database, then we continue take what's
+[18:13] here in the facts and database, match with rules, see which rule can be executed, select
+[18:22] one, executed, results stored here. We continue like this, production system until we find
+[18:29] the goal or all rules are executed, no new rules available. This is the production
+[18:37] production system when no information is available to judge the one rule is better
+[18:44] than the rest of the applicable rules when systematic search for the state
+[18:50] space is necessary for finding solution when no information which action is
+[18:58] better than the other and when no information on the progress to our
+[19:03] solution then blind search, exhaustive search is being used. When the number of
+[19:10] states is high, blind search is not an efficient method to use. Let's see some
+[19:17] terminologies. State j is an immediate successor of state i. After the state i
+[19:25] i come to state j. State i is a successor of the state k. All states that can be reached
+[19:38] from initial states are search space. We call it search space. Each intermediate state
+[19:47] generates an exhaustive set of successors. Here it is, we start from initial state.
+[19:57] It can't go as to K or it can't go as to something else, from K we can't go to I, it can't go like this, intermediate states, I can't go to J, from J we can't go maybe to go to state or it can't come this way to go to state.
+[20:15] Exhaustive search leading to combination of explosion.
+[20:21] To prevent combination of explosion information at each intermediate state to identify which
+[20:31] immediate successful is most promising, which successor is good.
+[20:39] Blind search, blind search, exhaustive search, uninformed search mean the same thing.
+[20:48] search and uninformed search, meaning the same thing.

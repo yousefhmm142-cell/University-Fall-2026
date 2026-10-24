@@ -26,6 +26,7 @@
 | # | التاريخ | الموضوع | الملفات |
 |---|---|---|---|
 | 1 | 14/15-10-2026 | Introduction: Definition, Lifecycle, Evolution, Roles | [السلايدات](01-Lectures/Lect01-2026-10-14/) · [الملخص](05-Notes/Lect01-Introduction.md) · [تفريغ كلام الدكتور](01-Lectures/Lect01-2026-10-14/transcript-auto.txt) · [تسجيل الفيديو (Drive)](https://drive.google.com/file/d/1fltMmwMm4cLua3qLQ2mOJklq6IrQ9Md_/view) |
+| 2 | 21/22-10-2026 | Stages in a DS Project (Modelling, Evaluation, Deployment) + 12 Applications + Logistic Regression (لوح) | [المجلد](01-Lectures/Lect02-2026-10-22/) · [الملخص](05-Notes/Lect02-Project-Stages-and-Applications.md) · ⏳ Part 1 والسلايدات ناقصة |
 
 ## المراجع
 - [السيلابس](06-Resources/Intro_to_DS-Syllabus.docx)

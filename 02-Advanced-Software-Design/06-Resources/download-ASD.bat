@@ -23,11 +23,10 @@ where ffmpeg >nul 2>&1 || if not exist "ffmpeg.exe" (
     set "FMT=-f bestaudio[ext=m4a]/bestaudio"
 )
 
-REM --- Lectures 1-4: already transcribed, no need to download ---
-REM call :dl 01 https://youtu.be/kJRJvl9bHMk
-REM call :dl 02 https://youtu.be/g2kvjli00Zg
-REM call :dl 03 https://youtu.be/jozWCtD5Z1s
-REM call :dl 04 https://youtu.be/kLLgcOE7bV4
+call :dl 01 https://youtu.be/kJRJvl9bHMk
+call :dl 02 https://youtu.be/g2kvjli00Zg
+call :dl 03 https://youtu.be/jozWCtD5Z1s
+call :dl 04 https://youtu.be/kLLgcOE7bV4
 
 call :dl 05 https://youtu.be/o5W7R2c-1iM
 call :dl 06 https://youtu.be/lUOhckt6pYI

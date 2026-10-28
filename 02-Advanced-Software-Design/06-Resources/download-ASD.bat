@@ -12,8 +12,7 @@ cd /d "%~dp0"
 set "OUT=ASD-Audio"
 if not exist "%OUT%" mkdir "%OUT%"
 
-echo Updating yt-dlp...
-yt-dlp.exe -U
+REM To update yt-dlp (only if downloads start failing), run once: yt-dlp.exe -U
 
 set "FMT=-x --audio-format mp3 --audio-quality 0"
 if exist "ffmpeg.exe" set "FMT=%FMT% --ffmpeg-location ."

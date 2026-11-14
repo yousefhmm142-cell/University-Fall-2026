@@ -1,0 +1,172 @@
+<title>InfoSec Activity 1 Practice</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: one reading column; sticky status bar (timer + progress); questions as numbered items, Moodle-style */
+:root {
+  --bg: #f5f6f8; --surface: #ffffff; --fg: #1b2230; --muted: #5d6676; --line: #dde1e8;
+  --accent: #2c5d8a; --accent-soft: #e6eef6; --ok: #1d7a4c; --ok-soft: #e3f3ea; --bad: #b3362f; --bad-soft: #f8e6e4; --warn: #a6620a;
+  --f-ui: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif;
+  --f-q: "IBM Plex Sans", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --surface: #1a2029; --fg: #e4e8ee; --muted: #9aa3b2; --line: #2c3440;
+  --accent: #7fb0dc; --accent-soft: #1d2b3a; --ok: #5cc28f; --ok-soft: #16291f; --bad: #ec8078; --bad-soft: #2f1a19; --warn: #e3a54b; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --surface: #1a2029; --fg: #e4e8ee; --muted: #9aa3b2; --line: #2c3440;
+  --accent: #7fb0dc; --accent-soft: #1d2b3a; --ok: #5cc28f; --ok-soft: #16291f; --bad: #ec8078; --bad-soft: #2f1a19; --warn: #e3a54b; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--f-ui); font-size: 15px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+.wrap { max-width: 760px; margin: 0 auto; display: grid; gap: 20px; }
+header.intro { padding-top: 28px; display: grid; gap: 8px; }
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 0; text-wrap: balance; }
+.meta { color: var(--muted); margin: 0; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 0; padding: 0; list-style: none; }
+.facts li { background: var(--accent-soft); color: var(--accent); border-radius: 999px; padding: 2px 12px; font-size: .85rem; font-weight: 500; }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.timer { font-family: var(--f-mono); font-size: 1.35rem; font-variant-numeric: tabular-nums; direction: ltr; }
+.timer.low { color: var(--warn); }
+.prog { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
+button { font: inherit; font-weight: 600; border-radius: 8px; padding: 8px 16px; cursor: pointer; border: 1px solid var(--accent); background: var(--accent); color: var(--surface); }
+button.ghost { background: transparent; color: var(--accent); }
+button:focus-visible, input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+ol.qs { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.q { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; display: grid; gap: 10px; }
+.q[data-state="ok"] { border-color: var(--ok); }
+.q[data-state="bad"], .q[data-state="none"] { border-color: var(--bad); }
+.qhead { display: flex; justify-content: space-between; gap: 10px; color: var(--muted); font-size: .8rem; letter-spacing: .04em; text-transform: uppercase; }
+.qtext { font-family: var(--f-q); font-weight: 500; margin: 0; direction: ltr; text-align: left; }
+.opts { display: grid; gap: 6px; direction: ltr; }
+.opts label { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; font-family: var(--f-q); }
+.opts label:hover { border-color: var(--accent); }
+.opts input { margin-top: 5px; accent-color: var(--accent); }
+.opts label.is-correct { background: var(--ok-soft); border-color: var(--ok); }
+.opts label.is-wrong { background: var(--bad-soft); border-color: var(--bad); }
+.why { margin: 0; padding: 10px 12px; border-radius: 8px; background: var(--accent-soft); font-size: .92rem; }
+.why b { color: var(--accent); }
+.result { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; display: grid; gap: 8px; }
+.score { font-family: var(--f-mono); font-size: 2rem; direction: ltr; text-align: right; margin: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.tag { font-weight: 600; }
+.tag.ok { color: var(--ok); } .tag.bad { color: var(--bad); }
+@media (prefers-reduced-motion: no-preference) { .q { transition: border-color .2s; } }
+</style>
+
+<div class="wrap" dir="rtl">
+  <header class="intro">
+    <h1>تدريب النشاط الأول: أمن المعلومات</h1>
+    <p class="meta">25 سؤال اختيار من متعدد من سلايدات Chapter 1 و Chapter 2، بنفس شروط النشاط. الأسئلة من إعداد مساعدك الدراسي، وليست أسئلة الدكتور.</p>
+    <ul class="facts"><li>25 سؤال</li><li>30 دقيقة</li><li>Chapter 1 + 2</li><li>الترتيب يتغير كل محاولة</li></ul>
+  </header>
+
+  <div class="bar" id="bar">
+    <span class="timer" id="timer">30:00</span>
+    <span class="prog" id="prog">أجبت 0 من 25</span>
+    <button type="button" id="submitBtn">تسليم</button>
+  </div>
+
+  <section class="result" id="result" hidden aria-live="polite">
+    <p class="score" id="score"></p>
+    <p id="verdict" style="margin:0"></p>
+    <div class="actions">
+      <button type="button" id="retryBtn">محاولة جديدة</button>
+      <button type="button" class="ghost" id="wrongOnlyBtn">اعرض الأخطاء فقط</button>
+    </div>
+  </section>
+
+  <form id="quiz"><ol class="qs" id="qs"></ol></form>
+</div>
+
+<script>
+const BANK = [
+ {q:"The paper that started the study of computer security was:", o:["Rand Report R-609","ARPANET Program Plan","SwA Common Body of Knowledge","The McCumber Cube"], a:0, w:"السلايد: Information security began with Rand Report R-609 (paper that started the study of computer security).", c:"Ch1"},
+ {q:"\"Making sure that the information has not been changed from its original\" describes:", o:["Confidentiality","Integrity","Availability","Possession"], a:1, w:"هذا تعريف Integrity في سلايد Primary Goals. والدكتور قال عنها: حط تحتها 100 خط أحمر.", c:"Ch1"},
+ {q:"Which concept assures that individuals control what information related to them may be collected, stored, and disclosed?", o:["Data confidentiality","System integrity","Privacy","Authenticity"], a:2, w:"Privacy فرع من Confidentiality يخص تحكّم الفرد بمعلوماته. أما Data confidentiality فهي عدم كشف المعلومات لغير المصرح لهم.", c:"Ch1"},
+ {q:"Which of the following is NOT one of the critical characteristics of information?", o:["Utility","Possession","Accuracy","Scalability"], a:3, w:"الخصائص السبع: Availability, Accuracy, Authenticity, Confidentiality, Integrity, Utility, Possession. ليس بينها Scalability.", c:"Ch1"},
+ {q:"How many cells does the McCumber Cube (CNSS model) contain?", o:["9","18","27","36"], a:2, w:"3 أبعاد × 3 عناصر: (C, I, A) × (Storage, Processing, Transmission) × (Policy, Education, Technology) = 27.", c:"Ch1"},
+ {q:"Which implementation approach has the highest probability of success?", o:["Bottom-up, initiated by system administrators","Top-down, initiated by upper management","Outsourced to a vendor","Ad hoc, as incidents occur"], a:1, w:"Top-down يبدأ من الإدارة العليا، ويحدد السياسات والأهداف والمسؤوليات، وهو الأنجح خصوصاً مع SDLC. أما Bottom-up فنادراً ما ينجح.", c:"Ch1"},
+ {q:"The key advantage of the bottom-up approach is:", o:["Strong organizational staying power","Participant support across the organization","Technical expertise of individual administrators","Clear accountability for each action"], a:2, w:"ميزته الوحيدة في السلايد: technical expertise of individual administrators. أما الخيارات الأخرى فهي ما ينقصه بالضبط.", c:"Ch1"},
+ {q:"The CISO usually reports directly to the:", o:["CIO","CEO","Board of directors","Systems administrator"], a:0, w:"السلايد: CISO … Usually reports directly to the CIO.", c:"Ch1"},
+ {q:"Which of the following is NOT a component of an information system?", o:["Procedures","People","Firewalls","Networks"], a:2, w:"المكونات الست: Software, Hardware, Data, People, Procedures, Networks. الـ Firewall أداة حماية، وليس مكوناً.", c:"Ch1"},
+ {q:"Data known only by very high authority persons, whose loss may cause critical damage to the company, is classified as:", o:["Public","Private/internal","Confidential","Secret"], a:3, w:"Secret أعلى تصنيف في السلايد. أما Confidential فيعرفها عدد محدود من المستخدمين.", c:"Ch1"},
+ {q:"A fundamental security problem identified in ARPANET was:", o:["Lack of encryption hardware","Nonexistent user identification and authorization","Too many firewalls","Slow microprocessors"], a:1, w:"مشاكل ARPANET في السلايد: لا إجراءات أمان لاتصالات dial-up، ولا تعريف أو تفويض للمستخدمين.", c:"Ch1"},
+ {q:"What is the first phase of the Security Systems Development Life Cycle (SecSDLC)?", o:["Analysis","Logical design","Investigation","Implementation"], a:2, w:"الترتيب: Investigation → Analysis → Logical Design → Physical Design → Implementation → Maintenance & change.", c:"Ch1"},
+ {q:"Security that protects the details of a particular operation or series of activities is:", o:["Physical security","Personal security","Operation security","Communication security"], a:2, w:"Operation Security: To protect the details of a particular operation or activities.", c:"Ch1"},
+ {q:"A malicious program that replicates itself constantly without requiring another program is a:", o:["Virus","Worm","Trojan horse","Macro virus"], a:1, w:"Worm يتكاثر وحده. أما Virus فيلتصق ببرنامج موجود ويحتاجه لينتشر.", c:"Ch2"},
+ {q:"A threat that changes its apparent shape over time to evade signature-based antivirus detection is:", o:["Polymorphic threat","Back door","Hoax","Logic bomb"], a:0, w:"Polymorphism: changes its apparent shape… not detectable by techniques looking for a preconfigured signature.", c:"Ch2"},
+ {q:"A prolonged period of low voltage is called a:", o:["Sag","Surge","Brownout","Blackout"], a:2, w:"انخفاض الجهد: Sag (قصير) و Brownout (مطوّل). أما Blackout فهو انقطاع كامل مطوّل، و Surge زيادة جهد.", c:"Ch2"},
+ {q:"Redirection of legitimate Web traffic to an illegitimate site to obtain private information is:", o:["Phishing","Pharming","Spoofing","Sniffing"], a:1, w:"Pharming يعيد توجيه حركة الويب. أما Phishing فينتحل جهة شرعية ليطلب بياناتك.", c:"Ch2"},
+ {q:"An attacker monitors network packets, modifies them, and inserts them back into the network. This is:", o:["IP spoofing","Man-in-the-middle","Sniffer","Mail bombing"], a:1, w:"تعريف MITM حرفياً من السلايد. أما Spoofing فينتحل IP موثوقاً، و Sniffer يراقب فقط دون تعديل.", c:"Ch2"},
+ {q:"An attack that selects specific accounts and uses commonly used passwords to guide guesses is a:", o:["Brute force attack","Dictionary attack","Timing attack","Password crack by reverse calculation"], a:1, w:"Dictionary: كلمات شائعة على حسابات محددة. أما Brute force فيجرّب كل الاحتمالات.", c:"Ch2"},
+ {q:"Someone who hacks the public telephone network is called a:", o:["Cracker","Phreaker","Script kiddie","Hacktivist"], a:1, w:"Phreaker للهاتف. أما Cracker فيزيل حماية البرمجيات من النسخ.", c:"Ch2"},
+ {q:"A deliberate act that exploits a vulnerability in a controlled system is a(n):", o:["Threat","Exposure","Attack","Risk"], a:2, w:"Attack فعل متعمد يستغل ثغرة. أما Threat فخطر دائم على الأصل، و Vulnerability هي الثغرة نفسها.", c:"Ch2"},
+ {q:"Collecting information about competitors using legal methods is known as:", o:["Industrial espionage","Competitive intelligence","Trespass","Shoulder surfing"], a:1, w:"Competitive intelligence قانوني، بعكس Industrial espionage غير القانوني.", c:"Ch2"},
+ {q:"The most common intellectual property breaches involve:", o:["Software piracy","Website defacing","Information extortion","Hardware theft"], a:0, w:"السلايد: The most common IP breaches involve software piracy. والجهتان الرقابيتان SIIA و BSA.", c:"Ch2"},
+ {q:"Mail bombing is a form of which attack?", o:["Phishing","Denial-of-service","Man-in-the-middle","Social engineering"], a:1, w:"Mail bombing: also a DoS; attacker routes large quantities of e-mail to target.", c:"Ch2"},
+ {q:"Implementing information security in an organization is the responsibility of:", o:["The IT department only","General management only","Both general management and IT management","External auditors"], a:2, w:"السلايد: General Management and IT Management are responsible. فأمن المعلومات قضية إدارية وبشرية، لا تقنية فقط.", c:"Ch2"}
+];
+const LIMIT = 30*60, LETTERS = "abcd";
+let order, deadline, tick, submitted = false;
+const $ = id => document.getElementById(id);
+
+function shuffle(a){ a = a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+
+function render(){
+  order = shuffle(BANK.map((q,i)=>i)).map(i => ({ i, opts: shuffle([0,1,2,3]) }));
+  $("qs").innerHTML = order.map((item,n) => {
+    const Q = BANK[item.i];
+    return `<li class="q" id="q${n}"><div class="qhead"><span>Question ${n+1}</span><span>${Q.c}</span></div>
+      <p class="qtext">${Q.q}</p><div class="opts" role="radiogroup">` +
+      item.opts.map((oi,k) => `<label for="q${n}o${k}"><input type="radio" id="q${n}o${k}" name="q${n}" value="${oi}"><span>${LETTERS[k]}. ${Q.o[oi]}</span></label>`).join("") +
+      `</div><p class="why" dir="rtl" hidden></p></li>`;
+  }).join("");
+  submitted = false; $("result").hidden = true; $("wrongOnlyBtn").dataset.on = "0"; $("wrongOnlyBtn").textContent = "اعرض الأخطاء فقط"; $("submitBtn").hidden = false;
+  updateProgress(); startTimer();
+}
+function answered(){ return order.filter((_,n)=>document.querySelector(`input[name="q${n}"]:checked`)).length; }
+function updateProgress(){ $("prog").textContent = `أجبت ${answered()} من ${BANK.length}`; }
+function fmt(s){ return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0"); }
+function startTimer(){
+  clearInterval(tick); deadline = Date.now() + LIMIT*1000;
+  const step = () => { const left = Math.max(0, Math.round((deadline-Date.now())/1000));
+    $("timer").textContent = fmt(left); $("timer").classList.toggle("low", left <= 300);
+    if(left === 0 && !submitted) grade(true); };
+  step(); tick = setInterval(step, 1000);
+}
+function grade(timeUp){
+  submitted = true; clearInterval(tick);
+  const used = Math.min(LIMIT, LIMIT - Math.round((deadline-Date.now())/1000));
+  let score = 0;
+  order.forEach((item,n) => {
+    const Q = BANK[item.i], li = $("q"+n), pick = document.querySelector(`input[name="q${n}"]:checked`);
+    const chosen = pick ? +pick.value : null, ok = chosen === Q.a; if(ok) score++;
+    li.dataset.state = ok ? "ok" : (chosen === null ? "none" : "bad");
+    li.querySelectorAll("label").forEach(l => { const v = +l.querySelector("input").value;
+      if(v === Q.a) l.classList.add("is-correct"); else if(v === chosen) l.classList.add("is-wrong");
+      l.querySelector("input").disabled = true; });
+    const why = li.querySelector(".why");
+    why.innerHTML = `<span class="tag ${ok?"ok":"bad"}">${ok ? "صح" : (chosen===null ? "لم تُجب" : "خطأ")}</span> · <b>الإجابة: ${Q.o[Q.a]}</b><br>${Q.w}`;
+    why.hidden = false;
+  });
+  const pct = Math.round(score/BANK.length*100);
+  $("score").textContent = `${score} / ${BANK.length}`;
+  $("verdict").textContent = (timeUp ? "انتهى الوقت وسُلّمت الإجابات تلقائياً. " : "") +
+    `النسبة ${pct}%، والوقت المستخدم ${fmt(Math.max(0,used))}. ` +
+    (pct >= 90 ? "ممتاز، أنت جاهز." : pct >= 70 ? "جيد. راجع الأسئلة الحمراء ثم أعد المحاولة." : "راجع ملخصَي Chapter 1 و 2، ثم أعد المحاولة.");
+  $("result").hidden = false; $("submitBtn").hidden = true;
+  $("result").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"});
+}
+$("quiz").addEventListener("change", updateProgress);
+$("quiz").addEventListener("submit", e => e.preventDefault());
+$("submitBtn").addEventListener("click", () => grade(false));
+$("retryBtn").addEventListener("click", () => { render(); window.scrollTo(0,0); });
+$("wrongOnlyBtn").addEventListener("click", () => {
+  const on = $("wrongOnlyBtn").dataset.on !== "1"; $("wrongOnlyBtn").dataset.on = on ? "1" : "0";
+  $("wrongOnlyBtn").textContent = on ? "اعرض كل الأسئلة" : "اعرض الأخطاء فقط";
+  order.forEach((_,n) => { const li = $("q"+n); li.hidden = on && li.dataset.state === "ok"; });
+});
+render();
+</script>

@@ -5,7 +5,7 @@ REM  Put this file next to yt-dlp.exe and double-click it.
 REM  Audio is saved to the ASD-Audio folder as MP3.
 REM  MP3 needs ffmpeg.exe (next to this file or installed);
 REM  without it the audio is saved as M4A instead.
-REM  Already-downloaded lectures are skipped automatically.
+REM  Lectures already in ASD-Audio are skipped, so only new ones download.
 REM ============================================================
 setlocal
 cd /d "%~dp0"
@@ -47,5 +47,7 @@ exit /b
 :dl
 echo.
 echo ===== Lecture %1 =====
+if exist "%OUT%\ASD_Lecture_%1.mp3" (echo Already downloaded, skipping. & exit /b)
+if exist "%OUT%\ASD_Lecture_%1.m4a" (echo Already downloaded, skipping. & exit /b)
 yt-dlp.exe %FMT% -o "%OUT%\ASD_Lecture_%1.%%(ext)s" "%2"
 exit /b

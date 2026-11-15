@@ -24,6 +24,14 @@
 | 2 | 10–16 أكتوبر | Association، Multiplicity، Aggregation | [YouTube](https://youtu.be/g2kvjli00Zg) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-02.md) | [ملخص](05-Notes/ASD-Lecture-02-Summary.md) |
 | 3 | 17–23 أكتوبر | Composition، Dependency، Generalization، Realization | [YouTube](https://youtu.be/jozWCtD5Z1s) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-03.md) | [ملخص](05-Notes/ASD-Lecture-03-Summary.md) |
 | 4 | 17–23 أكتوبر | Coupling و Cohesion، مقدمة Design Patterns | [YouTube](https://youtu.be/kLLgcOE7bV4) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-04.md) | [ملخص](05-Notes/ASD-Lecture-04-Summary.md) |
+| 5 | — | — | [YouTube](https://youtu.be/o5W7R2c-1iM) | ⏳ بانتظار الصوت | — |
+| 6 | — | — | [YouTube](https://youtu.be/lUOhckt6pYI) | ⏳ بانتظار الصوت | — |
+| 7 | — | — | [YouTube](https://youtu.be/NxFSEUMaNPM) | ⏳ بانتظار الصوت | — |
+| 8 | — | — | [YouTube](https://youtu.be/cUSylIQpn6g) | ⏳ بانتظار الصوت | — |
+| 9 | — | — | [YouTube](https://youtu.be/kczhCPmtxs4) | ⏳ بانتظار الصوت | — |
+| 10 | — | — | [YouTube](https://youtu.be/YjMJzLTNesU) | ⏳ بانتظار الصوت | — |
+| 11 | — | — | [YouTube](https://youtu.be/VaV0TdLtzj0) | ⏳ بانتظار الصوت | — |
+| 12 | — | — | [YouTube](https://youtu.be/BL0oqBffYC8) | ⏳ بانتظار الصوت | — |
 
 ## السلايدات
 
@@ -31,6 +39,7 @@
 |---|---|---|
 | [Introduction-to-OOP.pdf](01-Lectures/Introduction-to-OOP.pdf) | أساسيات OOP، الأعمدة الأربعة، العلاقات بين الكائنات | 1–3 |
 | [Design-Patterns.pdf](01-Lectures/Design-Patterns.pdf) ([.ppt](01-Lectures/Design-Patterns.ppt)) | مقدمة Design Patterns + Strategy, Observer, Singleton, Decorator, Proxy, Façade, Adapter | 4 (سلايد 1–11)، والباقي لاحقاً |
+| [Singleton-Demo.pdf](01-Lectures/Singleton-Demo.pdf) ([.pptx](01-Lectures/Singleton-Demo.pptx)) | Singleton: الفكرة، مثال Counter و Visitors في الذاكرة، الـ UML، volatile، Multi-threading و Synchronization ([ملاحظات](05-Notes/Singleton-Demo-Notes.md)) | 9–12 (غالباً) |
 
 **سلايدات غير منشورة:** المحاضرات 1–3 تشرح من سلايدات Class Diagram / UML Relationships، والمحاضرة 4 من سلايدات Coupling و Cohesion. هذه تظهر في الفيديو فقط ولم تُرفع على المودل (حتى 14 أكتوبر)، لذلك **التفريغ هو المصدر الوحيد لمحتواها**.
 

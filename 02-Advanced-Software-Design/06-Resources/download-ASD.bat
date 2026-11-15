@@ -31,9 +31,13 @@ call :dl 05 https://youtu.be/o5W7R2c-1iM
 call :dl 06 https://youtu.be/lUOhckt6pYI
 call :dl 07 https://youtu.be/NxFSEUMaNPM
 call :dl 08 https://youtu.be/cUSylIQpn6g
+call :dl 09 https://youtu.be/kczhCPmtxs4
+call :dl 10 https://youtu.be/YjMJzLTNesU
+call :dl 11 https://youtu.be/VaV0TdLtzj0
+call :dl 12 https://youtu.be/BL0oqBffYC8
 
 REM --- New lectures: copy the line below, remove REM, set number and link ---
-REM call :dl 09 https://youtu.be/XXXXXXXXXXX
+REM call :dl 13 https://youtu.be/XXXXXXXXXXX
 
 echo.
 echo Done. Files are in the %OUT% folder.

@@ -45,6 +45,12 @@
 | 4 | Chapter 2, Part 1 | [Lecture 4](https://youtu.be/MDI82oEeRlA) (32:11) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
 | 5 | Chapter 2, Part 2 | [Lecture 5](https://youtu.be/nYBYgVOxTWo) (49:49) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
 | 6 | Chapter 2, Part 3 | [Lecture 6](https://youtu.be/FKhWCbGSsC8) (41:20) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+| 7 | Cryptography, Part 1 | [Lecture 7](https://youtu.be/RsD4yzAeo80) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+| 8 | Cryptography, Part 2 | [Lecture 8](https://youtu.be/5-JnxZE39ww) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+| 9 | Cryptography, Part 3 | [Lecture 9](https://youtu.be/oSF-b2Z6PyE) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+| 10 | Cryptography, Part 4 | [Lecture 10](https://youtu.be/fiOrHsVnkuQ) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+| 11 | Cryptography, Part 5 | [Lecture 11](https://youtu.be/Pz6TU4M2M5o) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+| 12 | Cryptography, Part 6 | [Lecture 12](https://youtu.be/zX1Q1rmAmyM) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
 
 > تحققنا بتاريخ 2026-10-18: المحاضرة 1 فقط لها ترجمة تلقائية (ar-orig). المحاضرات 2–6 بلا ترجمة، والمحاضرة 2 مرفوعة منذ 5 أيام على الأقل، فالترجمة غالباً لن تُولَّد. **الحل:** يرفع الطالب ملفات الصوت (mp3) وتُفرَّغ بـ faster-whisper (large-v3-turbo).
 

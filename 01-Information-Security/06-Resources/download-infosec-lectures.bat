@@ -22,6 +22,12 @@ call :dl 03 https://youtu.be/DvuTj3r3IQw
 call :dl 04 https://youtu.be/MDI82oEeRlA
 call :dl 05 https://youtu.be/nYBYgVOxTWo
 call :dl 06 https://youtu.be/FKhWCbGSsC8
+call :dl 07 https://youtu.be/RsD4yzAeo80
+call :dl 08 https://youtu.be/5-JnxZE39ww
+call :dl 09 https://youtu.be/oSF-b2Z6PyE
+call :dl 10 https://youtu.be/fiOrHsVnkuQ
+call :dl 11 https://youtu.be/Pz6TU4M2M5o
+call :dl 12 https://youtu.be/zX1Q1rmAmyM
 
 echo.
 echo Done. Files are in: "%~dp0%OUT%"
@@ -31,6 +37,8 @@ exit /b
 :dl
 echo.
 echo ===== Lecture %1 =====
+if exist "%OUT%\Lecture-%1.mp3" (echo Already downloaded, skipping. & exit /b)
+if exist "%OUT%\Lecture-%1.m4a" (echo Already downloaded, skipping. & exit /b)
 if "%FMT%"=="mp3" (
   "%~dp0yt-dlp.exe" -f bestaudio -x --audio-format mp3 --audio-quality 64K --no-playlist -o "%OUT%\Lecture-%1.%%(ext)s" "%2"
 ) else (

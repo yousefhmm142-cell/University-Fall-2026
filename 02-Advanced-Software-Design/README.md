@@ -40,6 +40,7 @@
 | [Introduction-to-OOP.pdf](01-Lectures/Introduction-to-OOP.pdf) | أساسيات OOP، الأعمدة الأربعة، العلاقات بين الكائنات | 1–3 |
 | [Design-Patterns.pdf](01-Lectures/Design-Patterns.pdf) ([.ppt](01-Lectures/Design-Patterns.ppt)) | مقدمة Design Patterns + Strategy, Observer, Singleton, Decorator, Proxy, Façade, Adapter | 4 (سلايد 1–11)، والباقي لاحقاً |
 | [Singleton-Demo.pdf](01-Lectures/Singleton-Demo.pdf) ([.pptx](01-Lectures/Singleton-Demo.pptx)) | Singleton: الفكرة، مثال Counter و Visitors في الذاكرة، الـ UML، volatile، Multi-threading و Synchronization ([ملاحظات](05-Notes/Singleton-Demo-Notes.md)) | 9–12 (غالباً) |
+| [Singleton-Pattern.md](01-Lectures/Singleton-Pattern.md) | نص فصل Singleton من Head First (بدون الرسومات): الـ implementation، Chocolate Boiler، حلول الـ multithreading، enum ([ملاحظات](05-Notes/Singleton-Pattern-Notes.md)) | 9–12 (غالباً) |
 | [Decorator-Pattern.md](01-Lectures/Decorator-Pattern.md) | نص فصل Decorator من Head First (بدون الرسومات): Starbuzz، Open-Closed Principle، الكود ([ملاحظات](05-Notes/Decorator-Pattern-Notes.md)) | 9–12 (غالباً) |
 
 **سلايدات غير منشورة:** المحاضرات 1–3 تشرح من سلايدات Class Diagram / UML Relationships، والمحاضرة 4 من سلايدات Coupling و Cohesion. هذه تظهر في الفيديو فقط ولم تُرفع على المودل (حتى 14 أكتوبر)، لذلك **التفريغ هو المصدر الوحيد لمحتواها**.

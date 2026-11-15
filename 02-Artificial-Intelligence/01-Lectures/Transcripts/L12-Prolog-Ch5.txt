@@ -1,0 +1,134 @@
+[00:01] okay we continue with the prologue today with the chapter 5 and this is the last chapter in
+[00:08] prologue and we talk about input and output okay chapter 5 in chapter 5 we will
+[00:20] input and output we'll talk about communicating with files processing files of terms
+[00:27] database manipulation and problem. Okay, communication with files. Input of data
+[00:37] informs other than questions. Output of information in any format desired. Input
+[00:47] from an output to any computer files. A typical reading or writing of files. We're
+[00:57] talking about files, you know, to open a file in Prolog C file one, to read from a file,
+[01:12] read from a file, information, read from the file, to close it, when you're seen, this
+[01:23] for a closing point. Now in term of writing to a file, to open a file for writing we use till
+[01:33] file for example three, open output file. To write and the file, write one file,
+[01:42] formation of the very one. To close the output file we use told, to close the output file.
+[01:53] If you slide ReadX, read takes only one argument, read takes one argument, not like other programming languages you can put ReadX, Y, Z etc.
+[02:14] No, here if you have more than one argument, you have to repeat ReadX, ReadY, ReadZ etc.
+[02:25] Same thing for write. Write takes only one argument. If you have more than one thing to write to a file, to write to a screen, repeat write.
+[02:42] write x, write y, write z. Even if you have a string you want to write between a quotation,
+[02:52] you also want an argument. The whole string is one argument. So write x, output the term
+[02:59] x on the current output file. If it's a screen, you're writing a screen. If it's
+[03:05] also we have a predicate called tab tab and causes n spaces to be output it put n spaces
+[03:25] and that also we have a predicate important predicate called nl short for a new line short
+[03:33] for a new line. This is a small case. It causes the start of a new line at the output. It's
+[03:43] similar to Java and C backslash N goes to start a new line in the output. Here when
+[04:00] it's stopped, it's a cut meaning, you know, get out of the program and stop execution.
+[04:07] okay so this is the output of the the question for the cube okay the third
+[04:20] thing in this chapter database manipulation and product how we are
+[04:26] going to work with RAM dynamically because the product does not store
+[04:35] things like and keep them in memory it depends on local the idea of everything
+[04:49] is local not the global so if you want to keep a counter or if you want to keep
+[04:57] some information in RAM, you can do that using assert and retract. The two predicates are
+[05:12] very important to work with memory with the RAM. Assert and assert is a meta predicate that adds
+[05:25] it's single argument take single argument which may be a fact or a rule to the program database
+[05:38] also we have another predicate retract and retract is the built-in
+[05:51] built-in meta predicate also used to remove facts or rules from the problem database
+[06:00] while the program is executing. It is most often used in partnership with a SIRT.
+[06:09] So a SIRT adds facts or rules to the database or to the memory, to the RAM.
+[06:19] Retract does the opposite. Remove the facts or rules from the product that it is or from the RAM during execution or fun time.
+[06:36] So you will create an example in a moment that uses a cell as a retract.
+[06:48] Without them, we will not accomplish the task.
+[06:52] Let's see the example.
+[06:57] The example says write a prologue program
+[07:00] that read the student's grades in AI class.
+[07:06] Keep reading until a negative grade is read.
+[07:12] Once we finish display the average of the class.
+[07:18] To be able to do that, to be
+[07:21] able to do that. Once we will have a counter for how many grays we read. An account variable
+[07:34] for total sum to add or erase then we divide the sum by count. That's okay but remember
+[07:49] we need the count and sum to be kept in memory so we can accumulate the account and we accumulate
+[08:05] the sum without losing the previous data we have gained. So we must use a saved and retract
+[08:20] without these two, this job cannot be done.
+[08:27] Let's see the first line here in our program.
+[08:30] State parenthesis 0 comma 0.
+[08:36] What is this?
+[08:37] It's just a fact.
+[08:39] It's just a fact.
+[08:41] Consists of two arguments.
+[08:45] And the first argument is 0, second argument is 0.
+[08:50] This fact, we are going to use it.
+[08:52] Of course this is stored in RAM in memory with the functor name state and the two initial
+[09:04] values zero and zero.
+[09:07] This is in, we can use also a set state zero comma zero but this is also the same thing.
+[09:17] Initially we did not start the program yet, we will start the loop.
+[09:23] So we'll have these in memory, taken an account, whichever you want to do, the first one is
+[09:30] counted, second sum doesn't matter, but I used here in my example the first argument
+[09:36] for the sum and second argument for the count.
+[09:41] The word state is not the reserved word or predefined, no, you can use any function
+[09:49] name here. But for us we are doing statistics. So that's why I use the word step. Okay. Do.
+[10:00] Do is not reserved word in a plural. Also you use any name here but you know
+[10:08] do is a meaningful name meaning we are doing some loop. Do colon dot colon dash
+[10:16] write, enter a grade negative to stop between quotations, single quotations. I forgot to
+[10:32] put comma, it must be a comma. Then we say read GE capital comma, we need to read a
+[10:42] grade from the user then we call process g we are going to define the process we
+[10:50] can use any name also doesn't mean to be process doesn't have to be a process but
+[10:54] can be any name process g dot for the stop here the first section the first
+[11:02] section here is finished we need to define the process process g call and
+[11:09] this. If G is less than zero, meaning we have a negative grade. G less than zero comma meaning
+[11:24] the grade we are receiving is negative. That means we need to stop the program. Because
+[11:30] we said if a negative is red, negative grade is red, we need to stop. Okay. What happened
+[11:41] here, if the grade is negative, we will retract, retract from the database or from the RAM, the
+[11:53] function stat here, stat, obit parentheses, the first argument, we store it in sum, capital,
+[12:01] and the second argument and count the second value here to be count. Then we calculate
+[12:12] average capital is sum slash count we divide sum by count comma we write on the screen
+[12:25] between quotation average equal comma write average the value of average comma cut dot
+[12:38] because we are going to stop processing stop the program get out of the program you have
+[12:42] to use a break or we call it cut okay however if we are receiving process g which is not
+[12:53] negative we are going to do something else here we say fg greater or equal zero comma
+[13:02] zero is positive retract also from the database of RAM step sum comma count we
+[13:12] get them from the RAM to update them we say sum one is sum plus g and problem
+[13:23] does not like, sum is sum plus g, so we use a new variable called sum1 and we store in
+[13:31] it sum plus g, the old value sum plus the new rate, we store it in sum1. Also count,
+[13:42] we need to update count, this is not equal by the way, my mistake, count is count
+[13:50] plus one count is count plus one to update the count, add one to count, another one.
+[14:03] After we update the sum and count, we put them in the database or in the RAM, a set
+[14:12] But when we want to see someone, comma count one, we store them in memory for next usage.
+[14:22] Comma, new line, new line, comma do, it will go to do here, it will come here, it will
+[14:32] right enter grade negative system 3d grade process grade if it's negative we
+[14:42] retract from database or RIM status sum and count we calculate the average
+[14:50] right on the screen cut if it's not negative we continue here if it's
+[14:57] g greater or equal to 0, retract from RAM or database, the sum and count, update sum,
+[15:06] update count, and assert them back to the RAM and memory, because retract removes the
+[15:15] stat from the RAM or database, assert, return and insert them back to the database
+[15:23] So let's see how Prologue answers the question.
+[15:31] This is a question for the same Prologue, example we've seen in the previous slide.
+[15:41] How are we going to call it?
+[15:43] Do.
+[15:44] Because it's called do, the internal name is do, the program.
+[15:50] dot enter it will ask me enter a grade negative to stop and wait for us to enter
+[15:57] a value this here we enter the grade 60 dot enter of course 60 is positive it's
+[16:06] not gonna stop enter a grade negative to stop we enter 90 dot enter also
+[16:13] positive, enter a grade negative to stop 70 dot it's also positive, enter a grade
+[16:21] negative to stop 80 is positive, just see we enter a negative grade, enter a grade
+[16:27] negative to stop we would minus 20 dot. So in this case what is going to have
+[16:33] you? The Brawlow counted how many of these one two three four and it has a
+[16:40] a sum 60 plus 90 and 50 and 70 to 20 plus 300 300 divide by 4 so it's forgive me
+[16:57] average is 75 and get out of execution and the program stopped it's very
+[17:13] street. Well this is was the end of the example and this example it's I think it's
+[17:25] a very important example and the problem because it represents input and
+[17:35] and outward processing on the input and how we deal with memory and prologue uses dynamic
+[17:51] memory for variables so if we do not manipulate the memory using assert and retract we will
+[18:07] not be able to keep track of the value of variables like in other languages if we do
+[18:18] not keep track of variables like meaning calling by value and we need calling by reference.
+[18:28] That's why in the prologue we declared in the beginning what we need variables to be
+[18:41] stored in memory and RAM and it depends on how many values do we need, how many variables.
+[18:52] it's a list we store them in RAM and memory then when we need these values in
+[19:03] memory we use the retract with the name of the predicate in memory retract
+[19:13] meaning we remove it completely but to store it in variables and we do
+[19:20] processing on it then after finish processing on what we have in memory then
+[19:30] we assert it back to keep the new values of the variables in memory and we
+[19:42] We continue processing until we need the values back from memory.
+[19:52] We use backtrack also to process these values and then we can display it on the screen.
+[20:04] can store it back in memory it depends on what we want to do but this is a very
+[20:14] important subject in Prologue and this is the only way we can store and keep
+[20:26] values of variables dynamically like we use in C and Java dynamically in
+[20:36] and other languages, without this we will not be able to keep track of values of variables.
+[20:55] This is the end of a prologue.
+[21:01] We will continue with the AI lectures, AI book, and next lecture, bye for now.

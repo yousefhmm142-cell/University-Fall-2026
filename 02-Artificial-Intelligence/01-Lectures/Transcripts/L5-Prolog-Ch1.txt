@@ -1,0 +1,215 @@
+[00:01] Okay, today we'll start in chapter 3 of the lecture notes which is talks about prolog programming language.
+[00:14] The textbook is prolog programming for Artificial Intelligence by Ivan Brekhteko, third edition editor.
+[00:27] What is prolog?
+[00:29] The problem is short for as you see pro from programming and LOG from logic, pro-log, developed
+[00:40] in the early 70s for symbolic non-numeric computation suited for solving problems that
+[00:50] involve objects and relations between objects.
+[00:56] design centered around a small set of basic mechanisms including better matching tree-based
+[01:07] data structuring and automatic back tracking we'll see that you know in these chapters.
+[01:18] Let's look at the structure of chapter one. Chapter one introduction to Grolub. We will
+[01:25] be defining relations by effects, defining relation by rules, recursive rules, how prologue
+[01:33] answer the questions, the iterative and procedure meaning of programs. This take the first one,
+[01:42] defining relation by, okay as you see the fact Tom is a parent of pop can be written in prologue as
+[01:54] parent Tom comma Bob. Reading Tom is parent of Bob. Parent is the relationship. Tom and
+[02:08] Bob are its arguments. Okay, this is a family tree, a small family tree, meaning Pam has
+[02:21] a child called Bob. Tom has a child called Bob. Tom has a child called Liz. Bob have
+[02:30] two children Anne and Beth. Beth have a child called Jim, a small family tree. We will
+[02:37] use it in our example. Product program for the previous family tree. We've seen in the
+[02:46] previous picture Pam is parent for Bob, Tom is parent for Bob, Tom is parent of Liz, Bob is
+[02:57] parent of Beth, Bob is parent of Anne and Beth is parent of Jim. A small example will do some
+[03:07] a query about it in Prologa. This is how we write facts in Prologa or relationship in
+[03:17] Prologa.
+[03:19] Ok, closes. A close declares one fact about a relation. For example, parent Tom and Bob
+[03:28] is a particular instance of the parent relation. An instance is also called a relationship
+[03:36] A relation is defined as the set of all its instances.
+[03:43] Question to Prologue.
+[03:47] Here we are going to ask Prologue a question.
+[03:50] For example, is Bob a parent of pet?
+[03:53] How are we going to write this in Prologue?
+[03:55] Is Bob a parent of pet?
+[04:00] After the question mark in Prologue,
+[04:02] give us a prompt,
+[04:03] mark we'll write parent Bob comma bet this question meaning is Bob parent of
+[04:12] bet this is how we write it in Prologue is Bob parent of bet when we ask Prologue
+[04:21] this question the Prologue will answer yes because it is in the family tree
+[04:27] Bob is parent of bet ok more question a folder query can be question mark parent
+[04:39] Liz and bet this is in a prologue parent meaning is Liz parent of bet
+[04:50] Prologue answer no. Prologue answer here no because Liz she does not have any
+[04:59] children. More questions. Who is Liz's parent? Who is Liz's parent? Here is how
+[05:09] we write it in Prologue. Question mark parent capital X comma Liz. Capital X
+[05:17] meaning it's available. The meaning of this question is, who are the parent of Liz? Who
+[05:28] are the parent of Liz? Who is his father or mother? So the answer is, product will give
+[05:38] us x equal tom so tom is the parent of list who are Bob's children are we gonna
+[05:49] ask the question in brolog who are Bob's children Bob you know heavy children
+[05:57] we want to know their names question mark parent Bob comma x capital X
+[06:05] meaning variable. We have more than one answer. Prologue answer says x equal n the first child n
+[06:16] the another answer follows Prologue will give us also x equal bet so we have pub have two children
+[06:25] n and bet this is Prologue us like that. A broader question who is parent of whom?
+[06:33] whom? Who is parent of whom? In other words, find x and y such that x parent of y. In the
+[06:41] prologue we write question mark parent capital X comma capital Y. Who is parent of whom?
+[06:52] So the answer of prologue will give us x equal ben, y equal bet, x equal tom, y equal bob,
+[07:01] equal to y equal is and will give us the six bear you know composite query in product who is a grand
+[07:17] parent of gym who is a grand parent of gym grand parent of gym for example he'll say x y z
+[07:28] x parent to y y parent to jim so x is parent to jim grandparent jim we want
+[07:39] to write that to find a grandparent we need two steps who is a parent of jim
+[07:47] assume that there is some y who is the parent of y assume that there is some
+[07:55] x in the brolog we write it question mark parent y comma gym comma parent x
+[08:05] capital X comma capital Y this is how we write it in a brolog to find the grand
+[08:12] parent of gym gym has here if you look at this one gym has a parent also why
+[08:22] it has a parent so x will be a parent of jim okay so again x equation mark parent
+[08:36] term comma x parent x and y what does this question mean who are tom's grand
+[08:45] children who are tom's grand children parent term and x x parent to y so we
+[08:55] need y, the value of y. Another question we can ask about, do n and bat have a common parent?
+[09:11] How we write the question in Brolloo? Question mark parent x, n,
+[09:17] comma parent x, bat. Does bat and n have the same parent x here?
+[09:26] Important points. Is it to find a relation by stating the end-tubule of objects that
+[09:37] satisfy the relation such as parent? Is it to clear the prologue system about
+[09:43] relation defined in the program? A prologue program consists of closes
+[09:49] each close terminates with a full stop, but arguments of relations can be to
+[09:58] Concrete objects or
+[10:02] Constants such as Tom and Anne or general objects such as X capital X and
+[10:10] capital Y
+[10:14] also
+[10:16] Concrete objects or constant are called atoms and
+[10:20] General objects are called variables
+[10:25] Question to the system consists of one or more goals that are to be satisfied in
+[10:31] such as parent x comma n comma parent x comma bit. Answer can be positive if
+[10:44] satisfiable or negative if unsatisfiable. If several answers satisfy the
+[10:51] question the prologue will find as many of them as desired by the user.
+[10:58] defining relations by rules more relations we have unary unary relations
+[11:07] and we have binary relations for example female Pam so Pam is female male
+[11:16] Tom Tom is male Bob is male male and Bob female Liz Liz female
+[11:25] A binary relation could be sex p... feminine. Sex of Tom is masculine. Sex of Bob is masculine.
+[11:35] Lace is feminine.
+[11:38] Your relations are simple, yes or no properties of objects.
+[11:43] More relations example to define a relation of spring, of spring as inverse of the parent.
+[11:52] relation as effect of spring Liz and Tom meaning Liz is off a spring of Tom and
+[12:03] another words is inverse of parent Tom is parent of Liz Liz is off a spring is
+[12:14] a child of Tom that that means a child of Tom it is understood as Liz and
+[12:21] an offspring of Tom. Tom is a parent of Liz. In general, we can say that y is an
+[12:29] offspring of X. If X is a parent of Y. Okay, to define offspring relation using a
+[12:40] really defined parent relationship for all X and Y, Y is offspring of X. If X is
+[12:48] a parent of y in the rule we write it. Offspring y, x capital colon minus parent x, y capital.
+[13:05] This is the definition of spring. Offspring y, x colon minus parent x, y. What is rule?
+[13:21] For all x and y, if x is a parent of y, then y is an offspring of x.
+[13:28] In the prologue of spring y,x, dash parent x,y is called a rule.
+[13:38] This is called a rule.
+[13:43] Difference between facts and rules.
+[13:45] A fact like parent Tom Komaliz is something always unconditionally true.
+[13:53] On the other hand, rules specify things that are true if some condition is satisfied.
+[14:01] Rules have body, a condition part, the right hand side of the rule, and head, a condition
+[14:11] part, left hand side of the rule.
+[14:14] The format is of a spring y, x, colon dash, parent, x, and y.
+[14:21] The left hand side is called the head, and the right hand side is the body of the rule.
+[14:30] Ok, to define mother relationship, for example, by rule, for all x and y, x is a mother
+[14:39] y if x is a parent of y and x is female. In the product we write it mother x comma y
+[14:50] this is the head and the body we have two conditions parent x comma y and female x
+[15:02] x must be female because we're talking about mother if we talk about father
+[15:07] instead the female here will use male. Okay to define a grand parent relation by rule for
+[15:17] all x and y, x is a grand parent of y if x is a parent of z and z is a parent of y. In the
+[15:26] In the brolog we write it, a grandparent x,y, parent x,z, parent z,y meaning x is a grandparent
+[15:40] of y. Here we are going to define sister relationship. For all x and y, x is a sister of y if both
+[15:54] X and Y have the same parent and X is female. In the prologue we write sister X, Y, parent
+[16:05] Z, X, parent Z, Y meaning the common father, the common parent, same parent, female X
+[16:16] because we are talking about sister not the brother. If it's a brother we change
+[16:22] female to male. Question to Broleg, who is bad sister? Who is bad sister? In a Broleg
+[16:33] we ask, we define sister, question mark sister, X comma bad. Who is bad sister? The answer
+[16:44] to previous program, this program, Broleg will answer X equal N and X equal bad. This
+[16:53] This is a problem.
+[16:55] We need to modify the program since Pat is a sister of herself, meaning let's say a
+[17:02] Pat is sister of Pat.
+[17:04] We need to change it where in the program says x does not equal y.
+[17:13] Some important points so far, problem program can be added in your clauses.
+[17:21] Those are of three types, facts, rules, questions.
+[17:26] Facts declare things that are always unconditionally true.
+[17:31] Rules declare things that are true depending on a given condition.
+[17:39] Questions are to be asked by the user.
+[17:44] Closes consist of head and body.
+[17:47] Body is a list of goals separated by commas.
+[17:51] have a head and a empty body. Question only have the body. Rules have the head and non-empty
+[18:01] body. A variable can be substituted by another object that is called variable is instantiated.
+[18:12] Okay, we'll talk about recursive rules. Figure one here says, predecessor of X is parent to Y.
+[18:25] So the first figure, predecessor X, Z, parent X, Z, this is the first figure. In our family
+[18:38] program parent BAM on Bob, parent Tom on Bob, parent Tom on Z, parent Bob and Ann, parent
+[18:47] Bob and Beth, parent Beth and Jim, we've seen these, huh? So Tom is direct abridicizer
+[18:54] of Liz and indirect pressure of Beth. Ruben is just to find the direct abridicizer.
+[19:04] okay let's see figure 2 we add figure 2 to the predecessor x comma z colon dash parent x comma y
+[19:17] and parent y comma z from figure 2 also rule 3 from figure 3 predecessor x comma z colon dash parent
+[19:28] x, y1, parent y1, y2, and parent y2, z. This is a complete definition of predecessor. What
+[19:40] about more depth of predecessor? predecessor x, z, parent x, y1, parent y1, y2, parent
+[19:53] y2, y3, parent y3, z. The program will be linked and work to some extent. We need another
+[20:03] way of defining a predecessor. An elegant and correct formation of a predecessor for
+[20:11] all x and z, x is a predecessor of z if there is a y such that x is a parent of
+[20:20] y and y is a predecessor of z. So in a rule we rewrite a predecessor like this
+[20:29] predecessor x comma z colon dash parent x comma y and a predecessor y and z
+[20:39] recursive rule a predecessor comma x comma z colon dash parent x comma z this
+[20:52] This is to represent the first figure. These are comments, by the way.
+[21:05] Percentage is the comment for the erect predecessor.
+[21:08] And brother, we use this one for comments.
+[21:11] The second part of the recursive rule,
+[21:14] predecessor x, z, parent x, y, and predecessor y, z.
+[21:22] This is for indirect predecessor.
+[21:25] All its children and children of their children, etc.
+[21:32] Okay, how Brologue answered the question?
+[21:37] We'll see.
+[21:39] A question to Brologue is always a sequence of one or more goals.
+[21:45] To answer a question, Brologue tries to satisfy all the goals.
+[21:51] To satisfy a goal means to demonstrate that the goal is true.
+[21:56] In other words, to satisfy a goal means to demonstrate that the goal logically follows
+[22:03] from the fact and rules in the program.
+[22:06] If the question contains variables, Prologue also has to find what are the particular objects
+[22:13] in place of variables for which the goals are satisfied.
+[22:19] The particular instantiation of variable to these objects is displayed to the user.
+[22:27] If prologue cannot demonstrate for some instances of variable that are the goal logically fall
+[22:33] off the program, then prologue answer to that question will be no.
+[22:42] Mathematically prologue concept facts arose as a set of axioms.
+[22:48] The user's question also conjected conjector theorem, then a prologue tries to prove this
+[23:00] theorem, that is to demonstrate that it can be logically derived from the axioms.
+[23:08] Example, axioms here, all men are fallible, socrates is a man, a theorem logically
+[23:17] follows from these two axioms, socrates is fallible. For all x, if x is a man, then x
+[23:29] is fallible. In the brolog we write it like this, fallible x, colon dash man x. We have
+[23:41] effect man, socrates, socrates is a man. We ask brolog the question, fallible socrates
+[23:53] As you can see, it gives us the answer, yes.
+[24:01] Our family program, appearance, male-female, and we defined of spring, grand-parent, sister,
+[24:11] a predecessor, here is a predecessor, the final version.
+[24:18] Example from our family program question.
+[24:21] If we ask prologue, predecessor, Tom and Beth, what does that mean?
+[24:27] term a predecessor of path need to check if it satisfy one or two closes power one
+[24:34] part two from here here is the definition of predecessor predecessor x comma z pair
+[24:41] and x and z predecessor x and z pair and x and y pair a predecessor y and z
+[24:49] would it satisfy the first paragraph directly? Is there a direct relation in
+[24:59] Tom and Bette? That's the first thing we ask. If there is no relation then we'll go
+[25:07] to the second paragraph. Here I have to answer the question. The complete
+[25:16] execution trace to satisfy the goal predisposed Tom and Bette. Here is the
+[25:21] question this term and that it will go check by rule one parent is there a
+[25:28] direct relation between term and that relation parent if it if there is then
+[25:34] we stop and we return the answer yes if there is no direct relation we'll go
+[25:40] to rule two we'll substitute here parent term and why and we'll find this
+[25:48] y comma that here okay so we'll check the rules and we'll ask question
+[26:04] this is y comma that we'll check in the tree it found that y and y is the
+[26:17] first rule of course, why is Bob, Bob, Tom and Bob, Tom and Bob, and we'll ask the
+[26:30] question this year, Bob and Beth, it goes to rule one, there is a
+[26:40] the right relation between Bob and Beth and you know Bob is parent of Beth so it was 10 years
+[26:57] so it goes back here and give us the answer yes so Tom is a predecessor of Beth according to
+[27:06] Prologue, this is how to answer the question.
+[27:10] Port and points, procedure.
+[27:13] A set of clauses about the same relation is called procedure.
+[27:18] For example, predecessor relation is a procedure
+[27:21] since it is defined by two clauses.
+[27:26] Comments.
+[27:28] This is a comment.
+[27:31] This is also a comment.
+[27:38] The last thing in chapter one is declarative procedure meaning of programs.
+[27:45] The declarative meaning concerned with the relationships, with the relations defined in
+[27:52] the program, what will be the output of the program?
+[27:58] The procedural meaning, how this output is obtained, that is how the relations are
+[28:05] actually evaluated by the prologue system and here is the summary, a prologue program consists
+[28:16] of defining relations and querying about relations. A program consists of clauses, facts, rules,
+[28:25] questions, a relation can be specified by facts or by stating rules about relation.
+[28:32] Procedural set of clauses about the same relation querying about relations by means of
+[28:38] positions. In the prologue to establish weather and objects as fire queries is often a complicated
+[28:48] process that involves logical influence, exploring among alternatives and possibly backtracking.
+[28:56] All this is done automatically by the prologue system and is in principle hidden from the
+[29:02] user. The declarative view is advantageous from the program point of view. Never the
+[29:10] rest of procedure detail often have to be considered by the programmer as well. This
+[29:18] is the end of chapter one and prologue.

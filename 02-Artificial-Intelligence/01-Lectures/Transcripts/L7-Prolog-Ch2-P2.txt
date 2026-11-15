@@ -1,0 +1,158 @@
+[00:01] Example, monkey and banana. Let's see this example.
+[00:05] Okay.
+[00:08] A representation of the problem. The monkey world always is in some state that can be changed in time.
+[00:16] The current state is determined by the position of the objects.
+[00:21] Monkey, possible actions.
+[00:27] Walk on the floor
+[00:30] What can the monkey do? What action can the monkey do? Walk on the floor climb on the box
+[00:39] Bush the box around if it is already at the box
+[00:44] Gress the banana if he standing on the box directly under the banana
+[00:50] So he can do four things either walk climb bush grasp
+[00:55] okay the initial state is determined by monkey at the door is at the door monkey is next to the
+[01:04] door meaning monkey on the floor he is standing on the floor box at window the box is next to
+[01:11] the window monkey does not have banana has not the goal of the game is a situation in which the
+[01:20] monkey has the banana that is any state in which the last component is has like
+[01:28] this this is the our goal is to get the banana has the monkey has the banana
+[01:35] okay defining state state ABCD a horizontal position of the monkey where
+[01:47] Where is the monkey? In the middle, at door, at window, is Sisha.
+[01:52] Be here, the state. Vertical position of monkey, on the floor or on box?
+[02:00] On the floor or on box? See, position of box. Where is the box?
+[02:06] Middle, at window, at door, is Sisha. Be here, monkey has or has not banana.
+[02:13] present if the monkey has or has not the banana.
+[02:19] Bossible moves, actions, we said he can grasp the banana, climb on the
+[02:26] box, push the box, walk around, walk. Not all
+[02:32] moves are possible in every possible state of the world.
+[02:36] For example, grasp is only possible if the monkey is
+[02:41] standing on the box directly under the banana and does not have the banana yet.
+[02:49] Defining moves. Move, initial state, name of the move, then the resulting state.
+[03:01] We start with state one, we do a move, we get state two. State one is the state before the
+[03:08] move. State 2 is the state after the move. Move is the move executed. Example for a situation,
+[03:23] grasp is only possible if the monkey is standing on the box directly under the banana and does
+[03:29] not have the banana yet. The problem closed is defined as follows. Move state the monkey
+[03:41] must be in the middle because the banana in the middle. Unbox standing on the box and the
+[03:49] box in the middle and he does not have the banana. We do grasp the move for the grasp,
+[03:58] the action grasp. Then the resulting state middle, he is in the middle, unbox the box
+[04:06] in the middle and heads. He cut the banana after the move.
+[04:11] Okay, now the monkey on the floor can walk from any horizontal position, position 1 to
+[04:19] position 2. The monkey can do this regardless of the position of the box and whether it
+[04:27] So, the walk move, the state before the move is in position 1 on the floor, the box is
+[04:44] in its place, box and has, it's available or has or not, doesn't matter, will do walk,
+[04:55] Walk from position 1 to position 2.
+[05:01] The state, the new state, the result state, is the monk in position 2 on the floor.
+[05:08] The box does not change its location and has, does not change, either has or has not.
+[05:18] In the close, the move executed was walk from some position, position 1 to some position
+[05:26] position 2. The monkey is on the floor before and after the move. The box is at the same
+[05:35] point box which remained the same after the move. The head banana status remains the
+[05:44] same after the move. Schema. Schema is a specification that specifies a whole set
+[05:52] of possible moves because it is applicable to any situation. That matches the specified
+[05:58] state before the move. For example, move state b1 on the floor, b, h, walk, b1, b2. The new
+[06:11] state is the one can b2 on the floor of the boxes in its location and edge. It does
+[06:17] that change. Think about how to define other situation for bush any flying
+[06:24] moves. How we are going to define bush? Okay, the state before the bushing of the
+[06:32] box monkey and B1 location on the floor the box and B1 the same location
+[06:40] and edge doesn't matter as it does not. We do the bush from B1 to B2 so
+[06:47] So the resulting state, a monkey now in B2 on the floor and also the box in E2H does not
+[06:56] change.
+[06:58] Climb to work the state before the climbing monkey at B on the floor, box in location
+[07:10] B has banana present edge he climb on the box the action the result state the monkey
+[07:22] location B on the box the box and location B and edge does not change so here we
+[07:30] define the four actions possible can the monkey get the banana can the monkey
+[07:39] in some initial state. State get the banana, let's see, we can write can get state, where
+[07:48] state is the state or the monkey one. There are two possible situations at this point.
+[07:55] The monkey already has the banana. The monkey needs to do one or more moves to get the
+[08:01] banana. In the prologue the monkey already has the banana like this can get state underscore
+[08:10] underscore underscore has this is what's important for the has the banana or not or
+[08:19] monkey needs to do one or more moves can get state one colon dash we do move state
+[08:29] one, this is state one, state one, move and the resulting state. From the resulting state
+[08:38] we will ask, can get the banana from state two. So here is the program of the monkey
+[08:47] banana, complete example. Here is the first move which we define for a grass, for a
+[08:55] flying for bush for walk and we define can get this is the state if it has the
+[09:04] banana stubs if it does not have the banana do one or more action to get the
+[09:09] banana question to the monkey program initially some boons the monkey is at
+[09:15] the door and the box is at window the monkey still does not have the banana
+[09:23] yet we asked the question to Brolo can get from the state the monkey at door he is standing
+[09:30] on the floor the box at window and has not the banana what Brolo is going to do here
+[09:39] it is by the way Brolo uses we talk about chapter 2 lecture not of AI the searching
+[09:53] I'll go through it and the follow-up uses depth, depth-fair search.
+[10:01] So we look at this diagram, this is depth-fair search.
+[10:04] Here is the question of the state at door and the floor at window has not.
+[10:11] The state for anything, the monkey at door, standing on the floor, the box at window
+[10:19] and monkey does not have the banana.
+[10:23] The first thing he can do is walk, walk from outdoor to B2 to a new location.
+[10:34] So the resulting state is the monkey in B2, on the floor, the box at window does not
+[10:41] change and has none.
+[10:44] Now, from this point, if we check the rules in the previous program, we have two options,
+[10:52] either Climb or Bush.
+[10:56] If we let's take left, we always have choices, we take the left choice.
+[11:02] So if we do Climb, the state becomes at Window, on Box, at Window, from this point, can
+[11:15] we get the banana no the state on box it must be in the middle not at window so
+[11:23] this one does not work we go back back attract like this go back and took take
+[11:29] the other choice the other choice the move is bush bush the box from B2 to B2
+[11:37] b2 brine b2 currently at window so the new state is b2 brine on the floor the box
+[11:47] b2 b2 brine has that good from this point what we can do is decline
+[11:57] flying. So the resulting state, state the monkey in B2 prime on box the window B2
+[12:10] prime has not. What we do now is grasp B2 prime institution with middle. So the
+[12:21] resulting state B2' became middle on bars middle and has so he got the
+[12:30] banana from the sequence of walk bush climb and grasp. Okay order of closes
+[12:40] and goals is it important? Order of closes and goals danger of infinite
+[12:48] The order of clues are important. In the monkey program, the order is as follows,
+[13:19] Grasp, Climb, Bush, Walk.
+[13:22] According to procedure mean semantics, the problem monkey would prefer grasping to climbing.
+[13:29] Climbing to bushing, etc.
+[13:31] If walk appears first before grasp and for the goal, can get state, a door on the floor
+[13:41] at window has not would produce the answer.
+[13:47] Trace for goal.
+[13:52] can get state at door and floor at window has not, second close of can get can 2 is applied,
+[14:02] can get state at door and floor at window has not, move state at door and floor at
+[14:08] window has not and comma s2 can get s2 prime, by the move walk at door p2 prime, can
+[14:20] get the state B2' on the floor at window has not, the goal becomes move state B2' on the
+[14:28] floor at window has not and W' as to W' can get from SW' as to W. The goal list becomes
+[14:40] can get the state B2 W' on the floor at window as well. Applying the close scan to
+[14:48] move state B2 W' on the floor at window as well, and S2 S2 S2 S2 S2 S2 S2 S2 S2 again walk is now tried
+[15:05] red fairs, producing can get the state B2 triple brim in the floor at window has not.
+[15:12] And 3, 5 and 7 the closes can get up the same except B2 brim, B2 double brim and B triple
+[15:20] brim.
+[15:21] There is no progress and leads to a loop.
+[15:29] Okay, changing order.
+[15:32] A declarative meaning will be the same but not the same for a procedural meaning.
+[15:38] According to the declarative meaning of the product we can, without affecting declarative
+[15:44] meaning, change it.
+[15:46] The order of closes in the program, the order of closes in the bodies of the closes.
+[15:55] Let's see.
+[15:56] A possible ordering of predecessor close from Chapter 1.
+[16:00] In Chapter 1, a predecessor closes defined as follows.
+[16:05] the predecessor x,z parent x and z, the predecessor x,z parent x and y and the predecessor y and z
+[16:15] let's see four possible versions of the predecessor program
+[16:20] Version 1, the original one, print 1 short for the predecessor, print 1 x, z, parent x and z, print 1 x, z, parent x and y, and print 1 y and z.
+[16:37] This is the first version which we used.
+[16:40] The second version, swap closes of the original version.
+[16:45] we take the first paragraph after the second paragraph like this. What's going
+[16:53] to happen? The third version swap goals in the second clause of the original
+[17:00] version. We swap these two here. The fourth version swap goals and
+[17:07] closes of the original version. We take the first paragraph second and we swap
+[17:13] these two also. This is the fourth version. If Tom is a blister of that, if Tom is a blister of that,
+[17:28] if we ask the product for the fourth version, of course for the first version, it will give us
+[17:33] yes. For the second version, it also gives us yes. For the third version, it also gives us yes.
+[17:40] But for the fourth version, more core needed or stack overflow, so it will give us 0 stack overflow.
+[17:52] Ok, the last thing in this chapter, product is related to mathematical logic.
+[18:01] Relation between product and logic, product is related to mathematical logic.
+[18:06] Syntax and meaning can be specified most concisely with references to logic.
+[18:16] Prologue syntax is that of the first order predicate logic, formula, clauses.
+[18:24] Close form is a conjunctive normal form in which quantifier are not explicitly written.
+[18:33] The procedure meaning the prologue is based on resolution principle for mechanical theorem proving.
+[18:43] Here is the summary of the chapter.
+[18:45] Simple objects are atom variable and numbers.
+[18:48] Structures.
+[18:50] Objects are used for object with several components.
+[18:55] Structure are constructed by means of functions.
+[18:59] Lexical loop of variable is when closed.
+[19:03] The definitive semantics define whether a goal is true with respect to a given program and if it
+[19:10] is true, for what instantiation of where a goal is true. A common between goals means the conjunction
+[19:20] of goals, a semi-quadron between goals means the disjunction. The procedure semantics is a
+[19:27] procedure for satisfying a list of goals in the context of a given program. The procedure
+[19:34] out was a truth or full city of a goal list and corresponding the instantiation variables.
+[19:44] The procedure automatically backtracked to examine alternatives. The declarative meaning
+[19:50] in a pure world does not depend on the order of closes and the order of goals and closes.
+[20:00] The procedure mean does not depend on the order of goals and closes. The order can
+[20:06] affect the efficiency and finite recursive goals. Reordering is one of the methods of
+[20:16] Preventing a different loop

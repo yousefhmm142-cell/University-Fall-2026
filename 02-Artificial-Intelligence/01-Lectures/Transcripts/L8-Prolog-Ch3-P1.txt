@@ -1,0 +1,176 @@
+[00:01] Okay today we'll start talking about chapter 3 in prologue programming, we will talk about list operators and arithmetic.
+[00:11] In list operators and arithmetic we will see representation of lists, how we represent list in prologue.
+[00:23] Some operation on list, operator, mutations, arithmetic.
+[00:28] The representation of lists. The list is a symbol data structure widely used in
+[00:40] non-numeric programming. A list is a sequence of any numbers of items such as
+[00:48] an tennis, torn, skiing. In the brolog we write it like this, a list, bracket, and
+[01:00] and comma tenus, term comma skin bracket. This is a list in prologue. List as object in prologue.
+[01:16] It has two cases. Empty list and non-empty list. List is written as a prologue atom
+[01:29] empty bracket with bracket on the right and left bracket.
+[01:32] An empty list contains two things. It contains a hit, the first item of the list, and a tail,
+[01:43] the remaining part of the list. List looks like a tree. This can be written as dot hit
+[01:57] comma tail. For example, the list n comma tennis comma town comma skiing can be written
+[02:09] as dot parenthesis n comma dot parenthesis tennis comma dot parenthesis town comma dot
+[02:19] parenthesis skiing comma the empty list and close all parentheses all parentheses.
+[02:27] is another list and problem can be written as a tree like this here it is
+[02:36] three representation of the list and tennis Tom skiing we said we have a
+[02:42] dot and dot tennis dot Tom dot skiing and the empty list this is the three
+[02:52] representation of the list. Okay let's see examples, question mark, product prompt, list one,
+[03:05] you see list one, here is capital meaning it's variable, list one equal bracket a comma b comma
+[03:15] bracket comma list to equal dot parenthesis a comma dot parenthesis b
+[03:24] comma dot parenthesis c comma the empty list and close all parentheses these
+[03:30] are two are equivalent rollable type list one equal ABCS is list list to
+[03:39] equal also a, b, c as the reaction to these two are equivalent. Here is another example.
+[03:52] Hope is when, that's also variable, the first character is capital, equal dot parenthesis
+[04:00] Timus comma dot parentheses music comma empty list close close parentheses comma
+[04:07] who is two equal like a scale comma food this is the normal list and we say L
+[04:18] equal and comma who is one which is this one this variable who is one comma
+[04:26] Tom comma obis too which is this one here so what Rolo will answer this question
+[04:33] how he is going to answer the question it says hope is one equal tennis comma
+[04:39] music which is the normal list hope is two is a scheme and food l equal and the
+[04:48] list of this one which is finished comma music as a list comma comma comma the list of these two
+[04:58] which is skiing and wood as a list not single items okay more example if l equal a comma b comma c
+[05:13] as list, tail equal bc, the tail here in the list is bc, how about l, l is the head, and
+[05:27] l can be written also dot a, dot parenthesis a comma tail, this is the same, the same
+[05:40] as in the L itself, it's another in our list as in the three representation. Another notation
+[05:52] L equal bracket A bar tail, bracket bar, bar separate the head from the tail. For example
+[06:06] the list a, b, c equal bracket a bar list b, c because after the bar detail is a list
+[06:19] close bracket equal also a, b, c equal a, b, c equal bar the empty
+[06:40] list. So all these four are equivalent. In summary, list can be written as item1, item2,
+[06:54] comma dot dot dot, or bracket hit bar tail bracket, or bracket item1, item2, comma dot
+[07:06] or the other bracket let's see some operations on lists checking membership
+[07:20] in a list it says membership in a list define the membership as member x comma
+[07:30] L where X an object and L is a list meaning membership is X found in L or not
+[07:44] if it's found in yes if it's not found in L return false or no for example
+[07:51] member b in the list a comma b comma c, b is found in the list so it will return true
+[08:01] but if we ask member b in a comma list b comma c, racket it will return no
+[08:13] because b here cannot be found as a single item this is a list sub list
+[08:20] however remember list b,c object as a list here is it found in this list a,b,c as a list here it is
+[08:37] it is found so it will return also true. We still talking about list x is a member of l if
+[08:52] If either x is the head of L or x a member of the tail of L, in the prologue we write
+[09:02] it as this, member x, we are looking for the item x, we divide the list to head which
+[09:12] is the X bar tail if we can divide the list like this the item which we are looking for
+[09:26] to be the first item in the list then we stop we are looking for X it's not in the
+[09:34] first item in the list however if it's not if X is not the first item in the list
+[09:42] like this one here. remember x comma we divide the rest head comma tail. x does not equal
+[09:49] head of course. so we go look for x in tail. we call number x comma tail. we look for x
+[09:59] in the tail list. this is the definition of number in the prologue.
+[10:09] okay a question for a prologue number b comma ab comma c bracket meaning is b and these items
+[10:23] in the list it really yes because b it is here it is down here we can ask the question in different
+[10:32] way number x comma abc in the briefs example b is an item atom x here is
+[10:45] available the question meaning what makes this sentence is it true if x is
+[10:53] a if it's a then this become a true if x is b then it's come true if x is c it
+[11:00] we can be true. So Brolin returned the values x equal a, x equal b is another
+[11:10] answer, x equals c, a third answer, so that's three possible answers.
+[11:18] Concatenating two lists. Let's see what is that. Concatenating two lists. Define
+[11:27] the relation as follows concatenate l1 which is a list comma l2 which is a list comma l3
+[11:37] which is a list what does that mean where l1 and l2 are two lists and l3 is there concatenation
+[11:49] so the result in l3 if i have a list first list second list the concatenation of both
+[11:56] to put in L3. In Brolo, we write it as this, concatenate open parentheses, empty list. If
+[12:10] the first list is empty and I have another list, what's going to be the output? L1,
+[12:18] because this is empty, so we have L1. However if the first list is not empty,
+[12:25] concatenate we divide the first list to x and l1 head x l1 is the tail
+[12:35] bracket comma l2 the second list comma the output is this first x put in the output
+[12:46] we divided to head and tail the head is this x and l3 is the tail of this the output list
+[12:53] Then we call concatenate L1 which is the first tail with L2 and would the answer in the tail of the output L3?
+[13:05] It's very simple, concatenation. We still talk about concatenation.
+[13:14] Question to problem, concatenate the list A, B, C with the list D, E, F and with the
+[13:28] result in L. So L equal the first item A, B, C then the second list D, E, F. This is
+[13:41] the output from Prolo. Also concatenation relation can be used in inverse direction for decomposition
+[13:53] a given list into two lists. Let's see what that means.
+[14:01] Decomposition a given list into two lists using concatenation. If I ask Prolo the question
+[14:08] L1, L2, these are variables with their values, and the output the list ABC. So what makes
+[14:21] the output ABC prologous if L1 is empty and L2 is ABC will make this output. Or if L1
+[14:35] has A and L2 has BC also make the output ABC. Another option L1 or another answer L1 equal
+[14:47] AB and L2 equal C. The last answer possible L1 equal ABC and L2 is the MT list. Any of these
+[15:01] of concatenate them it will give us ABC so this is we get it in inverse order
+[15:08] look for a certain pattern analyst using concatenation concatenate the
+[15:18] variable before and the second list consists of the head atom may bar after
+[15:28] This is the tale of it. The first item in the second list, May.
+[15:34] Coma, I have the big list, which is the output, January, February, March, April, May, June, July, August, September, October, November, December.
+[15:46] What Prologue will do is how we are going to or what make this list is the output using
+[15:57] before and after and may the fares item in the second list.
+[16:03] So if we can divide this big list to whatever before me may it be to start the second
+[16:11] list here is main.
+[16:13] So before May, we have January, February, March, April, the second list starts with May but
+[16:21] I don't need it, I need the tail of the list after May, after May, June, July, August,
+[16:28] September, October, November, December, it is the answer, Prologue will give us without
+[16:35] double quotation, some problem compiler gives with the quotation, but the problem we use
+[16:47] does not use a quotation. The answer will be before, equal January, equal February, equal
+[16:53] March, equal April, which is before May we said, and after May we have June, July,
+[17:01] August, September, October, November, December. This is a variable using concatenation.
+[17:11] Here is another example, delete from a list using concatenation. We can delete items from a list
+[17:22] using concatenation. This you have, if we ask Prologa question, l1 variable equal the list
+[17:33] a,d,z,c,3,z,d,e, this is the first just comma meaning and concatenate l2, we have 3z as the
+[17:51] heads bar underscore remember underscore does not retain a value comma l1 this big list
+[17:59] So we are going to divide L1 to two lists, a list before the three zeds which is A, B, Z, Z, C
+[18:10] and the second list the three zed here is the tail and three zed is the head here
+[18:20] and the remaining in the tail DE which are indeed their value.
+[18:27] So deleting everything that follows the three consecutive, excessive consecutive z in the list.
+[18:37] So after the three z, we'll delete it, we don't need it.
+[18:40] So L1, it will attempt this big list as is.
+[18:47] L2, it has the items A, B, Z, Z, C as we said, and we don't need the remaining.
+[18:57] ok check membership using concatenation
+[19:06] check membership using concatenation
+[19:08] we've seen member but we are going to use member with concatenation
+[19:14] member 1 let's call it member 1
+[19:18] x,l is x found in l
+[19:22] we see concatenate underscore, hit x
+[19:27] bar, a tail underscore. What does that mean? If we can divide L to two lists, the first
+[19:42] list, all the items before X, with the other one, its value. And after X, the tail that
+[19:53] follow x if i can divide l to 2 with this description meaning x can be found in l.
+[20:03] Here is a acquisition to Prologue. Number one x comma the rest a, b, c in just order.
+[20:15] What makes X member in here, if it's XA, or XB, or XC? This is done using concatenation.
+[20:33] Adding an item to a list. In the prologue, simply add, it's not a reserved word, but it's, you know, add X, L, X, or L.
+[20:53] What does that mean, x the item we want to add, list, we need to add the list A and here
+[21:00] is the output which contains the head and the list, where x the new item and it is
+[21:08] added to the first of L, the first item in L. So we take this L as the tail and x
+[21:17] as the head and here is the output. Position tomorrow add A to the list B and C and the
+[21:27] output in L. So L will give us A comma B comma C. It added A to the beginning of the list
+[21:39] and here is the remaining items. Here is the resultant output from Prologue.
+[21:50] Deleting an item. Deleting an item X from list L. We can use delete, we can define it delete
+[22:04] X from L and the result put it in L1 without the X. Where L1 is a new list after X is removed
+[22:15] from the list L. There are two cases as follows. If X is the head of the list, then the result
+[22:25] after the deletion is the tail of the list. However, if X is in the tail, then it is deleted
+[22:34] from the tail itself. We still talk about an item deletion. Here is the problem with
+[22:46] there's two cases in the prologue the read x if the x is the head bar tail if we
+[22:56] went to the read x and it is the the first item in the list we just we just
+[23:03] return the tail here is the output is the tail however if x is not the head
+[23:10] like this example x the head y bar tail we put y in the output and we go till
+[23:22] prologue delete x from the tail and put the answer in tail 1 this is the second
+[23:29] case question to prologue delete a comma a b comma a comma a and as this is
+[23:40] very confusing why because when you tell the rule of delete a it can delete the
+[23:47] first a or the second a or the third a so we'll have three choices l equal delete
+[23:56] the first a b comma a comma a the second answer of Prologue l equal a remain
+[24:07] here B this is removed and we have this A the third answer we have A B A and this
+[24:19] the last A is removed so we have these are the same because we have you know more
+[24:27] one than A in the list of course does not delete all A's delete only one
+[24:32] and add on the first one or the second or third.
+[24:40] Okay, adding an item to a list by using delete.
+[24:43] Delete can be used in the inverse direction.
+[24:46] To add an item to a list by inserting
+[24:49] the new item anywhere in the list.
+[24:52] What is L?
+[24:54] Such that after deleting five from L,
+[24:58] obtaining two, three, four question to Prologue.
+[25:02] delete 5 from L the output 234 what's make the output like this we need to have L to
+[25:17] include 5 in it L equals the first option or the first answer 5 comma 234 we delete
+[25:25] the output is 234. Another answer Prologue give us 2,5,3,4 with read 5 also the answer 234.
+[25:37] Third answer 2,3,5,4 with read 5 here the answer 234. The last answer from Prologue
+[25:46] m equal to 3 comma 4 comma 5 with read file from here the answer is 234 this
+[25:53] is the inverse that whole works like that works in reverse all of them not
+[26:04] like other programming languages okay inserting an item to a list and check
+[26:12] and membership using delete. We define insert relation as follows. Insert x variable comma
+[26:24] list comma big list as variables colon dash delete x comma big list bigger list comma
+[26:40] list this is how we add an item to the list using delete because you've seen how
+[26:55] to add an item to the list but don't delete this is another one with delete
+[27:01] how does this work if we can delete x from the big list I'll return a list
+[27:12] here meaning X there is the we need to insert list before the insertion X the
+[27:29] item we went to insert and out will be the bigger list that which includes X and
+[27:34] list if we use delete delete X from big list and reverse order and list this way
+[27:46] So we can add x to a list to get the bigger list.
+[27:53] We can also define membership relation using delete.
+[27:58] Member2 x, delete x from list and do not return anything.
+[28:05] If we can delete x from list, meaning x is a member of the list.
+[28:12] That's why we don't return anything.
+[28:15] We just need an answer, yes or no.

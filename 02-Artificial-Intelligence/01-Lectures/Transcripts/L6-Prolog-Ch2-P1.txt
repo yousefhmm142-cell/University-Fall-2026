@@ -1,0 +1,177 @@
+[00:00] Okay, today we start talking about Chapter 2 Prologue Programming, we talk about Syntax
+[00:12] Meaning of Prologue Programs.
+[00:14] Chapter 2 consists of, as you see, we'll talk about data objects matching declarative
+[00:25] meaning of prologue programs, procedural meaning, example, we have an example monkey and a banana,
+[00:34] order of causes and goals, the relation between prologue and logic. Let's talk about first
+[00:41] data objects. Data objects, items and variables can be string of the following.
+[00:48] other case letter capital A, capital B, C, C to capital Z, lower case letter small a,
+[01:01] small b to small z, digits 0, 1, 2, 9, special characters such as plus, minus, star, slash,
+[01:13] this tan greater than equal colon both and the underscore tilde not here is the this
+[01:26] figure that the objects consist of symbol objects and structure symbol objects consist
+[01:35] of constants and variables can stand consist of atoms and numbers let's see atoms can
+[01:43] constructed in three ways string of letters digits and underscore relation
+[01:51] starting with a lowercase letter and nil x small x underscore 25 small x
+[02:04] underscore 25 capital A capital D x and small x underscore miss underscore
+[02:13] Jones all these are atoms string of special characters like this one these
+[02:22] are also atoms string of character enclosed in a single quote single or
+[02:31] double quote this is double quote Tom South American this is atom this is
+[02:41] atom causes a string between the quotes. Sara Jones closes in the blue code. It's called
+[02:51] atom. These are three types of atoms. Okay numbers, integer number, limited range, when
+[03:01] 1313 is a number, zero is number, minus 97 is number. Real numbers, not used heavily, but
+[03:10] 3.14 is a float, real number, minus 0.035, 100.2, this is real number or a float.
+[03:23] Variables, variables are a string of letters, digits and underscore characters.
+[03:30] they start with an other case letter or underscore character. For example X is
+[03:38] variable capital X result the first letter is capital this is variable
+[03:43] object to the first letter capital it's variable participant list the first
+[03:50] character is capital underscore X 23 because start with underscore it's
+[03:58] available. Underscore 23 is also available. Underscore itself is
+[04:04] available. Anonymous variable. When a variable appears in close, once only we
+[04:14] do not have to invent a name for it. Example, for all X, X has a child if X
+[04:24] is a parent of some Y. In this case it does not depend on the name of the
+[04:29] child. In a problem we write as a child comma x capital x colon dash parent x and y can be
+[04:40] written as as a child x colon dash parent x comma underscore instead of writing y with
+[04:53] underscore underscore is available but does not retain a value or the need the value.
+[04:58] I'm interested only if x has a child or not. I don't need his name. So we use underscore.
+[05:06] Also, there is another example. There is somebody who has a child if there are two objects such that one is a parent of the other.
+[05:21] other, we write in a prologue, somebody underscore child, no arguments, call and dash parent underscore
+[05:34] comma underscore, meaning someone has somebody has a child or someone, somebody, somebody
+[05:46] not everything like this. Somebody has a child. It's equivalent to somebody has a child, parent
+[06:00] X and Y, but we didn't need, you know, the value of X and Y, so we just consider about
+[06:07] yes or no. Is there someone who has a child or not? If the anonymous variable appears
+[06:15] in a question closed, then its value is not output. Example, to find the people who have
+[06:22] children but not the names of the children, question mark parent x, underscore. It returns
+[06:32] the name of the parents. No children. Logical scope of variables and constants. Lexical
+[06:43] The scope of variable name is one close.
+[06:47] That means if x1 occurs in two closes then it signifies two different variables.
+[06:56] Each occurrence of x1 within the same close means the same variable.
+[07:03] The same atom always means the same object in any close that is throughout the whole
+[07:08] program.
+[07:09] Structure. Structure objects or structures are objects that have several components.
+[07:17] Components themselves can, in turn, be structures.
+[07:21] Structure is treated in the program as single object.
+[07:26] Functor. Functor.
+[07:32] To combine the component in a single object, for example, date is a functor.
+[07:39] In Roloq we write date, the first argument 1, second argument male, third argument 2003.
+[07:51] This is date is a functor and these are the arguments.
+[07:58] Component can also be variables or other structure, resemble any day in the month of
+[08:03] May.
+[08:04] date, this is a structure, date, name, date is a functor, capital date is a variable,
+[08:14] may, atom, comma, two thousand three is atom, so the variable is day, that's why any day
+[08:23] in the month of May, day is a variable and can be instantiated in the executor.
+[08:31] all that object in the prologue are terms, for example may and date 1, may, 2003 are terms,
+[08:45] may and this one are terms, okay, example structure objects, p1 capital equal 0.1 and
+[08:55] 1, here is 0.1 and 1, p2 is 0.23, here is p2, this is in the prologue, we write
+[09:05] this way in the problem. s is a variable equal segment function p1, p2 meaning line segment
+[09:21] consists of two points p1 and p2 equal segment 0.11, 0.23 we can write it this way in the
+[09:31] This triangle t, variable t equal triangle 0.42, 0.64, 0.71, this is how we define triangle
+[09:48] and product in the same time as a structure.
+[09:56] about functors, if the same name is defined for two different roles such as point x1,1
+[10:08] and point x,yz, a problem system will recognize the difference by the number of arguments
+[10:19] here two arguments here three and we'll interpret this name as two functors one of them with
+[10:27] two arguments and the other with three arguments. Structure representation for arithmetic expression
+[10:36] such as a plus b times c minus 5 can be written as this is brief excitation multiplication
+[10:49] plus a,b minus 3 structure for a plus b times c minus 5. We've seen this in different courses.
+[11:07] The root is here the multiplication plus a plus b and c minus 5. With this one we do the next
+[11:16] and then with the multiplication because we have parentheses. More three structure if we
+[11:25] go back to physics sequential we have R1 and R2 sequence you know connected in
+[11:34] sequentially sequence and we have parallel also we can connect things
+[11:40] parallel R1 and R2 it's example for structure we have here another one see
+[11:49] R1 parallel 2, R2 and 3 parallel, D R1 parallel 2, we have here R2 and 3 parallel, this is
+[12:03] sequential 2, R4, we can rewrite this figure in the prologue as a structure, you have
+[12:11] look like here it is from a sequential r1 r2 b parallel r1 r2 c parallel r1
+[12:22] with parallel r2 and 3 as I figure parallel r1 sequential parallel of r2
+[12:29] and 3 comma r4 this is how we write also an example of a structure on
+[12:38] Okay, let's talk now about matching, chapter 2 matching. Given two terms match, if they
+[12:57] are identical, they are the same identical. Or the variable in both terms can be instantiated
+[13:06] to object in such a way that after the substitution of the variable by these objects, the same
+[13:13] become identical. Let's see example. Date capital D, capital M, 2001 equal date 15 of
+[13:27] May comma Y1. If we give prologue this question, it will try to do some match.
+[13:35] The first thing is we talk about the same function date and date are the
+[13:41] same. Then if we take the first argument d equal 15, d equal 15, variable with the
+[13:49] constant and equal variable with constant may then here constant with
+[13:57] variable y1 equal 2001 and then says yes. This is how we will answer the question.
+[14:05] The general rule to decide what are two terms s and t match as follows, if s and t are constant
+[14:15] then s and t match only if they are the same objects that they are identical.
+[14:20] If s is available and t is anything then they match and s is instantiated to t. Conversely
+[14:29] t is available then t is instantiated to s. if s and t are structures then they match
+[14:38] only if s and t have the same principle functor and all their corresponding components match.
+[14:46] the resulting instantiation is determined by the matching of the component illustration of
+[14:54] matching facts if we have vertical, vertical, segment, point x, y, point x, y1, same x here
+[15:09] x and x are the same but y and y1 are different this is for a vertical, vertical line like
+[15:18] goes like this x is the same but y is different about horizontal like this x
+[15:28] will be different and y is the same here is point x and x1 they are
+[15:36] different y and y the same if we ask Prologa question about vertical
+[15:42] vertical line, vertical line. If we ask it, we say vertical sigma 0.1 and 1, 0.1 and 2.
+[15:52] Is this a vertical line consisting of the first 0.1 and 1, the second 0.1 and 2? Yes,
+[15:58] of course, X are the same and Y is different 1 and 2. Another question, vertical sigma
+[16:06] point one and one comma point two and why is this vertical one x here one and
+[16:14] two they are different but in earlier they must be the same so the answer is
+[16:19] no the first question horizontal segment point one and one point two and
+[16:25] why is this horizontal horizontal meaning x is different x one and two
+[16:33] it's different but why let's be the same to be successful the value of y takes
+[16:40] the y variable take the value one to be the same so protocol answer would say y
+[16:49] equal one okay let's talk about declarative and procedure I mean we
+[16:59] talked briefly in the previous chapter declarative meaning to determine
+[17:04] whether a given goal is true and if so for what values is true. Inistance, an
+[17:11] instance of a closed C is the closed C with each of its variable substituted by
+[17:18] some term. Variant, variant of a closed C is such an instance of the
+[17:26] closed C where each variable is substituted by another variable.
+[17:32] example for a close has a child x colon dash parent x comma y remember we talked
+[17:48] about this earlier to variable of the same close are has a child a colon
+[17:55] dash parent a comma b has a child x1 colon dash parent x1 x2
+[18:06] capital. Okay. In instance of this closes R has a child beta in instance. Col and dash
+[18:20] parent, beta comma z. Has a child Perry, Col and dash parent Perry, a small
+[18:31] corolline. These are instances of closes. The declarative meaning given a
+[18:42] program and a goal. A goal G is true that is satisfiable or logically follows from
+[18:50] the program if only if there is a closed C in the program such that there is a
+[18:56] closed instance L of C such that the head of L is identical to G and all
+[19:08] goals in the body of L are true. Difference between declarative procedure and procedural
+[19:16] meaning. For a clause p colon dash q comma r declarative meaning declarative reading
+[19:24] two alternatives p is true if q and r is true. From q and r follows b. Procedure reading
+[19:38] two alternatives to solve problem b first solve the sub problem q then the sub problem r and
+[19:50] the other way to satisfy b first satisfy q then satisfy r conjunction and disjunction
+[20:05] Conjunction is comma. This comma here in the green means end in programming languages.
+[20:14] Comma and prologue means end. Both q and r must be true to satisfy b.
+[20:21] This junction semicolon. Semicolon and prologue means or.
+[20:29] to satisfy b either the q or r has to be 2 or so in a product we use comma for m, semicolon
+[20:42] for r, this is how we write all in product, semicolon, comma is a stronger than semicolon
+[20:52] course p colon dash q comma r semicolon s comma t comma u this means p dash
+[21:08] colon dash q and r together semicolon then we take s comma t comma u together
+[21:18] So we do Q and R first, STU second, then we take the all between these two groups as
+[21:29] you see here.
+[21:31] Another way with two clauses, P colon dash Q comma R, P colon we can split them, P colon
+[21:44] dash STU.
+[21:45] We can write this one into roles like this.
+[21:54] Procedural meaning, how prologue answer questions.
+[22:00] To answer a question means to try to satisfy a list of goals.
+[22:04] Executing a list of goals with respect to a given program.
+[22:09] Execute goals mean to try to satisfy them.
+[22:15] procedure, execution, input, a program, and a goal list, output, success, failure, indicator, and instantiation of variables.
+[22:31] The meaning of two output results, a success or failure, indicate is yes if the goals are satisfiable and no other way.
+[22:45] An instantiation available is all they produce in case of a successful termination.
+[22:52] In the case of failure, there is no instantiation.
+[22:57] Example to illustrate the procedural meaning.
+[23:01] Program, big bear is in a prologue.
+[23:06] This is a comment.
+[23:08] Big elephant, small cat, brown bear, black cat,
+[23:14] gray elephant, dark z, colon dash, black z, also dark z, colon dash, brown z.
+[23:24] Question, dark x, big x, meaning who is dark and big?
+[23:34] Who is dark and big?
+[23:36] Let's see how we're going to find the answer.
+[23:38] Step 1, initial goal list, dark x, big x, this is end.
+[23:44] Step 2. Scan the program from top to bottom. Match the first goal, Dark X in a closed 7.
+[23:55] Dark Z, this is a closed 7. Dark Z, the column that's black Z. Replace the first goal by
+[24:03] the institutional body of the closed 7. Giving a new goal list, Black X.
+[24:09] x, black x and big x. Third step scan the program to find a match with black x, close
+[24:23] five found black cat. Since there is nobody, the cat is instituted x equal cat and the
+[24:32] gold list shrink to big cat step 4 scan the program for gold big cat no clothes
+[24:43] is found with the score is wrong back track to step 3 here and undo the
+[24:54] association x equal cat. Now the goal list is again black x big cat. Step 4
+[25:05] continue scanning the program below. Close 5 now close found. Back attract
+[25:14] to step 2 and continue scanning below. Close 7, close 8 is found. Dark Z, Brown Z. Rebliss
+[25:26] the first gold in the gold list by Brown X. So we have Brown X and Big X. Step 5 scan
+[25:37] the program to match Brown X, finding Brown Bear. Since this is closed as nobody, the
+[25:43] gold list shrink to big bear step six scan the program and finally close big bear it
+[25:53] has nobody so the gold list shrink to empty this indicates successful termination and
+[26:01] available institution is x equal bear so the first question which is dark and big
+[26:09] It's beer.

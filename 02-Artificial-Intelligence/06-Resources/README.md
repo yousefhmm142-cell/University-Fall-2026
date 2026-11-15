@@ -9,6 +9,8 @@
 | الملف | الوصف |
 |---|---|
 | [AI-book-Lecture-Notes.pdf](AI-book-Lecture-Notes.pdf) | ملزمة المقرر كاملة: AI Lecture Notes، Dr. Samy Abunaser (163 صفحة، الفصول 1–11) |
+| [Prolog-Lecture-Notes.pdf](Prolog-Lecture-Notes.pdf) | ملزمة Prolog Programming للدكتور سامي أبو ناصر (224 صفحة، الفصول 1–5). صفحة PDF = الإزاحة + رقم الشريحة، والإزاحات: Ch1 0، Ch2 55، Ch3 128، Ch4 178، Ch5 211 |
+| [Setup-edit+Prologc.zip](Setup-edit+Prologc.zip) | مترجم المقرر لـ Windows: SWI-Prolog 5.6.39 (`SWI-PRO-w32pl5639.exe`) وSWI-Prolog-Editor (`setup.exe`) |
 
 ### صفحات الفصول في الملزمة (ترقيم ملف PDF)
 

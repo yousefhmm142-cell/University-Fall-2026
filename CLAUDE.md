@@ -15,6 +15,8 @@
 
 الملزمة (AI Lecture Notes، Dr. Samy Abunaser)، بترقيم صفحات ملف PDF (قد يختلف قليلاً عن الرقم المطبوع في التذييل): الفصل 1 ص 2، الفصل 2 ص 6، الفصل 3 ص 21، الفصل 4 ص 22، الفصل 5 ص 35، الفصل 6 ص 76، الفصل 7 ص 81، الفصل 8 ص 119، الفصل 9 ص 131، الفصل 10 ص 150، الفصل 11 ص 159.
 
+فصل Prolog (الفصل 3 في المقرر): المرجع ملزمة `06-Resources/Prolog-Lecture-Notes.pdf` (Prolog Ch1–Ch5)، وتُحال إليها بالشكل [PN ChX س N]، أي الفصل X والشريحة N كما هي مطبوعة. مترجم المقرر SWI-Prolog 5.6.39 (`06-Resources/Setup-edit+Prologc.zip`)، والدكتور يعتمد صيغة SWI-Prolog لا Visual Prolog (`is` للحساب، و`=<`، و`not(...)` بأقواس). شغّل أي برنامج Prolog على SWI-Prolog قبل كتابة مخرجاته.
+
 ## هيكل المستودع
 
 - لكل مادة مجلد مستقل برقم: `01-Information-Security/`، `02-Artificial-Intelligence/`، …

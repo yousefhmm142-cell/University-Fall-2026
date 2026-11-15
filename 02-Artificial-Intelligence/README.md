@@ -43,6 +43,8 @@
 | **AI-Book-Lecture Notes** (الكتاب والملاحظات) | [Google Drive](https://drive.google.com/file/d/1-COqh1n_6vfju-Is12fvUSFCM1Uqb4zo/view)، ونسخة مطابقة في المستودع: [`06-Resources/AI-book-Lecture-Notes.pdf`](06-Resources/AI-book-Lecture-Notes.pdf) |
 | **AI WhatsApp Group** (مجموعة الواتساب) | على صفحة المقرر |
 | **Announcements** (منتدى الإعلانات) | على صفحة المقرر |
+| **Prolog Lecture Notes** | [Google Drive](https://drive.google.com/file/d/1-_9mEl2NuVyozH_227WPpHR1351Eny1w/view)، ونسخة في المستودع: [`06-Resources/Prolog-Lecture-Notes.pdf`](06-Resources/Prolog-Lecture-Notes.pdf) |
+| **Prolog Compiler** (SWI-Prolog 5.6.39 + SWI-Prolog-Editor، لـ Windows) | [Google Drive](https://drive.google.com/file/d/1-hIvmxkgBJrZTfGe2SepSq-EqD3RLSf8/view)، ونسخة في المستودع: [`06-Resources/Setup-edit+Prologc.zip`](06-Resources/Setup-edit+Prologc.zip) |
 
 ## المحاضرات
 
@@ -52,6 +54,14 @@
 | 2 | AI Chapter 2, Part 1 | — | [Notes-Ch02 – الجزء 1](05-Notes/Notes-Ch02.md) |
 | 3 | Ch2, Part 2 | 17–23 أكتوبر | [Notes-Ch02 – الجزء 2](05-Notes/Notes-Ch02.md) |
 | 4 | Ch2, Part 3 | 17–23 أكتوبر | [Notes-Ch02 – الجزء 3](05-Notes/Notes-Ch02.md) |
+| 5 | Prolog Ch1 | — | [Notes-Ch03](05-Notes/Notes-Ch03.md) |
+| 6 | Prolog Ch2, Part 1 | — | [Notes-Ch03](05-Notes/Notes-Ch03.md) |
+| 7 | Prolog Ch2, Part 2 | — | [Notes-Ch03](05-Notes/Notes-Ch03.md) |
+| 8 | Prolog Ch3, Part 1 | — | [Notes-Ch03](05-Notes/Notes-Ch03.md) |
+| 9 | Prolog Ch3, Part 2 | — | [Notes-Ch03](05-Notes/Notes-Ch03.md) |
+| 10 | Prolog Ch4, Part 1 | — | [Notes-Ch03](05-Notes/Notes-Ch03.md) |
+| 11 | Prolog Ch4, Part 2 | — | [Notes-Ch03](05-Notes/Notes-Ch03.md) |
+| 12 | Prolog Ch5 | — | [Notes-Ch03](05-Notes/Notes-Ch03.md) |
 
 روابط الفيديوهات والتفاصيل في [`01-Lectures/README.md`](01-Lectures/README.md).
 

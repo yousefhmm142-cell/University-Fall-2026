@@ -1,0 +1,150 @@
+[00:02] Okay, sublist. Sublist relation has two arguments, a list L and a list S. Such that S occurs within L as its sublist.
+[00:18] We write it like this, sublist S comma L, these are lists.
+[00:25] Examples, sublist the first list is C, D, E and the second list A, B, C, D, E, F. Prologatina
+[00:42] is the true. Yes, this is a sublist of this one. However, sublist C, E with the other
+[00:53] list A, B, C, D, E, F says no. C, C comma E is not sublist of this one. How is that?
+[01:03] The first one, C, D, E are found here, C, D, E, sublist, consecutive next to each other
+[01:13] and owner. C, E, even though we have C here and D, but they are not consecutive.
+[01:22] is a separator real D so it's not sublist CE is not sublist of this one that's why
+[01:31] problem give us not true here how we're going to define the sublist S is a
+[01:41] sublist of L if L can be the combos into two lists L1 and L2 and L2 can be
+[01:53] three combos into two lists S and sum L3 very simple in a Bruno sublist S comma L as subset of L
+[02:05] if we satisfy concatenate we divide L1 to L1 and L2 here is L1 concatenate this is the output
+[02:15] reverse order if we L1 can divide it to two lists L1 and L2 then we take one of these
+[02:25] two if we take as in this example L2 we need to divide L2 also to two lists the first one
+[02:33] S and the second one the remaining items L3 say one may say however I want to take L1 to
+[02:43] divide it. If we take L1 to divide, no problem. We just put L3 in the beginning here and S
+[02:50] in the second list. It will also work fine, no problem. This is how we define the brologue
+[02:59] sublist.
+[03:00] Here is a question to brologue about sublist. After we defined it, S, A, B, C. What
+[03:12] is how or what does S look like in the presence of this list, ABC? What makes S is a sublist
+[03:25] of this one? Many options, many answers. S could be empty. Empty is a sublist of this.
+[03:35] S could be A, which the A is a sublist of this. S could be AB is a sublist of this.
+[03:44] S could be A, B, C, sublist of this, we should talk about S. S could be B which is a sublist
+[03:53] of this one. S could be B, C, sublist. S could be C is a sublist of this. And the
+[04:04] M2 we said is a sublist of this. So though there are many options or many answers that
+[04:11] make this true. Primitations. Primitation relation is defined with two arguments, such as
+[04:25] Primitation L and B, where B is a Primitation of List L. There are two cases. The first
+[04:37] list is empty then the second list must also be empty. The first L is not empty
+[04:46] and it has the form as hit and tail. The list can be divided as hit X and tail L
+[04:55] and first commute L obtaining L1 and then insert X at any position in L
+[05:06] L into L1. Here is in Brawlok how we define the permutation. Permutation, if the
+[05:16] first list is empty then the output is empty. This is the first case. The second
+[05:23] case, permutation, we can divide it to head and tail, X and L. B can be divided
+[05:32] like this then permutation l put it in l1 and then insert x comma l1 and b this is how we define
+[05:43] permutation and prologue alternative definition of permutation here is another way of defining
+[05:52] permutation and prologue permutation 2 the first list is empty the output is empty
+[05:58] permutation to l, hit x and tail b, delete x from l and put the output in l1,
+[06:11] permutation to l1, b. This is another way of defining
+[06:21] permutation. The question to problem. Permutation to A, B, C and comma B. What is possible answer
+[06:36] of permutation for A, B, C? Problem would attend B equal A, B, C. So permutation. Another answer,
+[06:46] A, C, B, A, C, B, third answer B, A, C, fourth answer B, C, A, fifth answer C, A, B, sixth
+[07:00] answer C, B, A. So these are possible answers for limitation for ABC. We'll talk about
+[07:14] operator mutations. Operator mutations, the operator with the highest precedence is the
+[07:22] principal function of the term. A programmer can define his own operators.
+[07:29] for the expression 2 times a plus b times c can be written as refix notation plus parentheses
+[07:44] times parentheses 2 comma a comma b comma c it will do 2 times a b times c then the result
+[07:58] add this to this one as an expression here. For the expression, beta has information
+[08:07] is written as parentheses beta comma information.
+[08:17] Overrated definition, a programmer can define a new operator by inserting into the program's
+[08:26] special kind of closes sometimes called directives in programming languages other programs called
+[08:33] directives also which act as operator definitions like for example colon dash op abbreviation for
+[08:45] operator, parentheses 600 comma xfx has, where has as an operator whose precedence is 600.
+[09:04] And each type is xfx, which is a kind of n-fixed operator, the f in the middle here is n-fixed.
+[09:14] residence here 600 with 1. Operator names are atoms. Residence is in the range
+[09:26] between 1 and 1200. Three groups of operators are infix, briefix, and
+[09:35] postfix. You know of these things. The three groups of operator types, infix operator
+[09:43] of three types which can be written like this X F X X F Y or Y F X prefix
+[09:53] operator of two times only F X F is the prefix and F Y postfix operator also has
+[10:04] two times you can use xf or yf at the end here the first here in the middle
+[10:14] some redefine operators colon dash operator open parenthesis 1200 comma
+[10:28] SFS call and dash we use it in defining the relation comma this arrow has
+[10:39] highest precedence 1200 and it's of type infix operator also he has an
+[10:50] operator 1200 president and its prefix fx colon dash position mark dash as
+[11:01] prefix operator 1100 x fy and semicolon operator 1050 x fy that's
+[11:18] are all with dash-man-dash. Operator 1000xf1, operator 900xf1, not x-dash-plus, etc. We define
+[11:34] operator like this. Summary of the operators, operator can be nfix, prefix, or bostics.
+[11:42] Operator as a function, as a functor, only hold together component of structures.
+[11:50] A programmer can define his or her own operators, each operator is defined by its name.
+[11:59] Precedence and type. The precedence is an integer within some range, usually between 100 and 1200.
+[12:09] The type of an operator depends on two things, the position of the operator with respect to the argument
+[12:17] The precedence of the argument compared to the precedence of the other of the operator itself
+[12:26] Okay, let's talk about arithmetics
+[12:32] some three defined operators
+[12:39] plus which is addition minus subtraction
+[12:43] star multiplication
+[12:45] slash division, two stars power, double slash integer division, mod modulo, meaning the
+[13:01] remainder of integer division.
+[13:07] Let's see some question to brolog for the expression x equal one plus two.
+[13:16] write it in a prologue, question mark x is one plus two so let's return the answer x equal to three
+[13:27] and visual prologue go on x equal one plus two but this is how we write individual prologue
+[13:37] the answer will give us equal three comparing numerical values
+[13:44] This here, we have a program born, George was born in 1955, Mary was born in 1975, Joyce
+[14:03] born in 1962, gold is usually, we just put the question mark, born, name, year, or name,
+[14:19] year, where a year is greater or equal to 1950, and year is less than or equal to 1960.
+[14:28] answer meaning who who was born between 50 and 60 inclusive and we need his name and the year.
+[14:41] If we look at this data, the problem with the term,
+[14:45] because it's George here between 50 and 60, this one not, this one not, so it's only George
+[14:53] I am equal to George in 1935.
+[14:57] Converting operators, we have a greater term, less than, greater or equal, less or equal,
+[15:11] and visual brooks written like Delphi, less or equal, equal, equal, equal, equal,
+[15:22] individual world equal only
+[15:25] this is not equal
+[15:28] individual world like Delfie
+[15:30] is not equal like this or this
+[15:33] let's see an example
+[15:38] the greatest common divisor
+[15:41] problem
+[15:42] for a given integers
+[15:44] X and Y
+[15:45] suppose that D
+[15:46] is the greatest common divisor
+[15:49] of X and Y
+[15:51] there are three cases
+[15:54] If x and y are equal, then d is equal to x. The common divisor between these two is x.
+[16:04] If x less than y, then d is equal to the greatest common divisor of x and the difference y minus x.
+[16:15] If y is less than x, then we do the same as in case 2 here, with x and y swapped into
+[16:24] the change.
+[16:28] In the plural, we do greatest common divisor, if the first two numbers are the same, then
+[16:38] we retain x, greatest common divisor 5 and 5, it's 5.
+[16:45] common divisor x comma y comma d. If x is less than y, then we say y1, timber
+[16:53] available, equal y minus x. Then we call the greatest common divisor x comma y1,
+[17:02] which is here, and d, the output is d. However, if x is not less than y, here it is,
+[17:10] If x is greater than 1, then we swap x and y, the greatest common divisor, y, comma x,
+[17:20] comma d, we swap x and y, and we call it the greatest common divisor.
+[17:28] Length of a list, let's count the items in the list.
+[17:35] Length, if the list is empty, then we return a zero.
+[17:42] However, if the list is not empty, we divide it to hit and tail.
+[17:49] Under score we use, we do not need the value, we just know that there is an item.
+[17:54] Hit and tail, comma n is the output.
+[17:59] We see a length of tail and put it in n1.
+[18:04] And we have one item here, the head, so the output is in n equal,
+[18:10] but this is must be is by the way because in our prologue a compiler will use is not equal
+[18:21] this is a mutual prologue and is n1 plus 1 because here the tail is n1 and the first
+[18:29] item here is 1, here is the final output but not equal is is, question to prologue
+[18:38] length d c d e comma n and return one two three fours and equal four. Think about some
+[18:54] problems if we want to define the relation called max it takes two arguments x and y and return
+[19:05] the maximum value between x and y where max is the greatest greater of the two number x and y.
+[19:12] also want to think about defining a predicate called sum list I have a list
+[19:21] and I want to add the items in the list to sum them where sum is the sum of a
+[19:28] given list of numbers list define the also another problem to think about
+[19:37] define the predicate ordered, order and take argument list which means to
+[19:45] change it through if the list is an order of number ordered and also ordered
+[19:52] order to some extent this here is max the first argument x and the second
+[20:07] argument y we return x the maximum of the x and y return when we return x as the
+[20:15] max if x is a greater or equal y return x however if x and y we return y if x is
+[20:27] less than y so we return y max either return x or y if x is a greater or equal
+[20:34] to y then we return x, otherwise if x is less than y we return y, very simple.
+[20:47] Some list, I have a list, let's say I have a list, I want to add the items in it, of
+[20:54] course list of numbers. If the list is empty we return the value zero, however if it's
+[21:04] not empty, we divide it to head and tail. We call it face and wrist, comma sum. So what
+[21:15] do we do? We call sumList, wrist here is the tail, and sum the items in the tail sum
+[21:24] rest. Then sum is the output here, sum is the face item which is the head, plus
+[21:34] the sum list from here. So very simple to add numeric items in the list.
+[21:48] Let's see the order if the list is ordered. If the list has one item, x one item only,
+[21:58] what's the order? If more than one item in the list, we divide the list to
+[22:06] head first head and second head x comma y then the tail rest then we will ask if x
+[22:17] is less or equal y if x is this way it's okay then we go check y with bar the
+[22:29] rest like we adding y and the rest this is the list without the first item x
+[22:35] we check the remaining item if you know our order or not if it continues to the
+[22:44] end then it's order if it's not written no

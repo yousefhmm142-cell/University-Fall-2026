@@ -1,0 +1,153 @@
+[00:02] Ok, we continue with chapter 4, controlling backtracking with negation as failure, negation
+[00:11] as failure.
+[00:12] Here is another example, Mary likes all animals but snakes, it likes all animals but does
+[00:27] not like snakes.
+[00:30] How can we write this in Prologue?
+[00:35] likes any X if X an animal and the brologue let's try this one likes Mary coma X the
+[00:56] condition is animal X animal X but this one here that does not see didn't see
+[01:08] anything about his neck yet so animal likes all Mary likes all animal the
+[01:15] here is part. Mary likes all animals. This is translated to Mary likes X if X is an animal.
+[01:25] So this is represent Mary likes all animals. Let's see how we are going to modify it.
+[01:35] How can we exclude snakes? Because Mary likes all animals but does not like snakes. If
+[01:44] If x is a snake, then Mary likes x is not true, or otherwise, if x is an animal, then
+[01:57] Mary likes x.
+[02:00] If x is an animal, then Mary likes x.
+[02:05] In Brawlok, we'll try this.
+[02:08] likes x the condition snake x break and fail. Break and fail. If x the value of it represents
+[02:22] a snake then Mary doesn't like it. We break, says break and return false. Return meaning
+[02:31] fail false otherwise Mary likes eggs the condition animal eggs so if it's a snake we break and
+[02:45] return false otherwise if it's not snake it will return true you see this is a new
+[02:55] terminology here, fail, fail meaning after a break we can return it through or
+[03:02] false, fail meaning this statement fail and return false, okay using different
+[03:15] relation we want to define different x and y what does that mean different x y
+[03:27] if x and y are different, we return it true. Otherwise we return false. Okay, this says
+[03:36] which is true if x and y are different, otherwise we'll be false. Different can be understood in
+[03:49] several ways. We can understand the different, the meaning of different in different ways.
+[03:55] X and Y are not literally the same. If X and Y literally are not, X and Y are not literally
+[04:10] the same. The second way, X and Y do not match. If X and Y do not match, they are different.
+[04:22] The values of arithmetic expression X and Y are not equal. If the value of X and
+[04:31] value of y is not equal so this is three ways to understand the meaning of
+[04:40] different okay using different relation plural if x and y match then
+[04:49] different x comma y fails if they are the same we are going to return false
+[04:56] otherwise different x comma y will succeed if the x and y are the same let's
+[05:07] see how we write it in a product different x comma x what does that mean
+[05:12] x comma x meaning x and y are the same x and y are the same if they are the
+[05:19] same, break, cut, comma, fail and return false, meaning they are the same. Otherwise, different
+[05:32] x, comma, y without condition. Because if this one fail, if this one, meaning executed,
+[05:44] it will not come to here. If this one is not satisfied here, it will come to here.
+[05:50] like if else, if this one returns the value it will not come here, if the first one doesn't
+[06:01] return the value it comes to this one and returns true or yes. Another way to write only in one
+[06:09] clause, another way we can write it different you know, a little bit different that much.
+[06:17] different x, y, the condition is if x equal y, if x equal y, break and return false,
+[06:33] otherwise return true, here is a new terminology true, otherwise return true,
+[06:42] it's a comment here true is the goal that always succeed meaning return yes
+[06:51] here return false here ten years maybe this one a little bit you know easier
+[06:59] than the first one but you know either way it will be fine not relation not
+[07:14] not goal, sometimes we use the not relation in all programming in Java and C, also in
+[07:24] the goal we have not. Not goal is true if goal is not true, not goal, if goal is false
+[07:35] we'll return it true, if goal is true it will return false, that means not goal
+[07:41] is it true if goal is not true meaning if it's false if goal succeeds then not goal fails
+[07:56] otherwise not goal succeeds okay it's very simple not return the opposite of the goal if the goal
+[08:13] is true to return false if the goal is false it will return true it's very simple it's not hard
+[08:21] okay in a prologue we can you know use it the same way as we define the
+[08:31] difference not B here is the goal B not B says the condition B what does that
+[08:41] mean B in C and Java if something in declared Boolean we ask about its
+[08:50] value fb, what does that mean fb? fb equal to true. When we ask in C or Java fb, meaning
+[09:01] fb equal to true. So here in Brog, also the same thing, fb is equal to true, break and
+[09:12] return false meaning because B is true and we need to return false the value
+[09:22] false semicolon here or return true if this is the first part that does not
+[09:32] succeed then we return it through meaning if B is false it's going to come
+[09:41] here we will return it through the opposite of false is true the opposite of
+[09:52] false is true okay as a prefix operator we use it as a prefix operator you
+[10:07] know remember prefix a post fix and fix prefix and a prologue not is used as a
+[10:16] briefings like that not parentheses is a snake eggs remember the example of a
+[10:23] snake Mary likes all animal but the snakes so in some compiler prologue
+[10:32] compiler use this you need to put parentheses in some other combine
+[10:39] prologue compiler not without parentheses will work but in our compiler you
+[10:45] need to put parentheses. So this is how we write it. In a snake problem as I said
+[10:54] in the example Mary likes all animals but the snake she does not like snakes. So
+[11:01] we can write the example using the briefix operator not and we write it
+[11:12] like this Mary likes eggs the condition animal eggs okay not the snake eggs you
+[11:22] see now it's much better than the previous example we don't have a break
+[11:27] here on anything Mary likes eggs to condition animal eggs and not the
+[11:36] snake eggs if we ask Mary likes a snake for example animal X here X is a snake
+[11:48] animal X of course it's animal but we don't need a snake so it will this is
+[11:55] the whole thing will be false and it will return no Mary does not like
+[12:03] snakes. We have one more topic here in chapter 4 which is problem with cut
+[12:16] and negation. Problems with cut and negations. Problems with cut and
+[12:27] negation, advantages for using cut. There are advantages and there are
+[12:35] disadvantages of using cut. And the advantages improve the efficiency of
+[12:46] program improve the efficiency of the program we've seen examples able to
+[12:56] specify mutually exclusive rules like if then else if else if like a switch case
+[13:04] in Java and C if condition B then conclusion Q otherwise condition conclusion
+[13:15] are meaning the if else style this is we can use it the cut we can use it in this
+[13:30] style if we have something in the style of if else and we need a roll of not to
+[13:39] back it rack and waste time trying other cases so we use the cut here in the
+[13:46] style of if-else okay let's see the disadvantages lose the valuable correspondence between the
+[14:02] declarative and procedural meaning lose valuable correspondence between declarative we've seen
+[14:16] declared what means declarative, meanings facts, and procedural meaning like the rules we
+[14:24] have just wrote, procedural. So the meaning is lost. Change of order of clauses may affect
+[14:36] the declarative meaning. If we change the order of clauses, write them in different
+[14:43] order may affect the declarative meaning. Let's see declarative meaning here is we have something
+[14:59] called the green cuts and red green cuts no effect on declarative meaning. The declarative meaning
+[15:12] is not affected but in red cuts do affect the declarative meaning. The declarative meaning
+[15:20] is affected that's what it means green cuts declarative meaning is not
+[15:27] affected and red cut the declarative meaning is affected let's see here we
+[15:37] have for example P and we have condition a break B then we have B condition
+[15:50] c. Declarative meaning is p if and only if a and b or not a and c. Here the meaning of
+[16:08] this again the meaning of this p because the two rules p p p if only if we take
+[16:22] the first part a a and b this is one case or or if this is not successful not a and
+[16:37] c you see we come to be here to the second rule if a is false right so the
+[16:49] second part we wrote not a and c the first part a and b or we come to here not
+[17:02] a and c this is the meaning of the first two rules here is another two rules
+[17:11] the C because the order changed the order we just swapped the first predicate
+[17:23] with the second predicate here it is P the condition here is C the second one
+[17:31] B the condition A break B so the meaning of these two predicates
+[17:43] says B of all if C alone or A and B so if you look at the first one the second one
+[17:57] even though they are the same but the order changed the declarative meaning
+[18:02] definitely the first one is not like the second one even there even though
+[18:09] they are for the same program for the same product program that's why it says declarative meaning
+[18:20] changed or does not change if the declarative meaning changed then we say it's a red cut
+[18:30] it's a red cut if no change in declarative meaning we say green cut so this type
+[18:37] type, this type here is a red cut because the declarative meaning changed.
+[18:54] Okay, negation, not.
+[18:58] When processing a not goal, Prologue does not try to prove this goal directly.
+[19:06] It tries to prove the opposite, and if the opposite cannot be proved, then Prologue
+[19:13] assume that the not goal succeeds, closed-word assumption, closed-word assumption. Everything
+[19:28] that exists is stated in the program or can be derived from the program. In closed-word
+[19:36] assumption, everything that exists is stated in the program or can be derived from the
+[19:47] program. If something is not in the program or cannot be derived from the
+[19:58] program then it is not true and consequently its negation is true.
+[20:08] Again, if something is not in the program or cannot be derived from it
+[20:16] then it is not true and thus its negation is true. Okay, a restaurant example.
+[20:33] Standard Jean-Luc, a name, Jean-Luc. Expensive Jean-Luc. Good, the standard
+[20:48] Francisco. Reasonable restaurant is defining a rule. Reasonable different.
+[20:56] reasonable restaurant not expensive restaurant if it's not expensive
+[21:02] meaning it's reasonable if we ask a question good the standard X comma
+[21:10] reasonable X which of these are good standard X and reasonable X it will
+[21:21] return the value Francisco because Francisco here good the standard good the
+[21:33] standard Francisco and we are we here in the rule says not expensive restaurants
+[21:44] not expensive even though it doesn't say here it's achieve or something
+[21:50] because it's not present, it assume that is reasonable, not to state that it's expensive.
+[22:02] Reasonable X, good standard X, it says no, reasonable X and good standard, when we swapped
+[22:15] the two goals here, it will give us no, but in the first one, good standard come
+[22:23] here it give me Francisco and X equal to Francisco it goes to reasonable here X restaurant
+[22:32] X not expensive Francisco it's not here so it is true that's why it gives me X Francisco
+[22:40] but when we swap reasonable X and good standard X it give me the result no because reasonable
+[22:54] x here is going to look for not expensive here says just jealous but doesn't say about
+[23:05] Francisco that's why pretend the value no why in the briefest example variable x is
+[23:18] in the first case already instantiated with reasonable x is executed where x is not yet
+[23:26] instantiated in the second case. In general, not goal works safely if the variable in goal
+[23:34] are instantiated at the time not goal is caught. Otherwise, we may get unexpected result due to
+[23:43] the reason explained in the sequel. Quantification to Universal
+[23:52] Expensive X means does there exist X such that expensive X is true? If yes, what is X?
+[24:03] So X is existentially quantified. Accordingly, Prolog answer X equal
+[24:12] Junulus. Not expensive X, Prolog does not interpret as does there exist X such
+[24:20] that is not expensive. Prologue interpreted as not existing such that expensive x, that
+[24:30] is for all x not expensive x. Summary, cut prevents backtracking, it improves
+[24:39] the efficiency of programs and enhances the expensive power of the language. Cut makes
+[24:46] it possible to formulate mutual exclusive conditions through the rules of the form, if conditioned
+[24:53] in conclusion one, otherwise conclusion two.
+[24:57] Cut may affect the declarative meaning and need to use with care.
+[25:02] Not defined through failure does not exactly correspond to negation in mathematical logic.
+[25:11] The use of not also requires a specific

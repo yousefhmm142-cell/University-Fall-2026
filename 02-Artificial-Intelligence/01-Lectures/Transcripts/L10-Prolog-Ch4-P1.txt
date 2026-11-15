@@ -1,0 +1,166 @@
+[00:02] okay today we are going to talk about prologue programming chapter 4 controlling
+[00:11] backtracking control backtracking chapter 4 we'll talk about preventing
+[00:27] backtracking we'll see some example using cut or it's equivalent in Java
+[00:36] break and we'll see negation as failure and we'll see problem with cut and negation 4.1
+[01:01] preventing backtracking how to prevent backtracking or what is preventing backtracking brolog will
+[01:17] automatically backtrack if this is necessary for satisfying a goal. So prologue by default,
+[01:30] automatically backtrack if this is necessary for satisfying a goal.
+[01:38] uncontrolled backing tracking may cause inefficiency in program if we do not
+[01:53] control the backing tracking this may lead to inefficiency in a program might
+[02:03] give us wrong results like in Java and see if we do not use break in proper
+[02:11] place this me leads to wrong output okay cut cut we'll see the symbol of cut can
+[02:28] be used to control or prevent packing tracking similar to the Java NC in the
+[02:38] cases which if we do not use a break the program will might execute all the
+[02:49] cases which cases and give wrong results. We'll see how we do that in Prologue.
+[02:59] Here is the first experiment double step function. We have three rules and
+[03:19] the code the first rule says if x is less than 3 then y equals 0 if I have an
+[03:34] input x and this x is less than 3 we return a value in y equals 0. However
+[03:45] rule 2 if x is a greater or equal 3 but less than 6 then return the value 2 and y.
+[04:04] The third rule if x is a greater or equal 6 then y equal 4, return the value 4 and y.
+[04:19] So these three rules which is written as you see through the code we are going to
+[04:31] translate them to BroLoc. Let's see the first rule how we are going to
+[04:41] translate it to BroLoc. So remember x is the input and y is the output and
+[04:50] the condition here. Okay the first rule says we'll translate it to function
+[04:59] f or a predicate f, open parenthesis x is the input, y is the output here is zero. When
+[05:13] y will get the value zero, the condition is fx equal fx less than three dot. See how
+[05:27] we write it in brologue x is input y the output is 0 the condition x less than 3
+[05:35] this is a comment here in brologue which says this is rule from rule 1 the
+[05:45] second rule f x input we return the value 2 for y if the condition x greater or
+[06:02] equal to three this is how we write greater or equal in roll of x greater equal three and comma
+[06:10] here is and x less than six this is the two condition of a second rule to be able to return the value
+[06:23] two and this is a comment here meaning this is from rule two okay the third rule
+[06:32] fx input the return value y equal 4 when is that the condition fx is greater or
+[06:45] equal 6 if x is a greater or equal 6 then we return the value 4 for y so here
+[06:57] is we translated the three rules of here to prologue in this way. Okay let's see
+[07:07] what we are going to do with it next. We're still in experiment one and we ask
+[07:18] question to the program we just wrote in prologue for the three rules. If we
+[07:26] We ask Broulog question mark f1,y then,2 less than y.
+[07:40] The first part of the question is we asking the three rules we just wrote if I give you
+[07:50] an input x equal 1.
+[07:55] What will you give me for the output y? Remember 3 rules, previous 3 rules, it says if x less
+[08:05] than 3 return the value 0. If x between 3 and less than 6 return the value 1. If the greater
+[08:24] if x is greater than 6 then return the value 4. So what we will get for this function since x is 1
+[08:39] then less than 3 y is going to be written as 0. So here the first goal f 1 comma y
+[08:51] instantiated y equal to 0 the return value for y is 0 so y now is 0 then the
+[09:00] second goal here 2 less than y the second goal becomes 2 less than 0 which
+[09:10] fails 2 is not less than 0 so what is going to happen in this case
+[09:16] BroLog tries through backtracking values backtracking to useless, BroLog tries
+[09:27] through backtracking to useless. Alternative rule 2 and rule 3. So BroLog
+[09:41] here since the first rule fails y equals zero fails it's going to try to
+[09:51] backtrack to rule 2 to try rule 2. it goes to rule 2 but the input x here is 1 and the
+[10:02] condition of rule 2 x is greater than if greater equal to 3 less than 6 and does not
+[10:11] satisfy the condition so rule 2 fails then goes back to rule 3 x is 1 and the condition
+[10:21] for the rule 3 to succeed says x must be greater or equal 6 and this is not this is a one so
+[10:30] also rule 3 fails is it necessary for a prologue to go to rule 2 and 3 if the first one fails
+[10:40] No, it's not necessary. We need to solve this problem. We'll see how in the next
+[10:50] slides. Okay, we're still in the first experiment. We said the three rules are
+[11:02] mutually exclusive and one of them at most will succeed. When we wrote the
+[11:12] wrote the three rules in Prologue. We made them so in a way mutually exclusive, meaning
+[11:21] if one is succeeded, the second two fail. If the first one failed, the second succeed,
+[11:29] third one fail. If the first two fails, the third succeed. This is how we made
+[11:38] them. Okay, as soon as one of them succeeds, there is no point in trying to use the others
+[11:50] as they are bound to fail. If one of the rules is successful, the other will for sure fail,
+[12:02] because we wrote them like that, so no need to go to test them. To be able to do that
+[12:11] for a prologue we use the cut or a break in java or sea cut is used in this case to you know to
+[12:21] let prologue to tell the prologue okay if the first will succeed don't go the second or third
+[12:28] if the first one fail okay try the second rule if the second one fail okay go to the third rule
+[12:36] and try it this way we control the backing tracking as we all or as should be you know
+[12:48] let's see here is in the first experiment the same
+[12:59] brolog program with the three rules but we add width break here we said
+[13:08] xinput output 0, if x is less than 3, here is a break or cut, x lamination here, dot.
+[13:22] And we add the same thing here, xinput youtput 2, if the condition x greater or equal to
+[13:31] three and x less than six break or cut dot the third rule it remains as is x in
+[13:43] but for outward if x is greater equals x dot we don't need to put the break here
+[13:49] because no more rule here this is the last one okay so if we go back now to
+[13:57] ask the question if y,y and 2 less than y, what is going to happen? Brolok
+[14:08] choose rule 1 since x is 1 and 1 is less than 3 so the first rule the first
+[14:20] rule is successful at least the first part this part if 1,y this
+[14:27] will succeed it will return the value zero but it fails here in the second part in the
+[14:35] second goal which it too is less than zero no it's not less than zero so it fails brolog
+[14:44] will try to back it back now brolog because this the whole sentence fails it will try
+[14:54] to back a track, to try something else, but not beyond the point mark,
+[15:02] extermination, the break, not after this point here in the first rule, because we
+[15:08] have a break, and a break does not go and try the other
+[15:13] rules, like in Jaffa and C, do not go
+[15:20] and try other rules rule 2 and 3 will not be generated will not be tested prologue will not
+[15:31] be permitted to go to test rule 2 and rule 3 okay here is another experiment another experiment here
+[15:45] with the same prologue but we are going to ask another question in another
+[15:52] mean here is the same three rules with the break or cut if you ask the
+[16:00] question F7,Y 7,Y 7 the input 7 does not satisfy here x less than 3 no
+[16:13] because it's seven it go to rise the second rule seven greater equal to three
+[16:24] and less than six no it's not wrong it goes to the third rule x which is seven
+[16:32] greater equals six yes it is so it will return the y with the value four
+[16:38] here is y equal 4. So here is an explanation. The rule 1, try rule 1, 7 less than 3 fail,
+[16:52] back it track rule 2. Try rule 2, 3 less than 7 succeed, but 7 less than 6 fail so the second
+[17:05] rule fair, back it back to rule 3 and rule 3 6 or 7 is greater or equal to 6, yes succeed
+[17:17] and within the value 4 but here is we have a comment here it's not efficient, this way
+[17:24] it is not efficient, okay let's see what's going next, okay more economical formulation
+[17:34] of the three rules with cut more economical let's see how we are going to
+[17:41] revise the three rules if x less than 3 return y equals 0 otherwise if x less
+[17:52] than 6 then y equal 2 otherwise y equal 4 this is more economical let's see how
+[18:00] translate this in the same program but we make it shorter. The first rule X and
+[18:08] would return Y0. When do we do that? If X is less than 3, cut. No change rule 1.
+[18:17] The changes are rule 2. Input X, output 2, Y equal 2. When do we come to the rule 2?
+[18:28] if x is greater or equally three and less than six so we don't need to add a
+[18:35] condition here x greater than three because if it's less than three it will
+[18:43] satisfy the rule one and does not come to two but would come to two if this is
+[18:49] not satisfy this condition x equal x less than 3 so here implicitly here x greater
+[19:00] equal to 3 we don't need to write it and x less than 6 this is the needed one
+[19:07] then break and the third rule we don't have to to put any condition because
+[19:15] otherwise y equal 4. It comes to rule 3 if x is a greater or equal 6 because if
+[19:27] the second rule fail it comes to here automatically. It comes here if x is a
+[19:32] greater or equal 6 but so it's more economical in this way. Okay, affecting
+[19:42] a procedural behavior without cut for a moment let's say when we read the prologue
+[19:53] program three rules we forgot to put the cut what's going to happen we just
+[20:01] forget to put cut let's say we forget and we ask the question f1 comma y x is
+[20:11] 1. It comes to the first rule 1 is less than 3 years, returns 0, backtrack to this one X less
+[20:21] than 6 is true, return Y and there is no condition also Y return 4 all outward. This is
+[20:29] like Java and see if you forget about the break it will give you all results. So it's disaster
+[20:35] when you forget to use the break in this case okay example using cuts finding
+[20:50] maximum max x comma y max where max equal x if x greater equal to y and max
+[21:01] equal y if x less than y and probably we write it max x comma y comma x
+[21:10] x, n but x, n but y, and the output x, when we return x as the max, if x is greater or
+[21:19] equal to y, and we return y, max x comma y, the input and the output y, if x is less than
+[21:28] y, this way we return y. They are mutually exclusive, only one can succeed. Why we write
+[21:39] it like this we should use cut or break here because if the first one succeed
+[21:45] the second one does not succeed if the one fails the second one succeed more
+[21:53] economical formulation of rules with cut here it is max x input y input the
+[22:03] output x if x is a greater or equal y cut max return the value y without
+[22:14] condition if does not return x it will return y this is how it is if x greater
+[22:22] equal y then max equal x otherwise max equal y like if else and C and Java this
+[22:31] this is how it's written. Okay. Handle with care. An equation, max 3,1,1. I'm asking Brohlog,
+[22:53] if the max between 3 and 1 is 1. He says yes, actually it should be no since 3 is
+[23:03] greater than 1. Reformation to overcome this limitation max x comma y return max x
+[23:16] greater equal y break max equal x max equal x you see here we use break in
+[23:29] the middle says max comma y the value of to be returned max it has a value
+[23:39] max is available, if x is greater or equal to y, break and max equal to x, or semicolon
+[23:52] or max equal to y, this is more economical and overcome the limitation of fear, okay.
+[24:09] solution membership. Not deterministic if X occurs several times like in this
+[24:18] example. Member X in a list head X bar L tail. We divided the list to head and tail.
+[24:30] If it's X is the head of the list then it means X is present in the list.
+[24:40] Member, if it's not the first element in the list, member, we go check in the tail.
+[24:48] Member X is not the head, and he divided the head and tail.
+[24:56] We go look for X in the tail, in L, member X, L.
+[25:03] This is non-deterministic.
+[25:04] It occurs, might occurs several times, but we need just to tell us present or not
+[25:11] present from the first time.
+[25:14] So what do we do to make it deterministic, we use cut, the same you know, prologue here
+[25:21] remember x, if it said cut, we just edit cut here, otherwise go look for x in L detail,
+[25:34] but when you first time find x in the list, stop, don't go look for the second occurrences
+[25:42] x in the list that's what it means deterministic okay adding an element to a list without duplication
+[25:51] do you need to add an element to a list add x comma l comma l1 the output list is l1
+[26:02] the input x we need to add it to l the result to be in l1 so we say l1 equal
+[26:09] x bar l here, we added x in the head and l here in the tail, without asking if x is
+[26:24] present or not present, if x is a member of the list then l1 equal l, classification
+[26:44] into categories here is another example beat tom jim and beat tom bat beat jim
+[26:59] we're going to classify the players class x fighter class x fighter
+[27:10] fighter meaning sometimes when sometimes lose be it x comma underscore meaning someone beat
+[27:25] or x speed you know x speed someone and beat someone x break sometimes lose sometimes when
+[27:40] That's meaning fighter, but winner, winner, class X winner, X beat anyone, break, no
+[27:53] one beats X, always winning.
+[27:58] The third category, class X sportman, sportman meaning always losing, someone beat X, never
+[28:12] one, always losing a sportman, that's why it will be a sportman.
+[28:19] Handle with care. Let's ask the question, class, Tom and C. Tom belongs to which category?
+[28:32] C equal fighter. So C, as intended, C is a fighter, yes, because sometimes one, sometimes
+[28:44] lost. Let's ask another question plus Tom and sportsman. Is Tom a sportsman?
+[28:55] Brolux says yes, there is a problem. Not intended. Like that. It is a problem.

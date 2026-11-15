@@ -23,10 +23,21 @@
 
 ## سجل المحاضرات
 
-| # | التاريخ | الموضوع | الملفات |
-|---|---|---|---|
-| 1 | 14/15-10-2026 | Introduction: Definition, Lifecycle, Evolution, Roles | [السلايدات](01-Lectures/Lect01-2026-10-14/) · [الملخص](05-Notes/Lect01-Introduction.md) · [تفريغ كلام الدكتور](01-Lectures/Lect01-2026-10-14/transcript-auto.txt) · [تسجيل الفيديو (Drive)](https://drive.google.com/file/d/1fltMmwMm4cLua3qLQ2mOJklq6IrQ9Md_/view) |
-| 2 | 21/22-10-2026 | Stages in a DS Project (Modelling, Evaluation, Deployment) + 12 Applications + Logistic Regression (لوح) | [المجلد](01-Lectures/Lect02-2026-10-22/) · [الملخص](05-Notes/Lect02-Project-Stages-and-Applications.md) · ⏳ Part 1 والسلايدات ناقصة |
+| # | التاريخ | الموضوع | الملخص | كلام الدكتور |
+|---|---|---|---|---|
+| 1 | 14/15-10-2026 | Introduction: Definition, Lifecycle, Evolution, Roles | [Lect01](05-Notes/Lect01-Introduction.md) | ✅ |
+| 2 | 21/22-10-2026 | Stages in a DS Project + 12 Applications | [Lect02](05-Notes/Lect02-Project-Stages-and-Applications.md) | ✅ Part A + B |
+| 3 | 27/28-10-2026 | Data Security Issues + Python operators | [Lect03](05-Notes/Lect03-Data-Security.md) | ⏳ (من السلايدات فقط) |
+| 4 | 04/05-11-2026 | Data Collection & Preprocessing + أنواع البيانات | [Lect04](05-Notes/Lect04-Data-Collection-and-Preprocessing.md) | ✅ |
+| 5 | 08-11-2026 | Data Cleaning & Data Integration | [Lect05](05-Notes/Lect05-Data-Cleaning-and-Integration.md) | ✅ |
+
+**العملي:** [Lab01: Python operators + pandas describe/groupby](03-Labs/Lab01/)
+
+## 📢 إعلانات الدكتور
+- **Zoom:** لقاء نقاش كل أسبوعين تقريباً، **عليه علامات** (جزء من النشاط)، وبعضه **امتحان شفوي**. اللقاء القادم (حسب محاضرة 08-11): **الخميس للطلاب**، والأسبوع الذي بعده **للطالبات**.
+- **الامتحانات:** الأرجح **وجاهية عبر النت** تحت مراقبين في قاعات الجامعة، ولم يُحسم القرار بعد.
+- **المحاضرة القادمة:** قوانين **الانحراف المعياري، والمتوسط، والربيعات (25%، 50%، 75%)** يدوياً، و"**القوانين هاي مطلوبة**".
+- مادة "خصائص البرمجة" أُلغيت ودُمجت مع علم البيانات.
 
 ## المراجع
 - [السيلابس](06-Resources/Intro_to_DS-Syllabus.docx)

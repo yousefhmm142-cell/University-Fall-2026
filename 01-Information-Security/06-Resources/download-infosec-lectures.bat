@@ -8,6 +8,9 @@ cd /d "%~dp0"
 set "OUT=InfoSec-Lectures"
 if not exist "%OUT%" mkdir "%OUT%"
 
+echo Updating yt-dlp (YouTube changes often; old versions stop working)...
+"%~dp0yt-dlp.exe" -U
+echo.
 set "FMT=mp3"
 if not exist "%~dp0ffmpeg.exe" (
   where ffmpeg >nul 2>&1 || set "FMT=m4a"

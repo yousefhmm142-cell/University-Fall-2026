@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحميل محاضرات إدارة البرمجيات</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#ffffff; --text:#1d1d1b; --muted:#5f5f5a; --line:#e2e2dd; --accent:#2457c5; --accent-text:#ffffff; --ok:#1f7a3f; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151514; --card:#1f1f1d; --text:#ececea; --muted:#a3a39d; --line:#33332f; --accent:#6b9bff; --accent-text:#0d0d0c; --ok:#5fcf88; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; line-height:1.6; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 40px; }
+  h1 { font-size: 1.4rem; margin: 0 0 8px; }
+  .steps { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin: 12px 0 20px; }
+  .steps ol { margin: 6px 0; padding-inline-start: 20px; }
+  .muted { color: var(--muted); font-size: .92rem; }
+  .group { font-weight: 700; margin: 22px 0 8px; }
+  .lec { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin: 8px 0; }
+  .lec .t { font-weight: 600; }
+  .lec .n { color: var(--muted); font-size: .85rem; }
+  .btns { display:flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  a.b, button.b { font: inherit; font-size: .9rem; padding: 7px 12px; border-radius: 8px; border:1px solid var(--line); background: transparent; color: var(--text); text-decoration:none; cursor:pointer; }
+  a.b.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+  button.b.done { color: var(--ok); border-color: var(--ok); }
+</style>
+</head>
+<body>
+<main>
+  <h1>تحميل محاضرات إدارة البرمجيات (17 محاضرة)</h1>
+  <p class="muted">تعمل هذه الصفحة على الجوال والكمبيوتر.</p>
+
+  <div class="steps">
+    <ol>
+      <li>اضغط <b>«تحميل»</b> بجانب المحاضرة. يفتح موقع cobalt والرابط جاهز فيه. اختر جودة <b>360p أو 480p</b> وحمّل الملف.</li>
+      <li>إذا لم يعمل موقع cobalt: اضغط <b>«نسخ الرابط»</b> والصقه في أي تطبيق أو موقع تحميل من YouTube تستخدمه عادة.</li>
+      <li>ارفع الملفات كلها إلى <b>مجلد واحد في Google Drive</b>، وافتح مشاركته: <b>«أي شخص لديه الرابط»</b>.</li>
+      <li>قل لـ Claude: <b>«رفعتها»</b>.</li>
+    </ol>
+    <p class="muted">المحاضرات 1–9 عندك صوتها (mp3)، لكن الفيديو مطلوب لرؤية خطوط الدكتور على السلايدات. إن صعب ذلك، فالصوت وحده أفضل من لا شيء.</p>
+  </div>
+
+  <div id="list"></div>
+</main>
+<script>
+  const lectures = [
+    ["الفصل 3 — المحاضرات المسجّلة 1–9", null],
+    ["L01", "Section 3.1: Assessing Value and Risks", "34qpbkEuOKw"],
+    ["L02", "Section 3.2: Formalizing the Project Goals", "2AKOAGrOXnA"],
+    ["L03", "Section 3.3: Deciding the Work", "oYz51bFdbRU"],
+    ["L04", "Section 3.5: Scheduling a Plan – Part 1", "TbE9KXO_Tz4"],
+    ["L05", "Section 3.5: Scheduling a Plan – Part 2", "jOPoRknzDTI"],
+    ["L06", "PERT Example", "brzR5fHqugg"],
+    ["L07", "Section 3.6: Optimizing a Plan – Part 1", "WBhi_Yoh0N4"],
+    ["L08", "Section 3.6: Optimizing a Plan – Part 2", "Vgc3H6T0RjU"],
+    ["L09", "Section 3.10: Project Closing", "l15_rSA_CkI"],
+    ["المحاضرات الجديدة 10–17 (لا سلايدات لها عندنا)", null],
+    ["L10", "Chapter 6: Software Project Pricing – Part 1", "7Akgh_EXdxc"],
+    ["L11", "Chapter 6: Software Project Pricing – Part 2", "9oPPWUjRvv4"],
+    ["L12", "Chapter 6: Software Project Pricing – Part 3", "PXtix9gPM-E"],
+    ["L13", "Chapter 6: Software Project Pricing – Part 4", "D92s8jj-5hI"],
+    ["L14", "Use Case Points – Part 1", "X5UJ5RVBCO4"],
+    ["L15", "Use Case Points – Part 2", "71gj90S9Usk"],
+    ["L16", "SLOC Standard – Part 1", "B2m2rw3XJlc"],
+    ["L17", "SLOC Standard – Part 2", "KaKdrWoUbgA"],
+  ];
+  const list = document.getElementById("list");
+  for (const [code, title, id] of lectures) {
+    if (title === null) {
+      const g = document.createElement("div"); g.className = "group"; g.textContent = code; list.appendChild(g); continue;
+    }
+    const url = "https://youtu.be/" + id;
+    const box = document.createElement("div"); box.className = "lec";
+    box.innerHTML = `<div class="t" dir="ltr" style="text-align:right">${code} — ${title}</div>
+      <div class="n" dir="ltr" style="text-align:right">${url}</div>
+      <div class="btns">
+        <a class="b primary" target="_blank" rel="noopener" href="https://cobalt.tools/#${encodeURIComponent(url)}">تحميل</a>
+        <button class="b" type="button">نسخ الرابط</button>
+        <a class="b" target="_blank" rel="noopener" href="${url}">فتح في YouTube</a>
+      </div>`;
+    const btn = box.querySelector("button");
+    btn.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(url); }
+      catch (e) { const ta = document.createElement("textarea"); ta.value = url; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+      btn.textContent = "تم النسخ ✓"; btn.classList.add("done");
+    });
+    list.appendChild(box);
+  }
+</script>
+</body>
+</html>

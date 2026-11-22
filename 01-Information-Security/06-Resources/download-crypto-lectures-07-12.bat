@@ -5,6 +5,8 @@ rem Put this file next to yt-dlp.exe and double-click it.
 rem MP3 needs ffmpeg (ffmpeg.exe next to this file, or installed in PATH).
 rem Without ffmpeg the audio is saved as .m4a instead (works the same for transcription).
 cd /d "%~dp0"
+set "PATH=%~dp0;%PATH%"
+where deno >nul 2>&1 || echo [!] deno.exe not found next to this file. YouTube downloads may fail without it.
 set "OUT=InfoSec-Lectures"
 if not exist "%OUT%" mkdir "%OUT%"
 

@@ -606,6 +606,7 @@ S is a sublist of L if: (1) L can be decomposed into two lists, L1 and L2, and (
 sublist(S, L) :- conc(L1, L2, L), conc(S, L3, L2).
 ```
 - `sublist([c,d,e],[a,b,c,d,e,f])` true، و`sublist([c,e],[a,b,c,d,e,f])` **not true**، لأن العناصر يجب أن تكون متتالية.
+- 🎙️ **طريقة بديلة ذكرها الدكتور:** بدل تقسيم L2 نقسم **L1**، فنضع L3 في البداية وS في القائمة الثانية: `sublist(S,L) :- conc(L1,_,L), conc(_,S,L1).` وقال "it will also work fine". ✅ تعطي **نفس الإجابات العشر** بترتيب مختلف.
 - `?- sublist(S,[a,b,c]).` ✅ → S = [] ; [a] ; [a,b] ; [a,b,c] ; [] ; [b] ; [b,c] ; [] ; [c] ; []، أي **10 إجابات**، و`[]` تظهر 4 مرات.
 
 ### Permutations ⭐⭐⭐ [س 29–32]
@@ -624,6 +625,7 @@ permutation2(L, [X | P]) :- del(X, L, L1), permutation2(L1, P).  % case 2
 ## 16. ترميز المعاملات (3.3 Operator notation) ⭐⭐⭐ [PN Ch3 س 34–39]
 
 - **The operator with the highest precedence is the principal functor of the term.**
+- 🎙️ `2*a + b*c` تُكتب prefix بالشكل `+(*(2,a), *(b,c))`: نحسب `2*a` و`b*c` أولاً ثم نجمعهما.
 - `2*a + b*c` تُكتب `+(*(2,a), *(b,c))`. الـ functor الرئيسي هو `+` لأن أولويته أعلى، أي أضعف ارتباطاً.
 - `peter has information` تُكتب `has(peter, information)`.
 
@@ -631,6 +633,7 @@ permutation2(L, [X | P]) :- del(X, L, L1), permutation2(L1, P).  % case 2
 ```prolog
 :- op(600, xfx, has).
 ```
+- 🎙️ `op` اختصار operator، والـ `f` في الوسط في `xfx` تعني **infix**.
 - Directives act as operator definitions. **'has' as an operator, whose precedence is 600, and its type is xfx, which is a kind of infix operator.**
 - **operator names are atoms.**
 - **precedence is in the range between 1 and 1200.**

@@ -29,7 +29,7 @@
 | 7 | — | مراجعة Strategy، مقدمة Observer (WeatherStation) | [YouTube](https://youtu.be/NxFSEUMaNPM) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-07.md) | [ملخص](05-Notes/ASD-Lecture-07-Summary.md) |
 | 8 | — | Observer (2): Loose Coupling والحل بالكود | [YouTube](https://youtu.be/cUSylIQpn6g) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-08.md) | [ملخص](05-Notes/ASD-Lecture-08-Summary.md) |
 | 9 | — | Singleton (1): المشكلة، مثال Counter، الحل الكلاسيكي | [YouTube](https://youtu.be/kczhCPmtxs4) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-09.md) | [ملخص](05-Notes/ASD-Lecture-09-Summary.md) |
-| 10 | — | — | [YouTube](https://youtu.be/YjMJzLTNesU) | ⏳ بانتظار الصوت | — |
+| 10 | — | Singleton (2): Chocolate Boiler والـ Multithreading | [YouTube](https://youtu.be/YjMJzLTNesU) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-10.md) | [ملخص](05-Notes/ASD-Lecture-10-Summary.md) |
 | 11 | — | — | [YouTube](https://youtu.be/VaV0TdLtzj0) | ⏳ بانتظار الصوت | — |
 | 12 | — | — | [YouTube](https://youtu.be/BL0oqBffYC8) | ⏳ بانتظار الصوت | — |
 

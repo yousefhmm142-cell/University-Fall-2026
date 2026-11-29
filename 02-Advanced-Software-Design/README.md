@@ -25,7 +25,7 @@
 | 3 | 17–23 أكتوبر | Composition، Dependency، Generalization، Realization | [YouTube](https://youtu.be/jozWCtD5Z1s) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-03.md) | [ملخص](05-Notes/ASD-Lecture-03-Summary.md) |
 | 4 | 17–23 أكتوبر | Coupling و Cohesion، مقدمة Design Patterns | [YouTube](https://youtu.be/kLLgcOE7bV4) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-04.md) | [ملخص](05-Notes/ASD-Lecture-04-Summary.md) |
 | 5 | — | مشكلة SimUDuck والـ Design Principle الأول | [YouTube](https://youtu.be/o5W7R2c-1iM) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-05.md) | [ملخص](05-Notes/ASD-Lecture-05-Summary.md) |
-| 6 | — | — | [YouTube](https://youtu.be/lUOhckt6pYI) | ⏳ بانتظار الصوت | — |
+| 6 | — | Program to an Interface، حل SimUDuck، تعريف Strategy | [YouTube](https://youtu.be/lUOhckt6pYI) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-06.md) | [ملخص](05-Notes/ASD-Lecture-06-Summary.md) |
 | 7 | — | — | [YouTube](https://youtu.be/NxFSEUMaNPM) | ⏳ بانتظار الصوت | — |
 | 8 | — | — | [YouTube](https://youtu.be/cUSylIQpn6g) | ⏳ بانتظار الصوت | — |
 | 9 | — | — | [YouTube](https://youtu.be/kczhCPmtxs4) | ⏳ بانتظار الصوت | — |

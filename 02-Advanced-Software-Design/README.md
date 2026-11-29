@@ -32,6 +32,7 @@
 | 10 | — | Singleton (2): Chocolate Boiler والـ Multithreading | [YouTube](https://youtu.be/YjMJzLTNesU) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-10.md) | [ملخص](05-Notes/ASD-Lecture-10-Summary.md) |
 | 11 | — | Decorator (1): مشكلة Starbuzz ومبدأ Open-Closed | [YouTube](https://youtu.be/VaV0TdLtzj0) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-11.md) | [ملخص](05-Notes/ASD-Lecture-11-Summary.md) |
 | 12 | — | Decorator (2): فكرة التغليف، تتبّع cost()، التعريف، الـ Class Diagram | [YouTube](https://youtu.be/BL0oqBffYC8) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-12.md) | [ملخص](05-Notes/ASD-Lecture-12-Summary.md) |
+| 13 | — | Decorator (3): شرح الكود الكامل (⚠️ آخر 3 دقائق من التفريغ غير موثوقة) | صوت على درايف | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-13.md) | [ملخص](05-Notes/ASD-Lecture-13-Summary.md) |
 
 ## السلايدات
 

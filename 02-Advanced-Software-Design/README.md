@@ -27,7 +27,7 @@
 | 5 | — | مشكلة SimUDuck والـ Design Principle الأول | [YouTube](https://youtu.be/o5W7R2c-1iM) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-05.md) | [ملخص](05-Notes/ASD-Lecture-05-Summary.md) |
 | 6 | — | Program to an Interface، حل SimUDuck، تعريف Strategy | [YouTube](https://youtu.be/lUOhckt6pYI) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-06.md) | [ملخص](05-Notes/ASD-Lecture-06-Summary.md) |
 | 7 | — | مراجعة Strategy، مقدمة Observer (WeatherStation) | [YouTube](https://youtu.be/NxFSEUMaNPM) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-07.md) | [ملخص](05-Notes/ASD-Lecture-07-Summary.md) |
-| 8 | — | — | [YouTube](https://youtu.be/cUSylIQpn6g) | ⏳ بانتظار الصوت | — |
+| 8 | — | Observer (2): Loose Coupling والحل بالكود | [YouTube](https://youtu.be/cUSylIQpn6g) | [تفريغ](01-Lectures/Transcripts/ASD-Lecture-08.md) | [ملخص](05-Notes/ASD-Lecture-08-Summary.md) |
 | 9 | — | — | [YouTube](https://youtu.be/kczhCPmtxs4) | ⏳ بانتظار الصوت | — |
 | 10 | — | — | [YouTube](https://youtu.be/YjMJzLTNesU) | ⏳ بانتظار الصوت | — |
 | 11 | — | — | [YouTube](https://youtu.be/VaV0TdLtzj0) | ⏳ بانتظار الصوت | — |

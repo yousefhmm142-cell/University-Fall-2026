@@ -149,3 +149,12 @@
 - **الحل:** A: 0→8 · B: 8→14 · F: 14→21 · **H: ES = 21** (EF = 25). (تحقق بالكود ✅)
 - **للاكتمال:** C 8→12 · E 12→17 · G 17→19 · D 14→17 · I: ES = max(17, 19, 25) = 25، EF = 28. المسار الحرج A→B→F→H→I، ومدة المشروع 28.
 - **الإجابة: 21.**
+
+## 2026-12-01 — سؤال 4 (CPM): ماذا يُكتب في المربع
+- سأل يوسف ماذا يكتب في خانة الإجابة لسؤال Earliest Start لـ H: **21** (الرقم فقط).
+
+## 2026-12-01 — سؤال اختيار من متعدد: "work package" في WBS
+- **السؤال:** Which of the following best describes the concept of "work package" in WBS? الخيارات: (a) A group of tasks assigned to external contractors · (b) A collection of tasks that can be estimated and tracked for completion · (c) A report summarizing project milestones · (d) A detailed description of the project's objectives.
+- **الإجابة: (b).**
+- **المصدر:** [C03.03 س 9]: نتوقف عن التجزئة *"at the work-package level (which could be composed of more elementary activities, which you do not want to trace)"*. و[س 8] (ESA): *"Cost: bottom level work packages should require between one man-week and one man-month of effort"*. و[س 7]: الـ WBS أساس *"for defining, assigning, and monitoring work and costs"*. و[س 16]: قاموس WBS يُكتب للأوراق، أي الـ work-packages.
+- **تفكيك الخيارات:** (a) التعاقد الخارجي هو CWBS أو outsourcing، لا تعريف الـ work package. (c) تقرير المعالم ليس جزءاً من WBS (الـ WBS لا يُظهر مدداً ولا جدولاً). (d) وصف الأهداف هو Project Scope Document [C03.02 س 4].

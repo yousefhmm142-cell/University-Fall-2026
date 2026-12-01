@@ -164,3 +164,9 @@
 - **الإجابة: (b).**
 - **المصدر:** [C03.04 س 11]: *"The equation [D = E/M] is a simplification... The hypothesis of 'take any two variables' is not always reflected in practice (e.g. the variables are not completely independent)"*. و[C03.04 س 6]: الجهد يشمل أنشطة غير مباشرة *"email, communication, reports, meetings"*، وهذه تزيد مع كبر الفريق. و[Intro س 16]: كتاب *The Mythical Man-Month*، وقانون Brooks (💡 من خارج السلايدات): *"Adding manpower to a late software project makes it later"*.
 - **تفكيك الخيارات:** (a) خاطئ لأن D = E/M تبسيط، والمدة لا تقل بالتناسب. (c) ليس نتيجة مضمونة، والسؤال عن نتيجة سلبية محتملة. (d) العكس، فكثرة الموارد تصعّب التخصيص والتنسيق.
+
+## 2026-12-01 — سؤال اختيار من متعدد: "market research" في تقييم المشروع
+- **السؤال:** What does the term "market research" focus on during project evaluation? الخيارات: (a) Estimating the cost of resources · (b) Understanding customer needs and preferences · (c) The political climate · (d) The environmental impact of the project.
+- **الإجابة: (b).**
+- **المصدر:** السلايدات التي عندنا **لا تعرّف "market research" صراحة**. أقرب ما فيها: [C03.01 س 3] المشروع يبدأ *"driven by a need (market, social, legal, technological advance, ...)"*، و[C03.01 س 35] في SWOT: *"Market and Industry trends"*. فالإجابة من المعنى المعروف للمصطلح. وغالباً جاء السؤال من الفصل 6 (Pricing) في الكتاب أو الفيديو، ولم يصلنا أي منهما بعد.
+- **تفكيك الخيارات:** (a) تقدير تكلفة الموارد هو Costing/Estimating. (c) المناخ السياسي من العوامل الخارجية (PESTLE). (d) الأثر البيئي جزء من Direct and Indirect Value [C03.01 س 8]، وليس بحث سوق.

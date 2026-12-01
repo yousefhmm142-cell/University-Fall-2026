@@ -130,3 +130,9 @@
 - **الإجابة: (d).**
 - **المصدر:** سلايدات [C03.06 س 17–25] تشرح CCM لكن **لا تذكر الأنواع الثلاثة بأسمائها**: تقول إن الاحتياط (contingency buffer) يُجعل **ظاهراً** ويُدار على مستوى **السلسلة (chain)** لا النشاط. فالإجابة من التعريف المعروف لـ CCM (Goldratt)، وهي خارج السلايدات. إن كان عند الدكتور تعريف مختلف في الفيديو (المحاضرتان 7–8) فيُعتمد.
 - **تفكيك الخيارات:** (a) management reserves وslack من مفاهيم إدارة المخاطر وCPM، لا أنواع buffers في CCM. (b) وc ليسا أنواعاً معروفة في CCM. الصحيح: **Project buffer** (في نهاية السلسلة الحرجة، يحمي تاريخ التسليم)، و**Feeding buffer** (عند التقاء مسار غير حرج بالسلسلة الحرجة)، و**Resource buffer** (تنبيه/احتياط لتوفر الموارد قبل نشاط على السلسلة الحرجة).
+
+## 2026-12-01 — سؤال اختيار من متعدد: معنى "padding" في CCM
+- **السؤال:** In Critical Chain Management (CCM), what does the term "padding" refer to? الخيارات: (a) Reduced budget to accelerate project completion · (b) Extra time added to task durations to accommodate uncertainty · (c) Redundant project tasks that duplicate efforts · (d) Extra resources assigned to tasks.
+- **الإجابة: (b).**
+- **المصدر:** [C03.06 س 18]: *"To manage contingencies (and contrast their optimism), project managers pad their estimations, moving the estimations to the 'pessimistic' side. However, only some of the buffers will actually be needed."* و[C03.04 س 15] Implicit padding: *"Each activity includes some extra duration/effort to take into account delays."*
+- **تفكيك الخيارات:** (a) تقليل الميزانية عكس الفكرة. (c) لا علاقة له بتكرار المهام. (d) زيادة الموارد اسمها **Project Crashing** [C03.06 س 5، 7]، لا padding.

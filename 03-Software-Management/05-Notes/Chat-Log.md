@@ -142,3 +142,10 @@
 - **الإجابة: (a).**
 - **المصدر:** [C03.02 س 7]: *W: Won't Have – we will not do them (next iteration)*. وM = Must Have (essential)، وS = Should Have (important, but we can do without)، وC = Could Have (desirable).
 - **تفكيك الخيارات:** (c) essential = **Must**. (d) important but not critical = **Should**. (b) ليس تصنيفاً في MoSCoW. ملاحظة: السلايد يضيف "(next iteration)"، أي أنها لا تُنفَّذ في هذا الإصدار، وقد تأتي لاحقاً.
+
+## 2026-12-01 — مسألة CPM: Earliest Start لـ Task H
+- **المعطيات:** A(8, none) · B(6, A) · C(4, A) · D(3, B) · E(5, C) · F(7, B) · G(2, E) · H(4, F) · I(3, D,G,H).
+- **القاعدة [C03.05 س 25]:** Forward pass: ES = أكبر EF بين السوابق، وEF = ES + Duration.
+- **الحل:** A: 0→8 · B: 8→14 · F: 14→21 · **H: ES = 21** (EF = 25). (تحقق بالكود ✅)
+- **للاكتمال:** C 8→12 · E 12→17 · G 17→19 · D 14→17 · I: ES = max(17, 19, 25) = 25، EF = 28. المسار الحرج A→B→F→H→I، ومدة المشروع 28.
+- **الإجابة: 21.**

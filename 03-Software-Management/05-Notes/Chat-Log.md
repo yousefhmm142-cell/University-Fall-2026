@@ -158,3 +158,9 @@
 - **الإجابة: (b).**
 - **المصدر:** [C03.03 س 9]: نتوقف عن التجزئة *"at the work-package level (which could be composed of more elementary activities, which you do not want to trace)"*. و[س 8] (ESA): *"Cost: bottom level work packages should require between one man-week and one man-month of effort"*. و[س 7]: الـ WBS أساس *"for defining, assigning, and monitoring work and costs"*. و[س 16]: قاموس WBS يُكتب للأوراق، أي الـ work-packages.
 - **تفكيك الخيارات:** (a) التعاقد الخارجي هو CWBS أو outsourcing، لا تعريف الـ work package. (c) تقرير المعالم ليس جزءاً من WBS (الـ WBS لا يُظهر مدداً ولا جدولاً). (d) وصف الأهداف هو Project Scope Document [C03.02 س 4].
+
+## 2026-12-01 — سؤال اختيار من متعدد: نتيجة كثرة الموارد على المشروع
+- **السؤال:** What is a potential consequence of having too many resources assigned to a project? الخيارات: (a) The duration of the project decreases proportionally · (b) The coordination costs and overhead may outweigh the benefits · (c) The project may finish earlier than expected · (d) Resource allocation becomes easier.
+- **الإجابة: (b).**
+- **المصدر:** [C03.04 س 11]: *"The equation [D = E/M] is a simplification... The hypothesis of 'take any two variables' is not always reflected in practice (e.g. the variables are not completely independent)"*. و[C03.04 س 6]: الجهد يشمل أنشطة غير مباشرة *"email, communication, reports, meetings"*، وهذه تزيد مع كبر الفريق. و[Intro س 16]: كتاب *The Mythical Man-Month*، وقانون Brooks (💡 من خارج السلايدات): *"Adding manpower to a late software project makes it later"*.
+- **تفكيك الخيارات:** (a) خاطئ لأن D = E/M تبسيط، والمدة لا تقل بالتناسب. (c) ليس نتيجة مضمونة، والسؤال عن نتيجة سلبية محتملة. (d) العكس، فكثرة الموارد تصعّب التخصيص والتنسيق.

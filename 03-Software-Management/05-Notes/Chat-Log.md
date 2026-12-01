@@ -136,3 +136,9 @@
 - **الإجابة: (b).**
 - **المصدر:** [C03.06 س 18]: *"To manage contingencies (and contrast their optimism), project managers pad their estimations, moving the estimations to the 'pessimistic' side. However, only some of the buffers will actually be needed."* و[C03.04 س 15] Implicit padding: *"Each activity includes some extra duration/effort to take into account delays."*
 - **تفكيك الخيارات:** (a) تقليل الميزانية عكس الفكرة. (c) لا علاقة له بتكرار المهام. (d) زيادة الموارد اسمها **Project Crashing** [C03.06 س 5، 7]، لا padding.
+
+## 2026-12-01 — سؤال اختيار من متعدد: "Won't have" في MoSCoW
+- **السؤال:** In the MoSCoW classification, what does "won't have" refer to? الخيارات: (a) Features that will not be included in the product · (b) Features that should be delivered soon · (c) Features that are essential · (d) Features that are important but not critical.
+- **الإجابة: (a).**
+- **المصدر:** [C03.02 س 7]: *W: Won't Have – we will not do them (next iteration)*. وM = Must Have (essential)، وS = Should Have (important, but we can do without)، وC = Could Have (desirable).
+- **تفكيك الخيارات:** (c) essential = **Must**. (d) important but not critical = **Should**. (b) ليس تصنيفاً في MoSCoW. ملاحظة: السلايد يضيف "(next iteration)"، أي أنها لا تُنفَّذ في هذا الإصدار، وقد تأتي لاحقاً.

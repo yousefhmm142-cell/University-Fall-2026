@@ -124,3 +124,9 @@
 - **الجواب:** نعم، فالمستودع هو الذاكرة. الشرطان: ربط Codex بحساب GitHub بصلاحية على المستودع (لأنه خاص)، ووجود ملف `AGENTS.md` (Codex لا يقرأ `CLAUDE.md`). أُنشئ `AGENTS.md` في الجذر ويحيل إلى `CLAUDE.md`.
 - **حالة المواد في المستودع:** 3 مواد على `main` (أمن المعلومات، والذكاء الاصطناعي، وإدارة البرمجيات). الذكاء الاصطناعي مكتملة. إدارة البرمجيات ينقصها فيديوهات الدكتور والكتاب والسلايدات الأصلية. أمن المعلومات عملها على فرع `claude/stoic-cori-2lv0vs` غير مدموج.
 - توجد فروع أخرى (`claude/admiring-newton-krefod` لمادة Advanced Software Design، و`claude/gracious-hamilton-5ppvij`) لم أفحصها. لم أدمج فرع أي جلسة أخرى، لأنه عمل جلسات مستقلة قد تكون جارية.
+
+## 2026-12-01 — سؤال اختيار من متعدد: أنواع الـ buffers الثلاثة في CCM
+- **السؤال:** Which three types of buffers does CCM use? الخيارات: (a) Contingency buffers, management reserves, and slack · (b) Activity buffers, chain buffers, and phase buffers · (c) Time buffers, cost buffers, and scope buffers · (d) Project buffers, feeding buffers, and resource buffers.
+- **الإجابة: (d).**
+- **المصدر:** سلايدات [C03.06 س 17–25] تشرح CCM لكن **لا تذكر الأنواع الثلاثة بأسمائها**: تقول إن الاحتياط (contingency buffer) يُجعل **ظاهراً** ويُدار على مستوى **السلسلة (chain)** لا النشاط. فالإجابة من التعريف المعروف لـ CCM (Goldratt)، وهي خارج السلايدات. إن كان عند الدكتور تعريف مختلف في الفيديو (المحاضرتان 7–8) فيُعتمد.
+- **تفكيك الخيارات:** (a) management reserves وslack من مفاهيم إدارة المخاطر وCPM، لا أنواع buffers في CCM. (b) وc ليسا أنواعاً معروفة في CCM. الصحيح: **Project buffer** (في نهاية السلسلة الحرجة، يحمي تاريخ التسليم)، و**Feeding buffer** (عند التقاء مسار غير حرج بالسلسلة الحرجة)، و**Resource buffer** (تنبيه/احتياط لتوفر الموارد قبل نشاط على السلسلة الحرجة).

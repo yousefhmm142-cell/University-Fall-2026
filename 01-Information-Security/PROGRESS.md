@@ -51,6 +51,15 @@
 | 10 | Cryptography, Part 4 | [Lecture 10](https://youtu.be/fiOrHsVnkuQ) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
 | 11 | Cryptography, Part 5 | [Lecture 11](https://youtu.be/Pz6TU4M2M5o) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
 | 12 | Cryptography, Part 6 | [Lecture 12](https://youtu.be/zX1Q1rmAmyM) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+| 13 | Cryptography, Part 7 | [Lecture 13](https://youtu.be/WBXYtSnRJe4) | ⏳ نحتاج ملف الصوت |
+| 14 | Cryptography, Part 8 | [Lecture 14](https://youtu.be/Gav1xVsIYeQ) | ⏳ نحتاج ملف الصوت |
+| 15 | Cryptography, Part 9 | [Lecture 15](https://youtu.be/Q1rPHPMw6Ak) | ⏳ نحتاج ملف الصوت |
+| 16 | Cryptography, Part 10 | [Lecture 16](https://youtu.be/wELAF2s6U24) | ⏳ نحتاج ملف الصوت |
+| 17 | Cryptography Key Management, Part 1 | [Lecture 17](https://youtu.be/BewQseJ-f5Q) | ⏳ نحتاج ملف الصوت |
+| 18 | Cryptography Key Management, Part 2 | [Lecture 18](https://youtu.be/yOY7qvXVW3c) | ⏳ نحتاج ملف الصوت |
+| 19 | Security Policy, Part 1 | [Lecture 19](https://youtu.be/TLTmcidmuYU) | ⏳ نحتاج ملف الصوت |
+| 20 | Security Policy, Part 2 | [Lecture 20](https://youtu.be/U2TAEoluTDw) | ⏳ نحتاج ملف الصوت |
+| 21 | Security Policy, Part 3 | [Lecture 21](https://youtu.be/gaYDzuuKv9M) | ⏳ نحتاج ملف الصوت |
 
 > تحققنا بتاريخ 2026-10-18: المحاضرة 1 فقط لها ترجمة تلقائية (ar-orig). المحاضرات 2–6 بلا ترجمة، والمحاضرة 2 مرفوعة منذ 5 أيام على الأقل، فالترجمة غالباً لن تُولَّد. **الحل:** يرفع الطالب ملفات الصوت (mp3) وتُفرَّغ بـ faster-whisper (large-v3-turbo).
 

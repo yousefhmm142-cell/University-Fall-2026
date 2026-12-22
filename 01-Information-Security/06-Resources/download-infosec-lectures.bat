@@ -33,6 +33,15 @@ call :dl 09 https://youtu.be/oSF-b2Z6PyE
 call :dl 10 https://youtu.be/fiOrHsVnkuQ
 call :dl 11 https://youtu.be/Pz6TU4M2M5o
 call :dl 12 https://youtu.be/zX1Q1rmAmyM
+call :dl 13 https://youtu.be/WBXYtSnRJe4
+call :dl 14 https://youtu.be/Gav1xVsIYeQ
+call :dl 15 https://youtu.be/Q1rPHPMw6Ak
+call :dl 16 https://youtu.be/wELAF2s6U24
+call :dl 17 https://youtu.be/BewQseJ-f5Q
+call :dl 18 https://youtu.be/yOY7qvXVW3c
+call :dl 19 https://youtu.be/TLTmcidmuYU
+call :dl 20 https://youtu.be/U2TAEoluTDw
+call :dl 21 https://youtu.be/gaYDzuuKv9M
 
 echo.
 echo Done. Files are in: "%~dp0%OUT%"

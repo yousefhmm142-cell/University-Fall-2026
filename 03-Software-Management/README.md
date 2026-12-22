@@ -29,6 +29,8 @@
 | 3 | Feasibility & Authorization · Project Goals · WBS · Estimating (PERT, Function Points, Object Points) |
 | 3 (ج2) | COCOMO · Scheduling (CPM) · Optimizing (Crashing, Fast Tracking, CCM) · Budgeting · Monitoring (EVA) · Agile · Closing |
 | 4 | Managing Changes (Change Control, Configuration Management) · Risk Management · Quality Management |
+| 5 | Managing People and Organizing Communication (من الكتاب) |
+| 6 | Software Project Pricing (من الكتاب) |
 
 ## ملاحظات
 -

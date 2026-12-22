@@ -57,6 +57,10 @@ call :get 14 "Use Case Points - Part 1" X5UJ5RVBCO4
 call :get 15 "Use Case Points - Part 2" 71gj90S9Usk
 call :get 16 "SLOC Standard - Part 1" B2m2rw3XJlc
 call :get 17 "SLOC Standard - Part 2" KaKdrWoUbgA
+call :get 18 "Chapter 5 - Managing People - Part 1" ZVVTVnYSKSw
+call :get 19 "Chapter 5 - Managing People - Part 2" B9wfG-aFK1g
+call :get 20 "Chapter 5 - Managing People - Part 3" sibRnGMlRg4
+call :get 21 "Chapter 5 - Managing People - Part 4" hzArFBYnRaQ
 
 echo.
 echo ============================================================

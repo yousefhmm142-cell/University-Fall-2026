@@ -35,9 +35,34 @@ call :dl 09 https://youtu.be/kczhCPmtxs4
 call :dl 10 https://youtu.be/YjMJzLTNesU
 call :dl 11 https://youtu.be/VaV0TdLtzj0
 call :dl 12 https://youtu.be/BL0oqBffYC8
+call :dl 13 https://youtu.be/q_Ud5_9HjDM
+call :dl 14 https://youtu.be/_uV-vN971j8
+call :dl 15 https://youtu.be/_OfyP2htAuE
+call :dl 16 https://youtu.be/PJ7kToza_LM
+call :dl 17 https://youtu.be/zz4KEDCN1fM
+call :dl 18 https://youtu.be/dAyoDF2shuE
+call :dl 19 https://youtu.be/buSEzo3uDaI
+call :dl 20 https://youtu.be/BS0_CU36mms
 
 REM --- New lectures: copy the line below, remove REM, set number and link ---
-REM call :dl 13 https://youtu.be/XXXXXXXXXXX
+REM call :dl 21 https://youtu.be/XXXXXXXXXXX
+
+REM --- Make small copies (mono 16kHz, ~5MB each) for uploading ---
+set "HASFF=0"
+where ffmpeg >nul 2>&1 && set "HASFF=1"
+if exist "ffmpeg.exe" set "HASFF=1"
+if "%HASFF%"=="1" (
+    if not exist "%OUT%\small" mkdir "%OUT%\small"
+    for %%F in ("%OUT%\*.mp3" "%OUT%\*.m4a") do (
+        if not exist "%OUT%\small\%%~nF.mp3" (
+            echo Shrinking %%~nxF ...
+            ffmpeg -loglevel error -y -i "%%F" -ac 1 -ar 16000 -b:a 24k "%OUT%\small\%%~nF.mp3"
+        )
+    )
+    echo Small copies are in %OUT%\small
+) else (
+    echo ffmpeg not found: small copies were not made.
+)
 
 echo.
 echo Done. Files are in the %OUT% folder.

@@ -50,7 +50,7 @@
 | 9 | Cryptography, Part 3 | [Lecture 9](https://youtu.be/oSF-b2Z6PyE) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
 | 10 | Cryptography, Part 4 | [Lecture 10](https://youtu.be/fiOrHsVnkuQ) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
 | 11 | Cryptography, Part 5 | [Lecture 11](https://youtu.be/Pz6TU4M2M5o) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
-| 12 | Cryptography, Part 6 | [Lecture 12](https://youtu.be/zX1Q1rmAmyM) | ⏳ لا توجد ترجمة تلقائية، نحتاج ملف الصوت |
+| 12 | Cryptography, Part 6 | [Lecture 12](https://youtu.be/zX1Q1rmAmyM) | ✅ [تفريغ Whisper](01-Lectures/Lecture-12/transcript.md) و [تحليل](01-Lectures/Lecture-12/notes.md): One-Time Pad، العشوائية، DES |
 | 13 | Cryptography, Part 7 | [Lecture 13](https://youtu.be/WBXYtSnRJe4) | ⏳ نحتاج ملف الصوت |
 | 14 | Cryptography, Part 8 | [Lecture 14](https://youtu.be/Gav1xVsIYeQ) | ⏳ نحتاج ملف الصوت |
 | 15 | Cryptography, Part 9 | [Lecture 15](https://youtu.be/Q1rPHPMw6Ak) | ⏳ نحتاج ملف الصوت |
@@ -62,6 +62,8 @@
 | 21 | Security Policy, Part 3 | [Lecture 21](https://youtu.be/gaYDzuuKv9M) | ⏳ نحتاج ملف الصوت |
 
 > تحققنا بتاريخ 2026-10-18: المحاضرة 1 فقط لها ترجمة تلقائية (ar-orig). المحاضرات 2–6 بلا ترجمة، والمحاضرة 2 مرفوعة منذ 5 أيام على الأقل، فالترجمة غالباً لن تُولَّد. **الحل:** يرفع الطالب ملفات الصوت (mp3) وتُفرَّغ بـ faster-whisper (large-v3-turbo).
+>
+> **تحديث 2026-12-22:** صوت المحاضرات 1–12 موجود في Drive، في مجلد `محاضرات امن الملعومات/InfoSec-Lectures`، والمحاضرة 09 ملف `.part` غير مكتمل. أداة Drive تحمّل حتى 10 ميغا فقط، فلم ينزل إلا 12. باقي الملفات تحتاج مشاركة المجلد بالرابط، أو صوتاً بجودة أقل (24kbps).
 
 ## التقييمات
 | التقييم | الموعد | التفاصيل | التحضير |

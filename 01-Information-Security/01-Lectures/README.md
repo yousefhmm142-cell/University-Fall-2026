@@ -7,3 +7,4 @@
 | # | المحاضرة | الموضوع |
 |---|---|---|
 | 1 | [Lecture-01](Lecture-01/notes.md) | Introduction to Information Security (Chapter 1 حتى CIA) |
+| 12 | [Lecture-12](Lecture-12/notes.md) | Cryptography Part 6: One-Time Pad، العشوائية، Block Ciphers، DES |

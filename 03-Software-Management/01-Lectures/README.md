@@ -52,3 +52,7 @@
 | 15 | Use Case Points, Part 2 | [YouTube](https://youtu.be/71gj90S9Usk) | — | ⏳ بانتظار الملف |
 | 16 | SLOC Standard, Part 1 | [YouTube](https://youtu.be/B2m2rw3XJlc) | — (قريب من Size Metrics في Notes-Ch03) | ⏳ بانتظار الملف |
 | 17 | SLOC Standard, Part 2 | [YouTube](https://youtu.be/KaKdrWoUbgA) | — | ⏳ بانتظار الملف |
+| 18 | Chapter 5: Managing People, Part 1 | [YouTube](https://youtu.be/ZVVTVnYSKSw) | — (لا سلايدات عندنا لهذا الفصل) | ⏳ بانتظار الملف |
+| 19 | Chapter 5: Managing People, Part 2 | [YouTube](https://youtu.be/B9wfG-aFK1g) | — (لا سلايدات عندنا لهذا الفصل) | ⏳ بانتظار الملف |
+| 20 | Chapter 5: Managing People, Part 3 | [YouTube](https://youtu.be/sibRnGMlRg4) | — (لا سلايدات عندنا لهذا الفصل) | ⏳ بانتظار الملف |
+| 21 | Chapter 5: Managing People, Part 4 | [YouTube](https://youtu.be/hzArFBYnRaQ) | — (لا سلايدات عندنا لهذا الفصل) | ⏳ بانتظار الملف |

@@ -28,12 +28,13 @@
 **المجموع:** 20 ملف سلايدات، 498 شريحة.
 
 ### أمور معلّقة
-- **فيديوهات الدكتور (17 محاضرة على YouTube):** لم تُفرَّغ. YouTube يمنع التحميل من خادم Claude. **المطلوب من يوسف:** رفع الفيديوهات (360p/480p) أو الصوت (mp3) إلى مجلد في Google Drive، ومشاركته "أي شخص لديه الرابط". القائمة الكاملة بالروابط في `01-Lectures/README.md`.
+- **فيديوهات الدكتور (21 محاضرة على YouTube):** لم تُفرَّغ. YouTube يمنع التحميل من خادم Claude. **المطلوب من يوسف:** رفع الفيديوهات (360p/480p) أو الصوت (mp3) إلى مجلد في Google Drive، ومشاركته "أي شخص لديه الرابط". القائمة الكاملة بالروابط في `01-Lectures/README.md`.
   - المحاضرات 1–9: الفصل 3 من الكتاب (Sections 3.1، 3.2، 3.3، 3.5، PERT، 3.6، 3.10).
+  - المحاضرات 18–21: **Chapter 5: Managing People** (4 أجزاء)، بلا سلايدات عندنا أيضاً.
   - المحاضرات 10–17: **Chapter 6 (Pricing)** و**Use Case Points** و**SLOC Standard**. هذه موضوعات **ليس عندنا سلايدات لها**، فالفيديو أو الكتاب هما المصدر الوحيد.
 - **الكتاب:** `Introduction.Software.Project.Management.pdf` موجود في Google Drive عند يوسف، لكن مشاركته مغلقة. المطلوب: فتح المشاركة بالرابط، ثم يُقرأ ويُحفظ في `06-Resources/`.
 - **السلايدات الأصلية (PDF):** غير محفوظة في المستودع، لأنها وصلت والمستودع ما زال عاماً، ثم حُذفت من بيئة العمل. إذا أراد يوسف حفظها، يعيد إرسالها.
-- **Human Resource Management:** أحد مجالات الإدارة الثمانية ([P&S س 27])، ولم يصل له ملف سلايدات.
+- **Human Resource Management:** أحد مجالات الإدارة الثمانية ([P&S س 27])، ولم يصل له ملف سلايدات. يغطيه الفصل 5 من الكتاب (المحاضرات 18–21).
 
 ---
 
@@ -175,3 +176,11 @@
 - **نفس جدول السؤال السابق:** A(8, none) · B(6, A) · ...
 - **الحل:** A: ES 0 → EF 8. B يعتمد على A: ES = 8، و**EF = 8 + 6 = 14**.
 - **الإجابة: 14** (تُكتب في المربع الرقم فقط).
+
+## 2026-12-01 — السؤالان 9 و10
+- **How does renegotiating project goals help optimize a plan?** الإجابة: **(c)** Selecting with the client the most important goals reduces the work, moving delivery to an earlier date. المصدر [C03.06 س 5]: *Reduce scope (it makes some activities shorter or useless)*. الخيار (b) خاطئ لأن fast tracking فيه خطر rework، و(d) خاطئ لأن crashing يزيد التكلفة.
+- **In an Agile project, velocity is often used to:** الإجابة: **(d)** Measure how quickly the team is progressing with work. المصدر [C03.09 س 4]: *measuring the speed at which features are delivered*.
+
+## 2026-12-22 — 4 محاضرات جديدة (18–21): Chapter 5: Managing People
+- سُجّلت في `01-Lectures/README.md`، وأضيفت إلى `download-lectures.bat` و`download-lectures.html` (المجموع 21 محاضرة).
+- لم تُفرَّغ، لأن التحميل من YouTube غير متاح من خادم Claude. المطلوب رفعها إلى Google Drive بمشاركة مفتوحة بالرابط.
